@@ -171,6 +171,15 @@ msgid ""
 "This is almost a simple level: good treasure and not too many mummies.  But "
 "your task is to wrest the treasure they carry."
 msgstr ""
+"胡夫船是一艘来自古埃及的完整全尺寸船只，约公元前2500年被密封在吉萨金字塔群中"
+"胡夫金字塔脚下的一个坑里。这艘船几乎可以肯定是为胡夫（基奥普斯国王）建造"
+"的。\n"
+"\n"
+"它是古代最古老、最大且保存最完好的船只之一，总长43.6米。尽管年代久远，如果放"
+"入水中，它今天仍能航行。\n"
+"\n"
+"这几乎是一个简单的关卡：宝藏丰富且木乃伊不多。但你的任务是从它们手中夺走它们"
+"携带的宝藏。"
 
 #: gamedata/game_CM.txt:36
 #, kde-format
@@ -199,6 +208,18 @@ msgid ""
 "is possible to release the mummies and trap them in one of the other "
 "chambers."
 msgstr ""
+"胡夫金字塔在超过3800年的时间里一直是世界上最高的人造建筑。对于古埃及人来说，"
+"不断地上下攀爬肯定是一件苦差事，就像你可能会发现在这座金字塔上上下下是一件苦"
+"差事一样。\n"
+"\n"
+"要获得从左数第二个宝藏，你必须使用底部挡住梯子的砖块作为桥梁来逃脱。\n"
+"\n"
+"要获得从左数第四个宝藏，清除最左侧木乃伊上方和右侧的三块砖；如果按正确的顺序"
+"挖掘，这将给你足够的时间抓取宝藏并逃脱。\n"
+"\n"
+"必须释放一些木乃伊才能获得部分宝藏。但是，在释放任何木乃伊之前，先获取从左数"
+"第一、第二和第四个宝藏。小心不要杀死任何木乃伊；如果它们出现在金字塔的右侧，"
+"你将无法完成该关卡。此外，也可以释放木乃伊并将它们困在其他其中一个房间里。"
 
 #: gamedata/game_CM.txt:46
 #, kde-format
@@ -219,6 +240,14 @@ msgid ""
 "In this level, it is not the crocodile you need to fear.  Still, a prayer to "
 "Sobek might help you escape the mummies while you gather the treasure."
 msgstr ""
+"鳄鱼可以活到100岁以上，最大的种类体长可达4.85米。已观察到各种鳄鱼攻击并杀死鲨"
+"鱼。\n"
+"\n"
+"索贝克是鳄鱼的化身。在尼罗河上工作或旅行的埃及人希望，如果他们向鳄鱼神索贝克"
+"祈祷，他会保护他们免受鳄鱼的攻击。\n"
+"\n"
+"在这个关卡中，你不需要害怕鳄鱼。尽管如此，向索贝克祈祷也许能帮助你在收集宝藏"
+"时躲避木乃伊。"
 
 #: gamedata/game_CM.txt:54
 #, kde-format
@@ -236,6 +265,12 @@ msgid ""
 "You may find it easiest to navigate this wonder if you get two mummies in "
 "the far right pyramid before going over there."
 msgstr ""
+"吉萨墓地自古以来就是一个热门的旅游目的地，并在希腊化时代广为流传，当时西顿的"
+"安提帕特将胡夫金字塔列为世界七大奇迹之一。如今，它是那些奇迹中唯一依然存在的"
+"一个。\n"
+"\n"
+"你可能会发现，在前往最右侧的金字塔之前，先在那里引开两只木乃伊，是游览这个奇"
+"迹最简单的方法。"
 
 #: gamedata/game_CM.txt:60
 #, kde-format
@@ -265,6 +300,19 @@ msgid ""
 "Note: If you feel like some variety, you can do all of the right first and "
 "then the left."
 msgstr ""
+"图拉是埃及主要的石灰石采石场，胡夫大金字塔的建造就使用了这里的石材。开采石灰"
+"石留下了许多洞穴，这些洞穴在二战期间曾被英国军队用作秘密仓库，现在你可以探索"
+"它们。\n"
+"\n"
+"在长竖井底部的左侧，有两个隐藏的坑。释放长竖井右侧的木乃伊来填满其中一个，并"
+"释放大房间里的木乃伊来填满另一个。一定要骑在两只木乃伊中的第一只身上向下走，"
+"以获取竖井底部附近壁龛中的那块宝藏。离开这个壁龛时，向右挖掘几次以开辟你的逃"
+"生路线。\n"
+"\n"
+"获取棋盘左侧的所有宝藏，然后向右移动。确保挖出顶部的木乃伊，以便稍后获取它的"
+"宝藏。在关卡最后，你也需要它的帮助才能逃回左侧。右侧的宝藏比看起来更容易获"
+"取：策略性放置的假砖块使这里成为关卡中容易的一半。注意：如果你想换换花样，可"
+"以先完成右侧的所有部分，然后再完成左侧。"
 
 #: gamedata/game_CM.txt:68
 #, kde-format
@@ -280,6 +328,10 @@ msgid ""
 "In this pyramid level (built around AD 2008), avoid (by luring away or "
 "killing) getting the two mummies in the middle of the bottom section."
 msgstr ""
+"埃及有超过100座金字塔，最古老的建于公元前2600年左右。\n"
+"\n"
+"在这个金字塔关卡（建于公元2008年左右）中，避免（通过引诱或杀死）让底部中间的"
+"两只木乃伊靠近。"
 
 #: gamedata/game_CM.txt:74
 #, kde-format
@@ -296,6 +348,11 @@ msgid ""
 "As you grab the treasure inside the sphinx, try to solve The Riddle of the "
 "Sphinx: how do you get past the horde of mummies on the right?"
 msgstr ""
+"狮身人面像是吉萨高原的守护者，它面朝初升的太阳。它长73米，高20米，是世界上最"
+"大的独石雕像，仅有4500年的“年轻”历史。\n"
+"\n"
+"当你在狮身人面像内部抓取宝藏时，试着解开斯芬克斯之谜：你该如何通过右侧那群木"
+"乃伊？"
 
 #: gamedata/game_CM.txt:80
 #, kde-format
@@ -322,6 +379,17 @@ msgid ""
 "escape ladder.  One way to do this is to kill a mummy and cross over on its "
 "back when the mummy crosses from the escape ladder to the main pyramid."
 msgstr ""
+"关于金字塔建造的最被广泛接受的理论都基于这样一种观点：它是通过将巨大的石头从"
+"采石场运来，然后拖拽并提升到指定位置而建造的。分歧主要集中在运送和放置石头的"
+"方法上。无论如何，在其建造过程中可能涉及许多梯子，就像这个关卡中一样。\n"
+"\n"
+"这个关卡主要是一个到处奔跑的关卡。在躲避木乃伊的同时拾取宝藏并不难——但把宝藏"
+"从木乃伊身边带走是一项难得多的任务。三格宽的石质平台是一个有用的杀戮场，尽管"
+"你必须到处跑动才能让携带宝藏的木乃伊正确排成一线。还要注意，这个平台的中间方"
+"块是一个可穿透方块。\n"
+"\n"
+"一旦你获得了所有宝藏，你就需要越过到逃生梯那里。一种方法是杀死一只木乃伊，并"
+"在该木乃伊从逃生梯穿过到主金字塔时，骑在它的背上过去。"
 
 #: gamedata/game_CM.txt:88
 #, kde-format
@@ -337,6 +405,11 @@ msgid ""
 "To keep your life on this level, be careful of the false bricks in the main "
 "Ankh and figure out which of them are useful."
 msgstr ""
+"安卡是埃及象形文字中代表“生命”的符号，作为太阳的象征，它几乎总是用黄金制"
+"成。\n"
+"\n"
+"要在这个关卡中保住你的性命，要小心主安卡中的假砖块，并弄清楚其中哪些是有用"
+"的。"
 
 #: gamedata/game_CM.txt:94 gamedata/game_plwv.txt:55
 #, kde-format
@@ -361,6 +434,15 @@ msgid ""
 "Repeat this trick to exit after grabbing the lone piece of treasure, only "
 "this time you need to get out on the right side of the pyramid."
 msgstr ""
+"研究人员估计，建造大金字塔使用了230万块石块，平均每块重约2.5公吨。\n"
+"\n"
+"这个关卡的金字塔由不到100块石块建成。一开始，设法进入金字塔内部，然后站在金字"
+"塔左侧靠近外墙的第二层梯子之一上。等待木乃伊聚集在外墙的另一侧。然后爬上小金"
+"字塔梯子的顶部，等待木乃伊爬上高梯子并从杆子上掉下来。一旦最后一只掉下来（或"
+"稍微提前一点），跑上高梯子，穿过杆子并挖掘，以回到大金字塔内部并到达墓室。\n"
+"\n"
+"拿到唯一的一块宝藏后，重复这个技巧来离开，只不过这次你需要从金字塔的右侧出"
+"去。"
 
 #: gamedata/game_CM.txt:102
 #, kde-format
@@ -382,6 +464,14 @@ msgid ""
 "To get the mummies to bring you the treasure, you must dig out the five "
 "bricks on the bottom and allow them to pass (or get trapped and killed). "
 msgstr ""
+"猫是埃及社会和宗教中备受尊崇的重要动物，死后也会像人类一样被制成木乃伊。\n"
+"\n"
+"在结束这个充满“猫”腻的关卡时，不要被拾取最后一件宝藏后出现的猫尾巴所迷惑。唯"
+"一的出口在左侧。因此，你需要让木乃伊把猫头右侧的宝藏带给你，因为你无法拾取每"
+"一件宝藏并及时跑回来。\n"
+"\n"
+"要让木乃伊把宝藏带给你，你必须挖开底部的五块砖，让它们通过（或者被困住并被杀"
+"死）。"
 
 #: gamedata/game_CM.txt:110
 #, kde-format
@@ -405,6 +495,15 @@ msgid ""
 "down the ladders.  The lower left is the only difficult part: just run under "
 "the mummies on the ladder above you and maneuver ... and hope!"
 msgstr ""
+"伊姆霍特普设计了左塞尔阶梯金字塔，作为一条巨大的阶梯，让已故法老的灵魂能够升"
+"入天堂。伊姆霍特普的成就如此重要，以至于他被后来的埃及人奉为神明。\n"
+"\n"
+"在你登上这个金字塔关卡的顶部之前，你必须先到达底部。要获取顶部的宝藏，从顶点"
+"向左移动，挖开下一块砖，踩到下面的木乃伊上，继续向右移动（尝试将鼠标指针放在"
+"顶点上）。\n"
+"\n"
+"拿到最后一件宝藏后，向右出口，并在梯子上上下下奔跑。左下角是唯一困难的部分："
+"只需在你上方的梯子上的木乃伊下面奔跑并走位……然后祈祷吧！"
 
 #: gamedata/game_CM.txt:118
 #, kde-format
@@ -426,6 +525,13 @@ msgid ""
 "fall in the top pit.  Move across the two trapped mummies and climb to the "
 "top."
 msgstr ""
+"荷鲁斯之眼是古埃及代表神明庇佑与至高王权的象征。\n"
+"\n"
+"在这个关卡中，眼睛内部有一些保护，但并不太多。要获得所有宝藏，需要反复从顶部"
+"到底部来回穿梭。最终，左下角会出现两只木乃伊。要通过它们，爬上从左数第四个短"
+"梯的顶部，向左挖，爬下去并再次向左挖。其中一只木乃伊会掉进下面的坑里。爬上梯"
+"子。第二只木乃伊会爬上另一个梯子并掉进上面的坑里。跨过两只被困住的木乃伊，爬"
+"到顶部。"
 
 #: gamedata/game_CM.txt:124
 #, kde-format
@@ -447,6 +553,15 @@ msgid ""
 "above the bricks inside the pyramid, pause the game and switch back to mouse "
 "mode."
 msgstr ""
+"这可能不是一个传统的埃及设计。\n"
+"\n"
+"你必须沿着杆子来回呈“之”字形移动才能收集到所有宝藏。要通过那只孤独的追击木乃"
+"伊，在一根杆子上等他，就在他快要碰到你之前，掉到下面的杆子上并移动到他正下"
+"方。\n"
+"\n"
+"既然设计是非传统的，不妨考虑非传统地玩这一关：使用键盘更容易完成掉落并从下方"
+"穿过的动作（更容易，但仍然很难）。一旦你在金字塔内部的砖块上方拿到最后一块宝"
+"藏，请暂停游戏并切换回鼠标模式。"
 
 #: gamedata/game_CM.txt:132
 #, kde-format
@@ -473,11 +588,23 @@ msgid ""
 "and dig out the square to your right.  Wait for the mummy to fall, get his "
 "treasure, and race up the ladder to confront five mummies blocking the exit."
 msgstr ""
+"阿努比斯（Inpu）是埃及的来世之神。\n"
+"\n"
+"要获取阿努比斯双耳之间的宝藏，挖开木乃伊左侧的两列砖块并站在木乃伊顶部。向左"
+"离开木乃伊的同时向右挖掘。木乃伊应该会掉进最右侧列的坑中。现在挖开左侧的两"
+"列，直到你连接到梯子之眼。从眼睛最右侧的梯子向下移动，你会掉到下方的杆子"
+"上。\n"
+"\n"
+"要获取右耳内部的宝藏，挖开两格高砖柱中较高的那个，掉落到右侧的两格高砖柱上。"
+"向左移动并挖开第二个两格高砖柱。现在向右移动并挖开一格高砖柱，释放木乃伊。再"
+"向右移动一格并挖开三块砖，这样你就有了一个两格宽的立足点。向左移动并挖开你右"
+"侧的方块。等待木乃伊掉落，拿到他的宝藏，然后飞速爬上梯子，面对五只堵住出口的"
+"木乃伊。"
 
 #: gamedata/game_CM.txt:140
 #, kde-format
 msgid "Pyramid of Treasure"
-msgstr ""
+msgstr "宝藏金字塔"
 
 #: gamedata/game_CM.txt:141
 #, kde-format
@@ -488,6 +615,11 @@ msgid ""
 "In this pyramid, treasure is even in the air!  Lots of treasure, only three "
 "mummies - it can't be that hard, can it?"
 msgstr ""
+"努比亚是埃及黄金的主要来源。米坦尼国王图什拉塔曾声称，在埃及黄金“比泥土还"
+"多”。\n"
+"\n"
+"在这座金字塔中，甚至连空气中都有宝藏！大量的宝藏，只有三只木乃伊——应该不会太"
+"难，对吧？"
 
 #: gamedata/game_CM.txt:146
 #, kde-format
@@ -506,11 +638,16 @@ msgid ""
 "treasure under the left edge of the sarcophagus at the start - otherwise, "
 "there is no way to get it."
 msgstr ""
+"石棺是用于存放尸体的丧葬容器，通常由石头雕刻或切割而成。在古埃及，石棺构成了"
+"王室木乃伊的外部保护层，内部嵌套着多层棺材，并且通常由雪花石膏雕刻而成。\n"
+"\n"
+"如果你不想让这个关卡成为你的石棺，那么一开始就要拿到石棺左边缘下方的那块宝藏"
+"——否则，你将无法获得它。"
 
 #: gamedata/game_CM.txt:152
 #, kde-format
 msgid "The Parting of the Red Sea"
-msgstr ""
+msgstr "红海的分裂"
 
 #: gamedata/game_CM.txt:153
 #, kde-format
@@ -536,6 +673,19 @@ msgid ""
 "Note: It is possible to move up the wall of water to your left initially, "
 "but it is much harder."
 msgstr ""
+"《圣经》告诉我们，摩西分开海水以逃脱法老的追兵。在你洗劫了他祖先的金字塔之"
+"后，法老也派兵来追捕你，这应该不足为奇。\n"
+"\n"
+"幸运的是，只要掉在最后一块宝藏上，海水就会分开。但要逃脱法老的追兵就没那么容"
+"易了。首先，让你的英雄尽可能往下走，然后等待时机。接着，沿着右侧的水墙向上移"
+"动，穿过杆子到达中间，等待木乃伊到达水顶后再第二次跳下。\n"
+"\n"
+"这一次，立即沿着你左侧的水墙向上跑，从追击的木乃伊下方穿过。在左上方等待，那"
+"里右侧的木乃伊抓不到你。一旦你左侧的木乃伊到达顶部，第三次跳入海底（就连摩西"
+"也没经历过这么惊险的场面）。在最后一次登顶过程中通过木乃伊的技巧是，当它们像"
+"一列纵队从其中一个长梯掉落处落下时，从它们下方和左侧穿过。\n"
+"\n"
+"注意：一开始也可以沿着左侧的水墙向上移动，但那要困难得多。"
 
 #: gamedata/game_cnt.txt:2
 #, kde-format
@@ -555,6 +705,12 @@ msgid ""
 "These elegant and rather tricky Championship levels were composed by Steve "
 "Mann <smann at cgl uwaterloo ca>. You need to dig while falling sometimes."
 msgstr ""
+"本游戏基于计数，从0到16（十六进制下为0到10）。第一关没有金块也没有敌人：问题"
+"在于找到出路并进入下一关。此后，每关的敌人和金块数量各增加1个。每一关的名称对"
+"应于敌人数量、金块数量以及布局中出现的数字。\n"
+"\n"
+"这些优雅而相当棘手的锦标赛关卡由Steve Mann <smann at cgl uwaterloo ca>创作。"
+"有时你需要在下落过程中挖掘。"
 
 #: gamedata/game_cnt.txt:8
 #, kde-format
@@ -573,6 +729,11 @@ msgid ""
 "bricks and immediately moving right to get into the 0.  The timing is fairly "
 "tight."
 msgstr ""
+"唯一的挑战是进入“0”的内部，这是通往出口的唯一路径。\n"
+"\n"
+"进入“0”的内部需要爬上之字形梯子的顶部，挖掉“0”左边缘的五块砖，迅速跑回之字形"
+"梯子的顶部，越过杆子，从你刚挖开的砖块处落下，并立即向右移动进入“0”。时机的把"
+"握相当紧凑。"
 
 #: gamedata/game_cnt.txt:14
 #, kde-format
@@ -596,6 +757,15 @@ msgid ""
 "into the pit on the right of the 1.  The third way is to destroy the enemy "
 "and hope he reappears over the right side of the 1."
 msgstr ""
+"获取金块需要在正确的地点进行多次挖掘。不过，请看下一段。\n"
+"\n"
+"要出去，你必须让敌人越过“1”的顶部并掉进底部的坑里。有三种方法可以做到这一点。"
+"第一种也是最合理的方法是，在“1”右上角上方的杆子上等待，直到敌人几乎追上你，然"
+"后向右移动，在到达“1”的底部时向右挖掘。\n"
+"\n"
+"第二种方法涉及把握挖掘金块（或金块原位置）的时机；在正确的时间移动到金块上会"
+"导致敌人掉进“1”右侧的坑里。第三种方法是消灭敌人，并希望他在“1”的右侧重新出"
+"现。"
 
 #: gamedata/game_cnt.txt:22
 #, kde-format
@@ -609,6 +779,8 @@ msgid ""
 "either side as you fall.  Immediately dig the square that was just below the "
 "gold and step in.  The false floor will drop you to the bottom."
 msgstr ""
+"要获取最左侧的金块，请从上方掉落到金块上，下落时向任一侧移动一格。立即挖开金"
+"块正下方的方块并走进去。假地板会让你掉到底部。"
 
 #: gamedata/game_cnt.txt:26
 #, kde-format
@@ -623,11 +795,13 @@ msgid ""
 "entice an enemy to follow you, then step across the enemy to reach the "
 "ladder."
 msgstr ""
+"拿到所有金块后，唯一的出路是左侧最高的梯子，但它没有与任何东西相连。要到达"
+"它，你需要引诱一个敌人跟随你，然后跨过敌人去够到梯子。"
 
 #: gamedata/game_cnt.txt:30
 #, kde-format
 msgid "Four"
-msgstr ""
+msgstr "四"
 
 #: gamedata/game_cnt.txt:31
 #, kde-format
@@ -641,6 +815,11 @@ msgid ""
 "top of the ladders shaped like a 4.  This will allow you enough time to "
 "reach the ladders before the enemies cut you off."
 msgstr ""
+"一开始，你需要迅速跑到右侧的地板上。你需要困住一些敌人（运气好的话，在这个过"
+"程中你会得到一块金块），但你应该能够轻松爬上右侧呈“4”字形的梯子。\n"
+"\n"
+"在从“4”中获取金块时，等待敌人到达呈“4”字形梯子的顶部。这将让你有足够的时间在"
+"敌人切断你的退路之前到达梯子。"
 
 #: gamedata/game_cnt.txt:36
 #, kde-format
@@ -658,6 +837,10 @@ msgid ""
 "the long ladder drops next to you.  Then climb up and to the right to get up "
 "the big ladder."
 msgstr ""
+"一开始，爬下第一组梯子，并在最下面的部分等待，直到敌人各就各位。然后掉到地板"
+"上，瞄准右侧底部有分叉的大梯子。这个分叉是让你通过上方敌人的关键：在左侧横档"
+"的地板水平处等待（不要在地板水平以下！），直到长梯子上的敌人掉到你旁边。然后"
+"向右上方爬，爬上大梯子。"
 
 #: gamedata/game_cnt.txt:40
 #, kde-format
@@ -678,6 +861,12 @@ msgid ""
 "and wait for them to come over the poles.  Then drop to the floor and cross "
 "to the ladder."
 msgstr ""
+"这一关的第一个技巧是把握时机，在敌人爬上“6”左侧的梯子时穿过“6”的底部。一旦你"
+"上了梯子，敌人就会顺着梯子向上爬离你而去，所以你只需要等到梯子下方没有敌人"
+"时，再挖穿“6”的底部。\n"
+"\n"
+"第二个技巧是想办法把所有敌人从屏幕左侧的梯子上引开。一种方法是坐在中间大“6”的"
+"顶部，等待它们越过杆子过来。然后掉到地板上，穿过过去到达梯子。"
 
 #: gamedata/game_cnt.txt:46
 #, kde-format
@@ -691,6 +880,8 @@ msgid ""
 "the left most square of the top of the 7 and wait there until enemies fill "
 "the holes on top of the 7."
 msgstr ""
+"“7”顶部的金块是主要的挑战。一开始，爬上“7”顶部最左侧的方块并在那里等待，直到"
+"敌人填满“7”顶部的坑洞。"
 
 #: gamedata/game_cnt.txt:50
 #, kde-format
@@ -711,6 +902,13 @@ msgid ""
 "You can clear your final escape ladder by hitting the floor again, on the "
 "far right."
 msgstr ""
+"通过谨慎的移动和把握时机，你可以引诱两个敌人到最左侧的梯子上并把他们留在那"
+"里，同时你去获取最高的五块金块。\n"
+"\n"
+"最低的三块金块必须一次性收集完毕，但你可能需要先将敌人逼向“8”的右侧，以避免在"
+"梯子出现且你落到地板上时遇到麻烦。\n"
+"\n"
+"你可以通过在最右侧再次撞击地板来清空你最后的逃生梯子。"
 
 #: gamedata/game_cnt.txt:58
 #, kde-format
@@ -733,6 +931,13 @@ msgid ""
 "gold down.  Grab it, dig to the right, drop down to the pole and escape as "
 "quickly as you can."
 msgstr ""
+"一开始，尽快下落到达地板。在底部挖几个坑以延缓敌人爬上梯子。然后在周围没有敌"
+"人的时候，抓取“9”左侧的两块金块，在抓取这两块中较高的那块后，挖掘进入“9”内"
+"部。\n"
+"\n"
+"要获取“9”底部的金块，站在左侧的敌人上，向左挖并向右移动。两个敌人将开始向左移"
+"动、掉落并爬上梯子。当第一个敌人卡在你刚挖的地方时，跳进“9”的最低部分并向左"
+"挖。下一个敌人会把金块带下来。抓住它，向右挖，掉到杆子上并尽快逃生。"
 
 #: gamedata/game_cnt.txt:64
 #, kde-format
@@ -746,6 +951,8 @@ msgid ""
 "they will get loose when the hidden ladders appear.  Dropping to the floor "
 "during your escape can help clear your path to the top right."
 msgstr ""
+"你可以将几个敌人困在左下角和右下角的坑里，但当隐藏的梯子出现时，他们就会挣"
+"脱。在逃生过程中掉到地板上可以帮助你清除通往右上角的道路。"
 
 #: gamedata/game_cnt.txt:68
 #, kde-format
@@ -774,6 +981,17 @@ msgid ""
 "to the top right of the H of ladders in the middle.  This will cause all the "
 "enemies not in the far right section to move into the left section."
 msgstr ""
+"首先获取呈“11”字形的杆子左下方的金块，然后抓取中间“11”字形左侧“1”底部的金块。"
+"现在掉到双重高墙左侧的地板上。敌人会掉落到不同的区域。现在你需要做三件事：获"
+"取左侧和中间区域的金块，在地板上时从你右侧的敌人那里夺取金块，并尽可能多地将"
+"敌人引诱到“11”左侧的区域。\n"
+"\n"
+"前两项任务相对容易：最后一项任务可以通过几种方式完成。如果你沿着中间的梯子向"
+"上跑并向左移动，你可以在杆子右侧上方等待（可能掉落在杆子上），并一次从中间区"
+"域引诱几个敌人到左侧区域。在此过程中，你还可以顺便捡起一两块金块。\n"
+"\n"
+"一旦你拿到了所有的金块（除了“11”右侧的金块），跑到中间呈“H”字形梯子的右上方。"
+"这将导致所有不在最右侧区域的敌人移动到左侧区域。"
 
 #: gamedata/game_cnt.txt:76
 #, kde-format
@@ -812,6 +1030,26 @@ msgid ""
 "last, you should be able to escape without much difficultly.  Otherwise, the "
 "enemies trapped on the far left will cut off your escape route."
 msgstr ""
+"这是一个节奏缓慢的关卡，需要花费大量时间等待敌人移动到你想要的位置。\n"
+"\n"
+"一开始，在最近的敌人下落时掉落到它身上，并移动到右侧的杆子上，获取它们正下方"
+"的金块。在掉落到这块金块上之前，务必等待下方敌人阵型出现空档。\n"
+"\n"
+"右侧由12个方块组成的网格非常有用。如果你在这个网格上但低于其顶部，爬上网格左"
+"侧梯子的敌人就不会掉落到网格上并追赶你。你可以在网格底部附近等待，直到敌人移"
+"动到左下角砖块和混凝土坑的上方，然后你就可以掉到地板上。这将导致敌人掉进坑里"
+"并被困住。\n"
+"\n"
+"另一个有用的技巧是在最左侧的梯子顶部（即你开始关卡的地方）等待。任何距离足够"
+"远的敌人都会跑过方块网格的顶部，掉进右侧的被困区域。\n"
+"\n"
+"要获取最左侧地板区域的金块，你需要用敌人填满第二块地板区域，并挖开阻挡最左侧"
+"区域敌人的方块。你可能需要放弃那块金块（即让携带金块的敌人进入挖开的方块并在"
+"那里被消灭），不过如果你真的想要，也有可能拿到这块金块。\n"
+"\n"
+"如果你把最左侧悬空的金块留到最后，那么很容易逃到顶部。或者，如果你把“2”内部的"
+"金块留到最后，你应该能够毫不费力地逃脱。否则，被困在最左侧的敌人会切断你的逃"
+"生路线。"
 
 #: gamedata/game_cnt.txt:90
 #, kde-format
@@ -836,6 +1074,16 @@ msgid ""
 "reasonable choice is the one held by the three enemies in the lowest leg of "
 "the 3, as is the one in the center arm of the 3."
 msgstr ""
+"一开始，在最左侧梯子的左侧（或者更好的是右侧）分支顶部等待，直到中间的敌人爬"
+"到中间梯子的中部。然后掉到水平梯子上，一直向右移动并掉到地板上，从而困住几个"
+"敌人。\n"
+"\n"
+"为了从不同地方获取金块，你必须把大部分敌人从被困的地方放出来。特别是，你必须"
+"释放被困在地板左半部分的敌人，才能拿到至少一块金块。\n"
+"\n"
+"一旦你捡起最后一块金块，敌人就会涌向中间梯子，所以你必须决定最后捡起哪一块金"
+"块。一个合理的选择是“3”最下方分支中由三个敌人拿着的那块，以及“3”中间臂里的那"
+"块。"
 
 #: gamedata/game_cnt.txt:98
 #, kde-format
@@ -860,6 +1108,17 @@ msgid ""
 "of gold in or near the floating 14 at middle right.  Then you can run up the "
 "ladder that appears there."
 msgstr ""
+"四个技巧：首先，直到游戏快结束时再挖出被困在左侧“4”里的敌人（如果有人被困在中"
+"间的“4”里也是如此）——这样可以减少需要对付的敌人数量。\n"
+"\n"
+"其次，你需要骑在敌人头顶上往下走，才能拿到左侧“4”里被困的金块以及中间悬空的金"
+"块。\n"
+"\n"
+"第三，当你释放右侧“4”上的敌人（以及可能左侧“4”里的两个敌人）时，你可能会发现"
+"进行双重挖掘并放弃那些金块会更容易些。\n"
+"\n"
+"最后，如果将中右侧悬空“14”内部或附近的一块金块留到最后拿，那么最后逃生会最容"
+"易。然后你就可以顺着那里出现的梯子爬上去。"
 
 #: gamedata/game_cnt.txt:108
 #, kde-format
@@ -881,6 +1140,13 @@ msgid ""
 "are falling toward the base of the 1 you will be able to rush up the ladder "
 "to the left of the 1 and get the gold to the left of the 1."
 msgstr ""
+"两个提示：如果你在左侧两个梯子中的一个上等待，位置在悬挂于两个梯子之间的金块"
+"下方一格，中间的敌人就会跳进“5”的底部。这应该能让你轻松拿到“1”和“5”之间的金"
+"块。\n"
+"\n"
+"其次，如果你在“1”右侧的底部等待，“1”左侧两个梯子右侧的敌人就会从杆子上跳"
+"到“1”底部的另一半上。如果你在“1”和“5”之间的高处等待，然后跳到“1”的底部，当敌"
+"人向“1”的底部下落时，你将能够冲上“1”左侧的梯子并拿到“1”左侧的金块。"
 
 #: gamedata/game_cnt.txt:114
 #, kde-format
@@ -913,6 +1179,20 @@ msgid ""
 "passing through the middle false floor on the 1 and exiting via the ladders "
 "on the left of the 1."
 msgstr ""
+"“1”左侧的那一列需要快速跑下去再跑上来，并且在两个方向上都要小心躲避敌人。\n"
+"\n"
+"要获取“6”中间的金块，掉落到“6”的“O”形部分的顶部，向右移动/向左挖，然后立即向"
+"左移动并向左挖，以拖延可能抓住你的敌人。不过，你可能希望把这块金块留到最后，"
+"以免过早释放另外两个敌人；尽管如此，还是有可能让两个敌人在那个区域再次把自己"
+"困住的。\n"
+"\n"
+"要获取右下角敌人持有的金块，挖开他们左侧阻挡的方块，爬上梯子，挖掉“6”的右侧，"
+"掉进去，向左跑并挖掉“6”左侧的一个方块，然后掉到地板上。时机非常紧迫——右下角区"
+"域只有一两个敌人能够移动到左侧的下一个区域。你仍然需要挖开“6”的底部来获取他们"
+"的金块，但这很直接，尽管由于“6”左侧徘徊的敌人而显得有些手忙脚乱。\n"
+"\n"
+"一旦你拿到了所有的金块，你可能会发现最简单的退出方式是通过“1”中间的假地板，然"
+"后通过“1”左侧的梯子退出。"
 
 #. i18n:
 #. NOTES: Files 'gamedata/game_*.txt' are KGoldrunner DATA files.  They
@@ -947,7 +1227,7 @@ msgstr ""
 #: gamedata/game_ende.txt:31
 #, kde-format
 msgid "TRANSLATORS: Please see the notes in the translation comment."
-msgstr ""
+msgstr "译者注：请查看翻译注释中的说明。"
 
 #: gamedata/game_fd.txt:2
 #, kde-format
@@ -983,6 +1263,13 @@ msgid ""
 "composed by Gabriel Miltschitzky [gabriel dot miltschitzky at freenet de]. "
 "You need to dig while falling sometimes."
 msgstr ""
+"因盗窃以及多次抢劫和困住敌人而被捕，你被关进了监狱。\n"
+"\n"
+"但这里的警察冷酷无情，如果你试图越狱，他们杀了你也不会有一丝愧疚……所以要小"
+"心，最重要的是：动作要快——否则就是死路一条！\n"
+"\n"
+"这些锦标赛关卡采用快速且奇特的 KGoldrunner 规则，由 Gabriel Miltschitzky "
+"[gabriel dot miltschitzky at freenet de] 创作。有时你需要在下落时进行挖掘。"
 
 #: gamedata/game_GMEP.txt:10
 #, kde-format
@@ -997,6 +1284,9 @@ msgid ""
 "It is very easy to escape from this prison, because the guards themselves "
 "are trapped and cannot touch you..."
 msgstr ""
+"正如关卡名称所说，完全没必要慌张。\n"
+"\n"
+"从这个监狱逃脱非常容易，因为守卫们自己被困住了，无法碰到你……"
 
 #: gamedata/game_GMEP.txt:16
 #, kde-format
@@ -1011,6 +1301,10 @@ msgid ""
 "The trick is to tie up your enemies. If you can make each one fall onto a "
 "concrete block, that might help. On the other hand, you can just run a lot..."
 msgstr ""
+"重获自由后，你需要从某处弄点钱。\n"
+"\n"
+"诀窍是拖住你的敌人。如果你能让每个敌人掉到混凝土块上，那可能会有帮助。另一方"
+"面，你也可以多跑跑……"
 
 #: gamedata/game_GMEP.txt:22
 #, kde-format
@@ -1025,11 +1319,14 @@ msgid ""
 "When you reach the ladders on the right, wait for one guard to jump, then "
 "walk over his head to fetch the gold."
 msgstr ""
+"他们可能很无情，但他们的行为是可预测的。\n"
+"\n"
+"当你到达右边的梯子时，等一个守卫跳下来，然后从他的头顶走过去拿金子。"
 
 #: gamedata/game_GMEP.txt:28
 #, kde-format
 msgid "Falling Enemies (1) - Finding A Way"
-msgstr ""
+msgstr "掉落的敌人 (1) - 寻找出路"
 
 #: gamedata/game_GMEP.txt:29
 #, kde-format
@@ -1039,21 +1336,24 @@ msgid ""
 "If there is more than one gap to cross, first make the enemies walk right, "
 "then start walking on their heads."
 msgstr ""
+"利用你的敌人，从他们头顶走过去。\n"
+"\n"
+"如果有不止一个缺口要跨越，先让敌人向右走，然后开始从他们头顶走过去。"
 
 #: gamedata/game_GMEP.txt:34
 #, kde-format
 msgid "Falling Enemies (2) - Digging"
-msgstr ""
+msgstr "掉落的敌人 (2) - 挖掘"
 
 #: gamedata/game_GMEP.txt:35
 #, kde-format
 msgid "Start the level with a click. The rest should be self-explanatory..."
-msgstr ""
+msgstr "点击开始关卡。剩下的应该不言而喻……"
 
 #: gamedata/game_GMEP.txt:38
 #, kde-format
 msgid "Falling Enemies (3) - Hidden Ladders"
-msgstr ""
+msgstr "掉落的敌人 (3) - 隐藏的梯子"
 
 #: gamedata/game_GMEP.txt:39
 #, kde-format
@@ -1066,11 +1366,17 @@ msgid ""
 "You will have to trap the leaders while you wait for the others. On the way "
 "up, keep an eye out for more reborn enemies."
 msgstr ""
+"这次他们更聪明了，会从上方掉下来砸向你。\n"
+"\n"
+"首先，挖掉去拿金块路上的所有砖块。\n"
+"\n"
+"之后，跑回中间等待重生的敌人掉下来。在等待其他敌人的同时，你必须困住领头的。"
+"在上去的路上，留意更多重生的敌人。"
 
 #: gamedata/game_GMEP.txt:46
 #, kde-format
 msgid "Imprisoned Guards"
-msgstr ""
+msgstr "被囚禁的守卫"
 
 #: gamedata/game_GMEP.txt:47
 #, kde-format
@@ -1078,6 +1384,7 @@ msgid ""
 "It is easy enough to break into the main structure, but to collect all the "
 "gold and get out again, you will need to walk on an enemy's head."
 msgstr ""
+"闯入主结构足够容易，但要收集所有的金块并再次出去，你需要从敌人的头顶走过去。"
 
 #: gamedata/game_GMEP.txt:50
 #, kde-format
@@ -1092,11 +1399,14 @@ msgid ""
 "Now you are free again and may do whatever you please. Everything except "
 "stealing the gold again, needless to say..."
 msgstr ""
+"在最近的几关里你逃脱得很漂亮。\n"
+"\n"
+"现在你又自由了，可以做任何你想做的事。不用说，除了再次偷金子……"
 
 #: gamedata/game_GMEP.txt:56
 #, kde-format
 msgid "Dig Your Way Out"
-msgstr ""
+msgstr "挖出一条出路"
 
 #: gamedata/game_GMEP.txt:57
 #, kde-format
@@ -1110,18 +1420,24 @@ msgid ""
 "succeed if you know the way and do not hesitate. There is not much time to "
 "spare..."
 msgstr ""
+"没有守卫你还在求助？\n"
+"\n"
+"好吧，你可以得到帮助。\n"
+"\n"
+"挖掉横杆旁边的砖块。当你掉下来时，迅速找到回到横杆的路，这样你就可以跨进壁龛"
+"里。当然，只有当你知道路并且毫不犹豫时才能成功。没有太多时间可以浪费……"
 
 #: gamedata/game_GMEP.txt:64
 #, kde-format
 msgid "An Unpleasant Cellmate"
-msgstr ""
+msgstr "讨厌的狱友"
 
 #: gamedata/game_GMEP.txt:65
 #, kde-format
 msgid ""
 "Click to start the level and he will be trapped before he can do you any "
 "harm."
-msgstr ""
+msgstr "点击开始关卡，他会在对你造成任何伤害之前被困住。"
 
 #: gamedata/game_GMEP.txt:68
 #, kde-format
@@ -1133,7 +1449,7 @@ msgstr "守株待兔"
 msgid ""
 "They will not do anything to you if you stay where you are. They just want "
 "to protect their gold."
-msgstr ""
+msgstr "如果你待在原地，他们不会对你做任何事。他们只是想保护他们的金子。"
 
 #: gamedata/game_GMEP.txt:72
 #, kde-format
@@ -1165,6 +1481,21 @@ msgid ""
 "rightmost ladders to the first brick you dug (hoping it has not closed by "
 "now), then head right and on up to the exit."
 msgstr ""
+"这个关卡很难，但绝对不是不可能。\n"
+"\n"
+"通过把第一组守卫引到底部来摆脱他们。方法如下。走到最低的梯子处，在最右侧的低"
+"梯子上停留片刻，然后迅速向左返回，这样只有一个敌人在跟着你。在最左侧的低梯子"
+"上等待，直到他也到达最低的梯子处，然后迅速向上并向左爬。他会跳到地上。对这个"
+"位置的所有守卫重复这个技巧。\n"
+"\n"
+"下一个守卫应该很容易通过，但在那之后你就得费点力气了……当你爬上混凝土旁边的梯"
+"子时，守卫会开始向最左侧的梯子跑并折返。你必须找到合适的时机骑在他的头上通"
+"过。\n"
+"\n"
+"最后一部分需要进行一些挖掘。首先从左侧的假砖隧道掉下去，经过时别忘了拿走金"
+"块。然后爬上长梯子。向右数的第三块砖是个陷阱。掉进去，然后在下落时向右挖并向"
+"左挖五次。继续向下。挖开上方有空隙的两块砖中较低的那块，爬上最右侧的梯子到达"
+"你挖的第一块砖（希望它现在还没有闭合），然后向右走并向上到达出口。"
 
 #: gamedata/game_GMEP.txt:82
 #, kde-format
@@ -1183,7 +1514,7 @@ msgstr ""
 #: gamedata/game_GMEP.txt:86
 #, kde-format
 msgid "Teamwork (1) - The Liberation"
-msgstr ""
+msgstr "团队合作 (1) - 解放"
 
 #: gamedata/game_GMEP.txt:87
 #, kde-format
@@ -1206,21 +1537,33 @@ msgid ""
 "Better be nice to your team mate: you will probably have to get along with "
 "him for the next couple of levels..."
 msgstr ""
+"你需要第一个敌人帮你越狱。\n"
+"\n"
+"左侧的金块只需要把握好一点时机。\n"
+"\n"
+"当你向上并向右走时，确保你的队友没有掉进混凝土坑里。为了收集右侧的三块金块，"
+"尽量让他留在左侧的梯子上，这样你就可以跳过他的头顶去拿金块。\n"
+"\n"
+"当你向上并向左走时，有一架立在混凝土柱子上的梯子。从你朋友的头顶上走过去以到"
+"达那里，并待在他上方。你左侧的第一块砖是个陷阱。踩着他的头顶走，这样掉进陷阱"
+"的是他而不是你。但如果你想到达最高的梯子，你必须再次解放他。\n"
+"\n"
+"最好对你的队友友好一点：在接下来的几个关卡里，你可能不得不与他和睦相处……"
 
 #: gamedata/game_GMEP.txt:98
 #, kde-format
 msgid "Teamwork (2) - Diving Platforms"
-msgstr ""
+msgstr "团队合作 (2) - 跳水平台"
 
 #: gamedata/game_GMEP.txt:99
 #, kde-format
 msgid "Start running immediately or you are doomed!"
-msgstr ""
+msgstr "立即开始奔跑，否则你死定了！"
 
 #: gamedata/game_GMEP.txt:102
 #, kde-format
 msgid "Teamwork (3) - The Final Escape"
-msgstr ""
+msgstr "团队合作 (3) - 最终逃脱"
 
 #: gamedata/game_GMEP.txt:103
 #, kde-format
@@ -1231,6 +1574,9 @@ msgid ""
 "Sorry, I cannot help you further. There is nothing more to the level than "
 "sleight of hand."
 msgstr ""
+"这是你和朋友合作的最后一关。我认为他帮了你足够多，值得被解放。\n"
+"\n"
+"抱歉，我无法进一步帮助你。这一关除了手法敏捷之外没有别的诀窍。"
 
 #: gamedata/game_GMGR.txt:2
 #, kde-format
@@ -1245,11 +1591,15 @@ msgid ""
 "\n"
 "Created by Gabriel Miltschitzky [gabriel dot miltschitzky at freenet de]"
 msgstr ""
+"一些采用传统规则的小型关卡，可能需要一段时间才能解开。有时你需要在坠落时挖"
+"掘。\n"
+"\n"
+"由 Gabriel Miltschitzky 创作 [gabriel dot miltschitzky at freenet de]"
 
 #: gamedata/game_GMGR.txt:8
 #, kde-format
 msgid "Too Easy?"
-msgstr ""
+msgstr "太简单？"
 
 #: gamedata/game_GMGR.txt:9
 #, kde-format
@@ -1266,11 +1616,20 @@ msgid ""
 "easier to avoid, so you will have to find them yourself. You know, you can "
 "always press 'Q' to restart the level."
 msgstr ""
+"这看起来可能相当简单直接，但不幸的是并非如此，因为在通往金块的路上有许多假"
+"砖。\n"
+"\n"
+"在下落时挖开第一块砖，然后从那里掉下去，爬上梯子并等待敌人跳进坑里。现在你可"
+"以掉在他的头上并向左走。跳进左边的坑里，并在下落时挖开另一块砖。这将使你能够"
+"在横杆上继续向左走。\n"
+"\n"
+"当然，路上仍然有很多陷阱，但它们更容易避开，所以你得自己找到它们。你知道的，"
+"你随时可以按“Q”键重新开始关卡。"
 
 #: gamedata/game_GMGR.txt:16
 #, kde-format
 msgid "Have A Nice Flight..."
-msgstr ""
+msgstr "飞行愉快……"
 
 #: gamedata/game_GMGR.txt:17
 #, kde-format
@@ -1280,6 +1639,9 @@ msgid ""
 "Just put the mouse in the upper left corner and the hero will automatically "
 "finish the level."
 msgstr ""
+"这应该不太难。\n"
+"\n"
+"只需将鼠标放在左上角，英雄就会自动完成这一关。"
 
 #: gamedata/game_GMGR.txt:22
 #, kde-format
@@ -1303,11 +1665,13 @@ msgid ""
 "way down. It is easier to control the enemies when you are on the lower "
 "levels."
 msgstr ""
+"你必须先收集你右边的金块。然后试着挖一条下去的路。当你在较低的楼层时，更容易"
+"控制敌人。"
 
 #: gamedata/game_GMGR.txt:30
 #, kde-format
 msgid "A Hectic Enemy"
-msgstr ""
+msgstr "忙碌的敌人"
 
 #: gamedata/game_GMGR.txt:31
 #, kde-format
@@ -1322,11 +1686,19 @@ msgid ""
 "Two important notes: do not let the enemy fall onto the middle row of "
 "ladders and leave the gold down there till last."
 msgstr ""
+"你不需要动作很快。你只需要知道如何躲避敌人。\n"
+"\n"
+"通过跳到下层，你可以让敌人在你下落时在一个梯子上上下下地跑。你一到达下层，敌"
+"人就会跟着来，但你会有时间去收集一些金块，或者从他身边过去并转移到另一个区"
+"域。\n"
+"\n"
+"两个重要的注意事项：不要让敌人掉到中间一排的梯子上，并把那里的金块留到最后再"
+"拿。"
 
 #: gamedata/game_GMGR.txt:38
 #, kde-format
 msgid "Don't Wake Them Up"
-msgstr ""
+msgstr "别把他们吵醒"
 
 #: gamedata/game_GMGR.txt:39
 #, kde-format
@@ -1345,11 +1717,20 @@ msgid ""
 "getting past them by moving up a ladder just before they reach you. Then "
 "walk over their heads. Good luck!"
 msgstr ""
+"这不太容易，因为有太多的敌人堵住了关卡唯一的出口。\n"
+"\n"
+"通过他们身边的最好方法是从右侧上去，等待直到大多数敌人都爬上中间的梯子。然"
+"后，通过上下移动，试着把他们聚拢在一起。最后掉到最低层，等待他们也这样做。当"
+"第一批敌人到达时，向上跑并试着赶在其他敌人之前到达最高的混凝土坑。你可能需要"
+"尝试几次才能成功。\n"
+"\n"
+"当只有一两个敌人堵住出口时，你可以试着在他们到达你面前之前爬上梯子来通过。然"
+"后从他们头顶上走过去。祝你好运！"
 
 #: gamedata/game_GMGR.txt:46
 #, kde-format
 msgid "On The Brink"
-msgstr ""
+msgstr "千钧一发"
 
 #: gamedata/game_GMGR.txt:47
 #, kde-format
@@ -1359,11 +1740,14 @@ msgid ""
 "Before entering any of the structures on the right, make sure you have an "
 "escape route."
 msgstr ""
+"等还是不等？好吧，试试看……\n"
+"\n"
+"在进入右边的任何结构之前，确保你有逃生路线。"
 
 #: gamedata/game_GMGR.txt:52
 #, kde-format
 msgid "Dropping Enemies"
-msgstr ""
+msgstr "掉落的敌人"
 
 #: gamedata/game_GMGR.txt:53
 #, kde-format
@@ -1371,11 +1755,13 @@ msgid ""
 "No, there is no special trick for solving this level.\n"
 "Just be faster than your enemies."
 msgstr ""
+"不，解开这一关没有特殊的诀窍。\n"
+"只需比你的敌人更快。"
 
 #: gamedata/game_GMGR.txt:57
 #, kde-format
 msgid "The Big Maze"
-msgstr ""
+msgstr "巨型迷宫"
 
 #: gamedata/game_GMGR.txt:58
 #, kde-format
@@ -1387,11 +1773,16 @@ msgid ""
 "digging through. If you go all the way round, the enemy will chase you and "
 "block your exit."
 msgstr ""
+"你可以通过找到一块假砖并从中掉下去来避开一些敌人。至于其他敌人，你必须找到一"
+"个可以挖掘的地方或者绕过他们。\n"
+"\n"
+"你必须通过挖掘到达左侧梯子上方单独的一块金块。如果你绕远路，敌人会追赶你并堵"
+"住你的出口。"
 
 #: gamedata/game_GMGR.txt:63
 #, kde-format
 msgid "Hurry Up!"
-msgstr ""
+msgstr "快点！"
 
 #: gamedata/game_GMGR.txt:64
 #, kde-format
@@ -1403,11 +1794,15 @@ msgid ""
 "You are not done yet, because you have to reach the gold before the second "
 "enemy arrives. So speed up!"
 msgstr ""
+"正如关卡名称告诉你的那样，你不应该逗留太久。立即跑动，挖开第一块砖并让敌人掉"
+"进去，然后跑到第二块砖并挖穿它。\n"
+"\n"
+"你还没有完成任务，因为你必须在第二个敌人到达之前拿到金块。所以加速吧！"
 
 #: gamedata/game_GMGR.txt:69
 #, kde-format
 msgid "Two Useful Enemies"
-msgstr ""
+msgstr "两个有用的敌人"
 
 #: gamedata/game_GMGR.txt:70
 #, kde-format
@@ -1421,11 +1816,16 @@ msgid ""
 "the trap, then run over the bricks above, dig through to the remaining gold "
 "and get out fast.\n"
 msgstr ""
+"要脱离你下方的混凝土结构，先向下走，等待敌人，然后从他的头顶上走过去并逃脱。"
+"对第二个敌人使用类似的技巧。\n"
+"\n"
+"底部附近砖块上的一排金块需要多思考一下。因为其中一块砖是陷阱，你需要挖开直到"
+"陷阱的所有砖块，然后在上面的砖块上跑过，挖穿到达剩余的金块并迅速出去。\n"
 
 #: gamedata/game_GMGR.txt:76
 #, kde-format
 msgid "The Prison"
-msgstr ""
+msgstr "监狱"
 
 #: gamedata/game_GMGR.txt:77
 #, kde-format
@@ -1437,12 +1837,17 @@ msgid ""
 "\n"
 "You are free again!"
 msgstr ""
+"当你到达敌人处时，拿走所有的金块。然后挖开其中一块砖，跳进去并立即向两侧挖"
+"掘。在10次中有9次，你两侧的敌人会被困住。现在踩到其中一个敌人身上，挖开中间的"
+"砖块并跳过去。\n"
+"\n"
+"你再次自由了！"
 
 #: gamedata/game_GMGR.txt:82 gamedata/game_GotD.txt:237
 #: gamedata/game_plws.txt:116
 #, kde-format
 msgid "Free Fall"
-msgstr ""
+msgstr "自由落体"
 
 #: gamedata/game_GMGR.txt:83
 #, kde-format
@@ -1454,11 +1859,15 @@ msgid ""
 "into their arms, and not too late, because then you will not reach the other "
 "side."
 msgstr ""
+"这需要把握一点时机。\n"
+"\n"
+"当你进入混凝土中的凹处时，等待合适的时机从敌人头顶上走过去：不要太早，因为你"
+"会直接走到他们怀里；也不要太晚，因为那样你就到不了另一边了。"
 
 #: gamedata/game_GMGR.txt:88
 #, kde-format
 msgid "Two Friends"
-msgstr ""
+msgstr "两个朋友"
 
 #: gamedata/game_GMGR.txt:89
 #, kde-format
@@ -1476,6 +1885,16 @@ msgid ""
 "tube, run up the ladder and wait for the enemy to fall in. Now you can ride "
 "on his head and step to the right to take the gold."
 msgstr ""
+"利用好你的朋友。\n"
+"\n"
+"把他挖出来，然后从他的头顶上走过去，到达你左下方的横杆。在拿走左上角的金块"
+"后，再次让你的朋友自由。\n"
+"\n"
+"当他向你跑来并掉进坑里时，跳到他的头上，然后在踩着他的头顶行走时收集五块金"
+"块。你需要调整你的速度以匹配他的速度。\n"
+"\n"
+"要到达假砖管旁边的金块，跳过管子，爬上梯子并等待敌人掉进去。现在你可以骑在他"
+"的头上并向右迈步去拿金块。"
 
 #: gamedata/game_GMGR.txt:98 gamedata/game_plwv.txt:9
 #, kde-format
@@ -1489,11 +1908,14 @@ msgid ""
 "\n"
 "But it is not impossible."
 msgstr ""
+"这次没有提示！\n"
+"\n"
+"但也不是不可能。"
 
 #: gamedata/game_GMGR.txt:104
 #, kde-format
 msgid "The Wall"
-msgstr ""
+msgstr "高墙"
 
 #: gamedata/game_GMGR.txt:105
 #, kde-format
@@ -1509,11 +1931,20 @@ msgid ""
 "\n"
 "Trial and error..."
 msgstr ""
+"只有一架梯子能通到墙顶，而要到达那里你需要一个敌人。因此，你必须在下落时一路"
+"向右和向左挖掘直到地板。\n"
+"\n"
+"在墙的另一边，你必须在地面上等待，直到敌人几乎到达你面前，然后非常快地向上"
+"跑。\n"
+"\n"
+"但是你怎么到另一边去呢？\n"
+"\n"
+"不断尝试……"
 
 #: gamedata/game_GMGR.txt:114
 #, kde-format
 msgid "Snakepits"
-msgstr ""
+msgstr "蛇坑"
 
 #: gamedata/game_GMGR.txt:115
 #, kde-format
@@ -1525,11 +1956,16 @@ msgid ""
 "To make the enemies in the boxes on the left move into position as you make "
 "your escape, just stand at the same height on one side or the other."
 msgstr ""
+"在你到达梯子并穿过中间区域向下走时，你需要释放五个敌人，不多也不少。他们将帮"
+"助形成一座通往左侧出现的梯子的桥。\n"
+"\n"
+"为了在你逃脱时让左侧盒子里的敌人移动到合适的位置，只需站在另一侧相同的高度即"
+"可。"
 
 #: gamedata/game_GMGR.txt:120
 #, kde-format
 msgid "Get In And Up"
-msgstr ""
+msgstr "进入并向上"
 
 #: gamedata/game_GMGR.txt:121
 #, kde-format
@@ -1538,21 +1974,23 @@ msgid ""
 "towards you. When they are nearly upon you, run up, go left and enter the "
 "building. Take the two pieces of gold and dig yourself through."
 msgstr ""
+"在你到达第一个梯子后，向下走并等待敌人向你跑来。当他们几乎到达你面前时，向上"
+"跑，向左走并进入建筑物。拿走两块金块并挖穿出去。"
 
 #: gamedata/game_GMGR.txt:124
 #, kde-format
 msgid "No Way Out"
-msgstr ""
+msgstr "无路可逃"
 
 #: gamedata/game_GMGR.txt:125
 #, kde-format
 msgid "You have to dig before you take the gold and before the ladders appear."
-msgstr ""
+msgstr "你必须先挖洞，再去拿金子，并在梯子出现之前完成这一切。"
 
 #: gamedata/game_GMGR.txt:128
 #, kde-format
 msgid "How To Get There"
-msgstr ""
+msgstr "如何到达"
 
 #: gamedata/game_GMGR.txt:129
 #, kde-format
@@ -1571,11 +2009,21 @@ msgid ""
 "\n"
 "The timing is very tight. The tiniest hesitation will kill you!"
 msgstr ""
+"首先，你必须找到一条通往左上角的路。\n"
+"\n"
+"当你到达时，你下方有两架梯子，一个很短，另一个较长。它们之间有一列砖块。上面"
+"两块是真砖：其余的是一管陷阱，你必须穿过它。\n"
+"\n"
+"在右侧挖穿两列砖块，向左迈步并爬上梯子。向左跳并在下落时挖开两块砖。向右跑回"
+"去，但要挖开最后一块砖，因为它左边的那块是陷阱。爬上大梯子，向左走并挖开小梯"
+"子上方的砖块。掉到上面，然后向右走并从管子里掉下去。\n"
+"\n"
+"时机非常紧迫。最微小的犹豫都会要了你的命！"
 
 #: gamedata/game_GMGR.txt:138
 #, kde-format
 msgid "The Bull"
-msgstr ""
+msgstr "公牛"
 
 #: gamedata/game_GMGR.txt:139
 #, kde-format
@@ -1590,11 +2038,17 @@ msgid ""
 "the last falling enemy. Be quick, because you can only reach the five pieces "
 "of gold on the left by riding on an enemy."
 msgstr ""
+"要拿到左侧的金块，你需要非常好的时机把握，类似于“自由落体”关卡，只是稍微难一"
+"点。试着找到合适的时机从敌人的头顶上跑过去。\n"
+"\n"
+"在右侧，首先挖开两块单独的砖，让敌人向左跑进坑里。踩在他的头上，在下落时同时"
+"向两侧挖掘，然后向左跑，拿走金块，跑回来并踩到最后那个正在下落的敌人身上。动"
+"作要快，因为你只能通过骑在敌人身上才能到达左侧的五块金块。"
 
 #: gamedata/game_GMGR.txt:144
 #, kde-format
 msgid "Long Way Up"
-msgstr ""
+msgstr "漫漫登山路"
 
 #: gamedata/game_GMGR.txt:145
 #, kde-format
@@ -1610,16 +2064,23 @@ msgid ""
 "The rest is a bit hard, but it is easy to understand how to do it. In "
 "general, it is best to avoid killing enemies."
 msgstr ""
+"你必须爬上梯子金字塔并从敌人的头顶上跑过去。你需要更多的运气而不是技巧。在向"
+"上爬之前最好先等一会儿。\n"
+"\n"
+"要拿到中心附近陷阱上方的单独金块，把敌人挖出来，然后向下并向左走到大横杆处。"
+"敌人会填满陷阱下面的坑，这样你就可以轻松拿到金块了。\n"
+"\n"
+"剩下的部分有点难，但很容易理解该怎么做。一般来说，最好避免杀死敌人。"
 
 #: gamedata/game_GMGR.txt:152
 #, kde-format
 msgid "A Little Present To Say Goodbye"
-msgstr ""
+msgstr "临别小礼"
 
 #: gamedata/game_GMGR.txt:153
 #, kde-format
 msgid "After some very hard levels, maybe you would like an easy one. Goodbye!"
-msgstr ""
+msgstr "经历了几个高难度关卡后，也许你会想玩个轻松的。再见！"
 
 #: gamedata/game_GotD.txt:1
 #, kde-format
@@ -1637,7 +2098,7 @@ msgstr ""
 #: gamedata/game_GotD.txt:3
 #, kde-format
 msgid "Gold Of The Living Dead"
-msgstr ""
+msgstr "活死人之金"
 
 #: gamedata/game_GotD.txt:4
 #, kde-format
@@ -1649,11 +2110,16 @@ msgid ""
 "Fifty Championship levels, including hints and recorded solutions, from "
 "Gabriel Miltschitzky, April 2021."
 msgstr ""
+"僵尸末日已经降临，你是地球上最后一个活着的人类，但僵尸们仍然拥有大量的黄金。"
+"然而，作为僵尸，他们对你比财宝更感兴趣……\n"
+"\n"
+"来自 Gabriel Miltschitzky 于 2021 年 4 月创作的五十个锦标赛关卡，包含提示和录"
+"制的通关方案。"
 
 #: gamedata/game_GotD.txt:9
 #, kde-format
 msgid "Last Person On Earth"
-msgstr ""
+msgstr "地球上最后一个人"
 
 #: gamedata/game_GotD.txt:10
 #, kde-format
@@ -1687,11 +2153,31 @@ msgid ""
 "give you more room for error, because you will not get killed when the brick "
 "refills."
 msgstr ""
+"你是唯一在僵尸末日中幸存下来的人类，却仍然只想着你的黄金？好吧，让我们看看这"
+"对你有什么好处……\n"
+"\n"
+"第一个提示：每个关卡都有录制的通关方案，所以有疑问时不妨看一看。第二个提示："
+"如果你不够聪明，没有在去拿金块之前准备好逃生路线，你很容易就会陷入困境。\n"
+"\n"
+"在右下角，你需要把握时机挖掘来准备那条逃生路线。挖开梯子旁边最高的那块砖，然"
+"后稍等片刻，就在上面那块砖重新填满之前，挖开它下面的砖块。这样你就能在返回时"
+"从上面那块砖上走过，并穿过下面的砖块。\n"
+"\n"
+"在中间的金块中，有一些可以抓住你的漏空砖（或陷阱）。最好先收集外侧几列的金"
+"块。在其他区域，你可能需要在穿过陷阱下落时进行挖掘。\n"
+"\n"
+"左下角相当忙乱。最左边金块的逃生路线在右侧，那里有两块金块。在你走向左边之"
+"前，先在那里留一个洞。为了拿到最左边的金块并及时返回，试着同时在你两侧挖"
+"洞。\n"
+"\n"
+"即使有这个提示，时机也会很紧迫。你可以通过只挖梯子旁边第三高的砖来节省一点时"
+"间。当你从左边退回来时，挖开右边挡住你出口的那块砖。这会给你更多的容错空间，"
+"因为当砖块重新填满时你不会死。"
 
 #: gamedata/game_GotD.txt:23
 #, kde-format
 msgid "A Little Digging Warm-Up"
-msgstr ""
+msgstr "挖掘热身"
 
 #: gamedata/game_GotD.txt:24
 #, kde-format
@@ -1705,11 +2191,16 @@ msgid ""
 "back out need you to dig bricks on both sides at the same time, by pressing "
 "both mouse keys."
 msgstr ""
+"这个关卡是练习后续关卡中所需的一些挖掘技巧的好机会。\n"
+"\n"
+"虽然它相当简单直接，但在最后有一个淘气的小陷阱在等着你。为了避免它，你必须从"
+"左侧过来收集金块，这是一个小小的挖掘时机谜题。最后走向金块并退出的步骤需要你"
+"同时挖掘两侧的砖块，方法是按下两个鼠标键。"
 
 #: gamedata/game_GotD.txt:29
 #, kde-format
 msgid "Patient Zero"
-msgstr ""
+msgstr "零号病人"
 
 #: gamedata/game_GotD.txt:30
 #, kde-format
@@ -1725,6 +2216,14 @@ msgid ""
 "P.S. Sometimes he appears somewhere he really should not. If so, you can "
 "only kill the hero and restart the level. Sorry for that one!"
 msgstr ""
+"小心！这是一个僵尸。你一放他出来，他就会试图杀了你！\n"
+"\n"
+"另一方面，也没有其他办法绕过他……\n"
+"\n"
+"然而，他并非完全没用。踩在他的头上可以让你拿到某些原本无法触及的金块。\n"
+"\n"
+"附注：有时他会出现在他真的不该出现的地方。如果是这样，你只能杀死英雄并重新开"
+"始关卡。对此感到抱歉！"
 
 #: gamedata/game_GotD.txt:39 gamedata/game_plws.txt:113
 #, kde-format
@@ -1734,7 +2233,7 @@ msgstr "锯齿"
 #: gamedata/game_GotD.txt:40
 #, kde-format
 msgid "This is as easy as it gets..."
-msgstr ""
+msgstr "这关再简单不过了..."
 
 #: gamedata/game_GotD.txt:43 gamedata/game_wad.txt:63
 #, kde-format
@@ -1748,11 +2247,13 @@ msgid ""
 "on top of a ladder until a zombie comes really close to you and then you "
 "sneak away beneath him at the right moment."
 msgstr ""
+"开局躲避僵尸可能是最难的部分。你需要在梯子顶端等待，直到僵尸离你非常近，然后"
+"在恰当的时机从它脚下溜走。"
 
 #: gamedata/game_GotD.txt:47
 #, kde-format
 msgid "Manipulation"
-msgstr ""
+msgstr "操控"
 
 #: gamedata/game_GotD.txt:48
 #, kde-format
@@ -1782,21 +2283,38 @@ msgid ""
 "right and wait there until they are near - the distance they keep if you do "
 "not change anything is ideal."
 msgstr ""
+"可以操纵僵尸朝其他方向行走，而不仅仅是朝你冲来。例如，如果你在梯子上位于它们"
+"下方（但不在梯子底部），它们可能会从你身边跑开。当你无处可挖时，掌握这个知识"
+"可能会救你一命，当你想爬上梯子进入下一层时也会非常有用。\n"
+"\n"
+"一种特殊情况是，当一个僵尸在梯子上紧挨着你下方，而另一个在你上方时。这时上面"
+"的那个不会跑开，而是会朝你下来。但通常他会在到达你面前之前转身。在游戏刚开始"
+"时你就会遇到这种情况，这需要强大的心理素质，但一旦你知道了它们的反应方式，处"
+"理起来应该不太难。\n"
+"\n"
+"另一个有用的技巧是站在某一层，但位于一个或多个僵尸的左侧或右侧较远处。如果没"
+"有直接通向你的路，它们可能会走到那一层并呆住不动，或者它们可能会跌跌撞撞地向"
+"你走来并掉进坑里——无论是永久的坑还是刚挖的坑。\n"
+"\n"
+"附注：当你在右下角的梯子上时，即使两个僵尸稍微分开一点，也有可能从他们头顶上"
+"走过去。事实上，关键是要让他们保持极小的距离，否则其中一个会踩在另一个的头"
+"上，导致你无法到达左侧通往顶部的梯子。只需径直走向右下角的梯子并在那里等待，"
+"直到他们靠近——如果你不做任何改变，他们保持的距离是理想的。"
 
 #: gamedata/game_GotD.txt:57
 #, kde-format
 msgid "Do Not Worry"
-msgstr ""
+msgstr "别担心"
 
 #: gamedata/game_GotD.txt:58
 #, kde-format
 msgid "Come on, they are completely harmless ;-)"
-msgstr ""
+msgstr "来吧，它们完全无害 ;-)"
 
 #: gamedata/game_GotD.txt:61
 #, kde-format
 msgid "They Are So Many!"
-msgstr ""
+msgstr "它们太多了！"
 
 #: gamedata/game_GotD.txt:62
 #, kde-format
@@ -1816,11 +2334,23 @@ msgid ""
 "somewhere. Given time, some of them will not appear above the bricks and "
 "will fall to the floor, which will make this level a bit easier for you."
 msgstr ""
+"你可能会意识到并非所有僵尸的速度都一样。那些聚集在较大群体中的僵尸比单独的僵"
+"尸要慢——至少是个小小的宽慰。\n"
+"\n"
+"它们也会拿走金块——这可能是它们前世的一种古老本能。\n"
+"\n"
+"然而，在这种情况下，这很有用，因为它们可以把金块带给你。\n"
+"\n"
+"深思熟虑地放置你的陷阱：你没有无限的空间来躲避它们。\n"
+"\n"
+"还要注意，僵尸在某种程度上是不死的：它们都会在某个地方重新出现。随着时间的推"
+"移，它们中的一些不会出现在砖块上方，而是会掉到地板上，这会让这个关卡对你来说"
+"稍微容易一些。"
 
 #: gamedata/game_GotD.txt:73
 #, kde-format
 msgid "Never Trust The H-Ladders"
-msgstr ""
+msgstr "永远不要相信H形梯子"
 
 #: gamedata/game_GotD.txt:74
 #, kde-format
@@ -1831,11 +2361,15 @@ msgid ""
 "heads. Going up immediately will help you to group them. Make sure no zombie "
 "is walking on the others' heads when you lure them towards you."
 msgstr ""
+"你觉得你的梯子太短了？\n"
+"\n"
+"在我看来，H形梯子足够高，可以让你从僵尸的头顶上爬过去。立即向上爬有助于你将它"
+"们聚集在一起。当你把它们引诱到你面前时，确保没有僵尸踩在其他僵尸的头上。"
 
 #: gamedata/game_GotD.txt:79
 #, kde-format
 msgid "Please Do Let Me Pass!"
-msgstr ""
+msgstr "请让我过去！"
 
 #: gamedata/game_GotD.txt:80
 #, kde-format
@@ -1848,11 +2382,16 @@ msgid ""
 "ladders. Find the right moment to get up and dig the bricks on the left, "
 "then you will be able to avoid him."
 msgstr ""
+"没有可以穿过的假砖，所以你必须用困难的方式来完成。绕过最后一个僵尸可能会带来"
+"某种挑战。\n"
+"\n"
+"记住，如果你在它们下方的梯子上，僵尸会从你身边跑开。这个僵尸会在梯子左侧的缺"
+"口旁边来回踱步。找到合适的时机向上爬并挖开左侧的砖块，然后你就能避开他。"
 
 #: gamedata/game_GotD.txt:85
 #, kde-format
 msgid "Three Little Pieces Of Elegance"
-msgstr ""
+msgstr "三块优雅的金块"
 
 #: gamedata/game_GotD.txt:86
 #, kde-format
@@ -1862,11 +2401,14 @@ msgid ""
 "it. In the first box, for example, this saves your life, because you can run "
 "over the upper brick and then trap the zombie."
 msgstr ""
+"在这里你面临着时机问题。在大多数情况下，你需要挖开一块砖，然后等待直到它即将"
+"重新填满之前，挖开它下面的砖块。例如，在第一个盒子里，这能救你的命，因为你可"
+"以从上面那块砖上跑过去，然后困住僵尸。"
 
 #: gamedata/game_GotD.txt:89
 #, kde-format
 msgid "Thieves"
-msgstr ""
+msgstr "小偷"
 
 #: gamedata/game_GotD.txt:90
 #, kde-format
@@ -1875,11 +2417,13 @@ msgid ""
 "of this level. The trick is to separate the zombies with the gold from the "
 "others and dig them in."
 msgstr ""
+"你会注意到从僵尸那里拿回金块是这个关卡最难的部分。诀窍是将带着金块的僵尸与其"
+"他僵尸分开并把它们挖在里面。"
 
 #: gamedata/game_GotD.txt:93
 #, kde-format
 msgid "Climbing And Falling"
-msgstr ""
+msgstr "攀爬与坠落"
 
 #: gamedata/game_GotD.txt:94
 #, kde-format
@@ -1896,11 +2440,20 @@ msgid ""
 "you wait for the zombie to fall down, is sometimes important - especially at "
 "the last gap."
 msgstr ""
+"在右侧，你需要最后一个僵尸跟着你。\n"
+"\n"
+"好吧，他可能有点不情愿，但别担心，如果他不知怎么有其他打算并走向了另一个方"
+"向，你总是可以回去的。\n"
+"\n"
+"为了确保他跟着你，你有时必须等到他几乎抓住你时再移动，否则他会转身。\n"
+"\n"
+"最后一条建议：在等待僵尸掉落时，你站在梯子上的确切高度有时很重要——尤其是在最"
+"后一个缺口处。"
 
 #: gamedata/game_GotD.txt:103
 #, kde-format
 msgid "Temple Of Gold"
-msgstr ""
+msgstr "黄金神庙"
 
 #: gamedata/game_GotD.txt:104
 #, kde-format
@@ -1921,11 +2474,22 @@ msgid ""
 "them. The place they start from when you lure them down is crucial. Trial "
 "and error will help you figure this one out."
 msgstr ""
+"拿到金块是较容易的部分：走到外面的神殿，从上方进入里面的神殿——从那里可以挖出"
+"一条通往金块的路。\n"
+"\n"
+"较难的部分是绕过僵尸。你无法一次绕过三个僵尸，所以解决办法是引诱大部分僵尸离"
+"开。\n"
+"\n"
+"把里面的神殿里的僵尸引诱到底部的坑里，然后把右边的僵尸弄进里面的神殿。试着把"
+"他弄到金块原来所在的地方。这样，把其他僵尸也弄进里面的神殿就更容易了。\n"
+"\n"
+"然而，僵尸有时会不太愿意去你想让它们去的地方。你引诱它们下来时它们出发的位置"
+"至关重要。通过反复尝试，你会找到解决办法。"
 
 #: gamedata/game_GotD.txt:113
 #, kde-format
 msgid "Always Know Your Way Out"
-msgstr ""
+msgstr "时刻牢记退路"
 
 #: gamedata/game_GotD.txt:114
 #, kde-format
@@ -1935,23 +2499,26 @@ msgid ""
 "This will be necessary a few times to let a zombie free on one side while "
 "you  escape to the other side."
 msgstr ""
+"你可以同时在两边挖洞。\n"
+"\n"
+"有时需要这样做，让僵尸在一边脱困，而你则趁机逃向另一边。"
 
 #: gamedata/game_GotD.txt:119
 #, kde-format
 msgid "Patience?"
-msgstr ""
+msgstr "耐心？"
 
 #: gamedata/game_GotD.txt:120
 #, kde-format
 msgid ""
 "Sometimes it is better to wait, but sometimes you should take what is yours "
 "before the zombies steal it."
-msgstr ""
+msgstr "有时等待更好，但有时你必须在僵尸偷走金子之前，先拿到属于你的东西。"
 
 #: gamedata/game_GotD.txt:123
 #, kde-format
 msgid "Lock Them Away!"
-msgstr ""
+msgstr "把它们锁起来！"
 
 #: gamedata/game_GotD.txt:124
 #, kde-format
@@ -1988,21 +2555,42 @@ msgid ""
 "right to get past the zombie and lure him into the gap on the right by going "
 "down the ladder to the same height."
 msgstr ""
+"你该如何对付第一个僵尸？梯子旁边有一块假砖，当他永远循环绕圈时会跳进那里。你"
+"绕过他的方法是在正确的时机（也就是他爬上梯子时）掉进陷阱里，然后迅速向左并向"
+"下走。\n"
+"\n"
+"现在你需要他来填补通往下一个梯子的缺口。你现在可能已经知道，可以操纵僵尸跳进"
+"这样的洞里。不幸的是，缺口下面的砖是一个陷阱，所以这个洞有两格深。这意味着在"
+"他陷得太深之前，你只有一小段时间可以从他头顶上跑过去。如果你挖开你身后的砖"
+"块，你可以多次尝试。这样，如果你不够快，你可以再次把他放出来。\n"
+"\n"
+"下一个区域是一个挖掘时机谜题，破解起来应该不太难。\n"
+"\n"
+"显然，第二个僵尸要被引入那个他无法造成任何伤害的洞里。\n"
+"\n"
+"你需要第三个僵尸为你抓取金块。在装有金块的盒子上方的梯子下面有两块假砖。一块"
+"紧挨着左边的梯子，你可以用它绕到敌人后面。如果你然后向下一步，他会穿过中间的"
+"陷阱并拿走金块。然后你必须通过挖开他把他引下来。确保他在路上不要掉落金块！\n"
+"\n"
+"在这之后，只剩下最后一个僵尸让你担心了。你会意识到，当你位于最左边梯子顶部下"
+"方一步时，他会朝你跑来。找到合适的时机从他头顶上走过去并到达下一个梯子。现在"
+"挖开紧挨着它的上面两块砖，向右跳以绕过僵尸，并通过下到同一高度的梯子把他引诱"
+"到右边的缺口里。"
 
 #: gamedata/game_GotD.txt:137
 #, kde-format
 msgid "Harder Than It Looks"
-msgstr ""
+msgstr "比看上去更难"
 
 #: gamedata/game_GotD.txt:138
 #, kde-format
 msgid "Timing is everything."
-msgstr ""
+msgstr "时机就是一切。"
 
 #: gamedata/game_GotD.txt:141
 #, kde-format
 msgid "Concrete Desert"
-msgstr ""
+msgstr "混凝土荒漠"
 
 #: gamedata/game_GotD.txt:142
 #, kde-format
@@ -2021,11 +2609,19 @@ msgid ""
 "\n"
 "Please watch the solution to get a better idea of how all this works."
 msgstr ""
+"爬上梯子，但要在与混凝土排同一水平线上稍微等一下。然后向左跑到第一个梯子。你"
+"需要在左边的僵尸之前到达那里，但上面的单个僵尸应该会在你身后掉下来。\n"
+"\n"
+"现在爬上梯子并向右走。在下一个梯子上向下一步，等待下面的僵尸经过，然后掉下来"
+"并回到你最初的梯子。向下一步，等待大多数僵尸从你头顶上经过。右边的梯子现在应"
+"该是最好的逃生路线，因为那里应该只剩下两个僵尸，而其余的都挤向左边。\n"
+"\n"
+"请观看通关方案以更好地了解这一切是如何运作的。"
 
 #: gamedata/game_GotD.txt:149
 #, kde-format
 msgid "Diagonal"
-msgstr ""
+msgstr "对角线"
 
 #: gamedata/game_GotD.txt:150
 #, kde-format
@@ -2039,11 +2635,17 @@ msgid ""
 "descending and taking as much gold as possible - never staying too long at "
 "the bottom!"
 msgstr ""
+"一般来说，最好让所有僵尸都留在原地。当然，你总是可以尝试把它们引诱到右边并把"
+"它们倒进其中一个坑里（不用说，在清空它们身上的金块之后），但这是一个相当复杂"
+"的过程。\n"
+"\n"
+"最好把它们引诱到它们对角线的最顶端，然后迅速下降并拿走尽可能多的金块——千万不"
+"要在底部停留太久！"
 
 #: gamedata/game_GotD.txt:155
 #, kde-format
 msgid "Give Me That Gold!"
-msgstr ""
+msgstr "把那金块给我！"
 
 #: gamedata/game_GotD.txt:156
 #, kde-format
@@ -2064,11 +2666,22 @@ msgid ""
 "he does not drop to the lower ladders with a piece of gold.  If he reappears "
 "near his original starting position, lucky you..."
 msgstr ""
+"你需要把其中一个僵尸引诱到坑里。当它们穿过假砖掉下来时，上面的僵尸可以从另一"
+"个僵尸的头顶上走过，从而进入坑里。\n"
+"\n"
+"僵尸的去向取决于你站在梯子上的位置以及它们之间的距离。太近它们会粘在一起，太"
+"远它们两个都会直接掉下来。\n"
+"\n"
+"为了能够从被困僵尸的头顶上跨过去并拿到金块，你必须穿过另一个僵尸头顶上的假砖"
+"掉下来。为了从盒子里退出来，在你掉落时挖开被困僵尸下面的砖。\n"
+"\n"
+"重新出现的僵尸可能会让你的生活有点困难。确保他没有拿着一块金块掉到下面的梯子"
+"上。如果他在他原来的起始位置附近重新出现，那你真幸运……"
 
 #: gamedata/game_GotD.txt:165
 #, kde-format
 msgid "Too Fast?"
-msgstr ""
+msgstr "太快了？"
 
 #: gamedata/game_GotD.txt:166
 #, kde-format
@@ -2079,33 +2692,37 @@ msgid ""
 "zombie: be quick. Wait for him to get close to you, then step down or up in "
 "the last moment and pass him."
 msgstr ""
+"释放僵尸并利用他到达左侧的金块。\n"
+"\n"
+"当你最终落在低处的梯子上时，只有一种方法能越过僵尸：动作要快。等他靠近你，然"
+"后在最后一刻向下或向上移动并越过他。"
 
 #: gamedata/game_GotD.txt:171
 #, kde-format
 msgid "Running Against Time"
-msgstr ""
+msgstr "与时间赛跑"
 
 #: gamedata/game_GotD.txt:172
 #, kde-format
 msgid "Be quicker than the zombies - otherwise they will eat you."
-msgstr ""
+msgstr "要比僵尸更快——否则它们会吃掉你。"
 
 #: gamedata/game_GotD.txt:175
 #, kde-format
 msgid "The Big Drop"
-msgstr ""
+msgstr "大落差"
 
 #: gamedata/game_GotD.txt:176
 #, kde-format
 msgid ""
 "The two columns of gold on the left need to be taken first. The rest can be "
 "collected on the way back up."
-msgstr ""
+msgstr "必须先拿左侧的两列金块。其余的可以在返回途中收集。"
 
 #: gamedata/game_GotD.txt:179
 #, kde-format
 msgid "Diving"
-msgstr ""
+msgstr "跳水"
 
 #: gamedata/game_GotD.txt:180
 #, kde-format
@@ -2119,11 +2736,17 @@ msgid ""
 "You might notice that there is not enough time to get the gold over on the "
 "right-hand side, so look for a short cut."
 msgstr ""
+"第17条规则：别当英雄！（引自电影《僵尸之地》）\n"
+"\n"
+"在向下游（快速下落）时，永远不要试图同时做两件事。例如，在左侧，需要一次下潜"
+"将僵尸引出他的洞穴，一次将他引出通道，还有一次去拿金块。\n"
+"\n"
+"你可能会注意到，在右侧拿金块的时间不够，所以找找看有没有捷径。"
 
 #: gamedata/game_GotD.txt:187
 #, kde-format
 msgid "Encircled"
-msgstr ""
+msgstr "被包围"
 
 #: gamedata/game_GotD.txt:188
 #, kde-format
@@ -2134,11 +2757,14 @@ msgid ""
 "is no real problem if zombies who have gold land in the pit: you can always "
 "release them later and get back the gold."
 msgstr ""
+"这个关卡的精髓是将没有金块的僵尸与其他僵尸分开，并将它们锁在坑里。因此，在任"
+"何僵尸拿到金块之前，尽可能多地拿到金块是有帮助的。如果拿了金块的僵尸掉进坑里"
+"也不是什么大问题：你总是可以稍后释放它们并拿回金块。"
 
 #: gamedata/game_GotD.txt:191
 #, kde-format
 msgid "Up And Down"
-msgstr ""
+msgstr "上上下下"
 
 #: gamedata/game_GotD.txt:192
 #, kde-format
@@ -2164,11 +2790,27 @@ msgid ""
 "Finally you have to collect the remaining gold from the zombies. Never land "
 "on the ground to the right of them."
 msgstr ""
+"底部最右边的三个梯子附近有假砖，所以你无法通过那种方式爬得很高。底部最左边的"
+"两个梯子可以通向更高处。\n"
+"\n"
+"要到那边去，你首先必须爬上最右边的梯子以躲避最近的僵尸。然后你可以拿走第二个"
+"梯子上方的金块。但在那架梯子的底部等待，直到下一个僵尸从左边到来，这样你就可"
+"以在最后一刻从他头顶上跨过去。\n"
+"\n"
+"现在爬上第三个梯子，拿走那里的金块，掉下来然后再爬上去。等待理想的时机跑向最"
+"左边的梯子。如果左边的一个僵尸在你后面追来，从他头顶上跨过去并开始你的奔"
+"跑。\n"
+"\n"
+"如果你无法到达左边，爬上中间的小梯子可以为你争取一些空间和时间。它也可能为你"
+"提供更短的向上路线——玩一下通关方案看看怎么做。\n"
+"\n"
+"现在尝试清空上层所有的金块，但要注意陷阱！最后，你必须从僵尸那里收集剩余的金"
+"块。千万不要落在它们右侧的地板上。"
 
 #: gamedata/game_GotD.txt:203 gamedata/game_lars.txt:44
 #, kde-format
 msgid "Do Not Fall Down"
-msgstr ""
+msgstr "不要掉下来"
 
 #: gamedata/game_GotD.txt:204
 #, kde-format
@@ -2178,11 +2820,14 @@ msgid ""
 "The last piece of gold can only be reached with the help of the zombie: the "
 "same goes for the ladders leading back to the top."
 msgstr ""
+"拿到每一块金块，否则你回去的路会被堵住。\n"
+"\n"
+"最后一块金块只能在僵尸的帮助下才能拿到：通向顶部的梯子也是如此。"
 
 #: gamedata/game_GotD.txt:209
 #, kde-format
 msgid "Surprise, Surprise"
-msgstr ""
+msgstr "惊喜，惊喜"
 
 #: gamedata/game_GotD.txt:210
 #, kde-format
@@ -2193,23 +2838,27 @@ msgid ""
 "route carefully before you dig down. Zombies can also be used to fill the "
 "gaps."
 msgstr ""
+"我不想破坏这份惊喜……\n"
+"\n"
+"然而，当你到达金块上方的砖块时，你应该在向下挖之前仔细规划一条逃生路线。僵尸"
+"也可以用来填补空隙。"
 
 #: gamedata/game_GotD.txt:215
 #, kde-format
 msgid "Busy Town"
-msgstr ""
+msgstr "繁忙的小镇"
 
 #: gamedata/game_GotD.txt:216
 #, kde-format
 msgid ""
 "If you are not too happy with that many zombies running around, there is "
 "more than one opportunity to get rid of them!"
-msgstr ""
+msgstr "如果你对这么多僵尸到处乱跑感到不满，这里不止一个机会可以摆脱它们！"
 
 #: gamedata/game_GotD.txt:219
 #, kde-format
 msgid "Jailbreak"
-msgstr ""
+msgstr "越狱"
 
 #: gamedata/game_GotD.txt:220
 #, kde-format
@@ -2218,11 +2867,13 @@ msgid ""
 "bottom, let all the zombies out of the prison. You might have to enter it "
 "again..."
 msgstr ""
+"利用假砖从僵尸下方滑走。当你到达底部时，把所有僵尸放出监狱。你可能还需要再次"
+"进入……"
 
 #: gamedata/game_GotD.txt:223
 #, kde-format
 msgid "Is It Really Worth It?"
-msgstr ""
+msgstr "真的值得吗？"
 
 #: gamedata/game_GotD.txt:224
 #, kde-format
@@ -2255,6 +2906,26 @@ msgid ""
 "downstairs long enough for them to start circling, then to go upstairs as "
 "quickly as possible, so as to step over their heads."
 msgstr ""
+"这个关卡依赖于僵尸的奇怪行为。值得观看通关方案来看看会发生什么。\n"
+"\n"
+"在你下到地板并收集金块后，会出现额外的梯子。这些梯子使你有可能通过把左边的僵"
+"尸引诱到你的坑里，然后爬上右边的梯子并从他头顶上走过去来躲避他。你应该尽快完"
+"成这一步。\n"
+"\n"
+"现在在左边的一架短梯子或混凝土块的顶部等待。这将导致左边的一些僵尸爬到你上方"
+"并从那里掉下来。只有当你足够快地到达这一点时，它们才会这样做。\n"
+"\n"
+"当所有四个僵尸都在下落时，向上爬并在混凝土坑的右侧等待，直到僵尸上来并再次填"
+"满它。然后换到另一边，在混凝土的左侧等待。它们将开始这种令人毛骨悚然的僵尸"
+"舞……\n"
+"\n"
+"走到梯子的顶部，从它们头顶上跨过去，来到一排短梯子处。在最左边短梯子的顶部等"
+"待，当它们开始绕圈时再次从它们头顶上跨过去。你现在应该已经在通向右侧的梯子上"
+"了。\n"
+"\n"
+"右边的僵尸处理起来有点棘手。去到与上面的僵尸相同的高度会使它们开始绕圈，但一"
+"旦你走到它们上方，它们就会停止。这需要非常好的时机把握：在楼下等待足够长的时"
+"间让它们开始绕圈，然后尽可能快地去楼上，以便从它们头顶上跨过去。"
 
 #: gamedata/game_GotD.txt:238
 #, kde-format
@@ -2296,11 +2967,37 @@ msgid ""
 "left when collecting the gold. One last hint: if a zombie drops some gold, "
 "collect it on your next trip, before it gets picked up again."
 msgstr ""
+"面对现实吧：当僵尸来找你时，那个无处可逃或无处可挖的地板不是你想要的地方。然"
+"而，每次你收集一些金块时，你最终都会在那里。诀窍是在你跑到它们下方并跑向其中"
+"一个侧边梯子时，让僵尸在你头顶上坠落。\n"
+"\n"
+"一种可能性是在梯子（但不是最外侧的梯子）顶部附近等待，直到僵尸也聚集在高处。"
+"然后下降，尽可能多地带上金块并迅速返回梯子。如果你运气好，当你到达那里时僵尸"
+"还会在半空中。\n"
+"\n"
+"如果其中一个僵尸在你之前到达了梯子，试着往上爬。这通常会使僵尸从你身边跑开，"
+"也许还会从一边出去并掉下来。僵尸只会爬到他认为是最近的出口的地方，但他不太懂"
+"重力……在右边，梯子旁边有一根横杆，这没问题，但在左边，梯子旁边有一块金块，僵"
+"尸认为它们可以在上面走，所以如果你把它们推上梯子，它们只会走过它一个空格。\n"
+"\n"
+"如果你运气好，僵尸会在你到达那里之前拿走那块金块。或者当你到达时它们可能离得"
+"有些距离，所以很容易收集。如果做不到，你必须把僵尸推得比金块高一点，然后迅速"
+"跑上去，向侧面下潜并收集金块。之后，你必须跑回梯子，把它们推上去越过横杆，推"
+"得更高，那是它们的新出口点。\n"
+"\n"
+"另一种可能性，速度更快但也许风险更大，是在你想收集的一系列金块上方等待，直到"
+"僵尸到达侧边梯子上它们的出口点上方，然后掉下来并收集金块，要么停留在你最后一"
+"个混凝土块上，要么在僵尸到达它们的出口时正在下落。然后它们会离开梯子并掉下"
+"来，而你从它们下方跑过并再次爬上梯子。\n"
+"\n"
+"这些可能性在“自由落体”的录制通关方案中得到了演示，但它用的是困难的方法：在收"
+"集金块时，实际上从右到左工作更容易。最后一个提示：如果僵尸掉落了一些金块，在"
+"你下次行程中收集它，在它再次被拿走之前。"
 
 #: gamedata/game_GotD.txt:251
 #, kde-format
 msgid "The Passage"
-msgstr ""
+msgstr "通道"
 
 #: gamedata/game_GotD.txt:252
 #, kde-format
@@ -2327,11 +3024,26 @@ msgid ""
 "as the pit and wait for the zombie to walk over you and fall in. Then you "
 "are free to go."
 msgstr ""
+"你需要先从右边的金块开始，这意味着你必须躲避小通道里的僵尸。\n"
+"\n"
+"在那边，你无法取回下面的金块（你可以进去，但无法退出来）。所以你需要把僵尸引"
+"诱到坑里，并通过挖开他左边的砖块并将他引诱进去，从而连同金块一起杀死他。有时"
+"他会变聪明并在被困之前掉落金块，所以你必须重复整个过程。一开始就快速移动会使"
+"这种情况不太可能发生……\n"
+"\n"
+"当僵尸在顶部重新出现时，把他引诱到左边，绕过他，并确保在你挖穿双排砖块时他跟"
+"着你。\n"
+"\n"
+"对于最后一块金块，把僵尸引诱到混凝土洞穴里，骑在他头上，拿走金块，并在隐藏的"
+"梯子出现时尽可能快地出来。这可能是最难的部分。\n"
+"\n"
+"当你到达出口梯子前的坑时，下到与坑相同的高度并等待僵尸从你身上走过并掉进去。"
+"然后你就可以自由离开了。"
 
 #: gamedata/game_GotD.txt:263
 #, kde-format
 msgid "Out Of My Way!"
-msgstr ""
+msgstr "别挡我的路！"
 
 #: gamedata/game_GotD.txt:264
 #, kde-format
@@ -2342,11 +3054,15 @@ msgid ""
 "After you are past the last one, let them fall onto the concrete, then "
 "collecting the gold will be a cakewalk."
 msgstr ""
+"从僵尸下方通过更容易。等到一个僵尸真的离你很近时（等到最后一刻），然后切换过"
+"去。\n"
+"\n"
+"在你通过最后一个僵尸后，让他们掉到混凝土上，然后收集金块将是小菜一碟。"
 
 #: gamedata/game_GotD.txt:269
 #, kde-format
 msgid "Waking Up The Dead"
-msgstr ""
+msgstr "唤醒死者"
 
 #: gamedata/game_GotD.txt:270
 #, kde-format
@@ -2364,11 +3080,19 @@ msgid ""
 "You will need to group the second wave of zombies before you can get past "
 "them."
 msgstr ""
+"你会意识到僵尸在水平移动之前，会先垂直向你的方向移动。这意味着大多数时候它们"
+"会直线向上移动。利用这一点在它们旁边下降。\n"
+"\n"
+"当然，第一波僵尸太多了，仅凭这个技巧无法通过，所以你应该先把几个僵尸引诱到小"
+"洞里。然后先向上移动让它们攀爬，然后再下降。然而，下降在开始时需要一点之字形"
+"移动，因为僵尸不会排成一条直线。\n"
+"\n"
+"在你能通过第二波僵尸之前，你需要将他们聚集在一起。"
 
 #: gamedata/game_GotD.txt:277
 #, kde-format
 msgid "Zombie Lemmings"
-msgstr ""
+msgstr "僵尸旅鼠"
 
 #: gamedata/game_GotD.txt:278
 #, kde-format
@@ -2383,21 +3107,28 @@ msgid ""
 "over a zombie as you climb the pop-up ladders, note that the zombies use the "
 "same trick themselves to come after you, so you will have to do it twice."
 msgstr ""
+"你通过走在僵尸的头上来向上走。只有最后两个变得困难，因为你在那里需要精确的时"
+"机。\n"
+"\n"
+"从右边的金块开始。以箱子底部五个金块中间的那个结束。\n"
+"\n"
+"如果你想知道为什么当你在爬弹出梯子时，有两组需要跨过僵尸的 h 型梯子，请注意僵"
+"尸自己也会使用同样的技巧来追赶你，所以你必须做两次。"
 
 #: gamedata/game_GotD.txt:285
 #, kde-format
 msgid "Death Trap"
-msgstr ""
+msgstr "死亡陷阱"
 
 #: gamedata/game_GotD.txt:286
 #, kde-format
 msgid "Rule Number 22: When in doubt, know your way out!"
-msgstr ""
+msgstr "第 22 条规则：如有疑问，要知道你的出路！"
 
 #: gamedata/game_GotD.txt:289 gamedata/game_plws.txt:227
 #, kde-format
 msgid "Overcrowding"
-msgstr ""
+msgstr "过度拥挤"
 
 #: gamedata/game_GotD.txt:290
 #, kde-format
@@ -2407,11 +3138,14 @@ msgid ""
 "as possible before anyone else. You might not manage to get every piece "
 "before them, but there are some places where it is easier to rob them."
 msgstr ""
+"僵尸最终会将自己聚集在一起，这使你更容易避开它们，但更难偷走它们的金块。最好"
+"在其他任何人之前获得尽可能多的金块。你可能无法在他们之前拿到每一块，但有些地"
+"方更容易抢劫他们。"
 
 #: gamedata/game_GotD.txt:293
 #, kde-format
 msgid "Fear Of Heights"
-msgstr ""
+msgstr "恐高症"
 
 #: gamedata/game_GotD.txt:294
 #, kde-format
@@ -2432,21 +3166,32 @@ msgid ""
 "to go inside more frequently than try to get everything at once and be "
 "locked in..."
 msgstr ""
+"当你走在两个僵尸的头上向左走时，会有另一个僵尸在某个时刻向你的方向移动。立即"
+"向左跳并跑过他，否则你将无法向下移动到梯子。\n"
+"\n"
+"最好在一次奔跑中收集中间所有的金块（有一个例外），否则从僵尸那里拿回一些金块"
+"将是一项漫长而令人疲惫的工作。\n"
+"\n"
+"当你到达底部时，如果你通过在大梯子底部等待足够长的时间让每个僵尸向同一个方向"
+"移动，可能会派上用场。\n"
+"\n"
+"至于箱子里的挖掘时机谜题，接受我的建议，多进去几次比试图一次拿到所有东西并被"
+"锁在里面更好……"
 
 #: gamedata/game_GotD.txt:303
 #, kde-format
 msgid "Raining Zombies"
-msgstr ""
+msgstr "僵尸如雨"
 
 #: gamedata/game_GotD.txt:304
 #, kde-format
 msgid "Let us see if you have learned your lesson about zombies and ladders..."
-msgstr ""
+msgstr "让我们看看，关于僵尸和梯子，你是否已经吸取了教训……"
 
 #: gamedata/game_GotD.txt:307
 #, kde-format
 msgid "A Desperate Jump"
-msgstr ""
+msgstr "拼死一跃"
 
 #: gamedata/game_GotD.txt:308
 #, kde-format
@@ -2456,21 +3201,24 @@ msgid ""
 "\n"
 "To get past the other zombies, you sometimes need to run over their heads."
 msgstr ""
+"等僵尸爬到梯子顶端、正要往下爬的那一刻——那就是你起跳的时机。\n"
+"\n"
+"要想越过其他僵尸，有时你得从他们头顶跑过去。"
 
 #: gamedata/game_GotD.txt:313
 #, kde-format
 msgid "Among Zombies"
-msgstr ""
+msgstr "身陷僵尸群"
 
 #: gamedata/game_GotD.txt:314
 #, kde-format
 msgid "All it takes is good strong nerves..."
-msgstr ""
+msgstr "所需要的只是一根足够坚强的神经……"
 
 #: gamedata/game_GotD.txt:317
 #, kde-format
 msgid "The Horde"
-msgstr ""
+msgstr "僵尸大军"
 
 #: gamedata/game_GotD.txt:318
 #, kde-format
@@ -2479,23 +3227,26 @@ msgid ""
 "\n"
 "Hurry up and do those puzzles. The clock is ticking..."
 msgstr ""
+"僵尸就是这样的东西：爬得越慢，越瘆人。\n"
+"\n"
+"抓紧时间解谜吧，时间在一分一秒地流逝……"
 
 #: gamedata/game_GotD.txt:323
 #, kde-format
 msgid "Dance With Death"
-msgstr ""
+msgstr "与死神共舞"
 
 #: gamedata/game_GotD.txt:324
 #, kde-format
 msgid ""
 "The only way to get the gold is to ride the whole way on his head. Yee-hah! "
 "Ride him cowboy!"
-msgstr ""
+msgstr "拿到金子的唯一办法，就是全程骑在他的头顶上。嘿哈！骑上他，牛仔！"
 
 #: gamedata/game_GotD.txt:327
 #, kde-format
 msgid "Zombie Invaders"
-msgstr ""
+msgstr "僵尸入侵者"
 
 #: gamedata/game_GotD.txt:328
 #, kde-format
@@ -2503,11 +3254,12 @@ msgid ""
 "Watch what happens if you climb up a ladder on the side, but only to where "
 "you are level with the bricks the zombies are walking on..."
 msgstr ""
+"看看会发生什么：如果你爬上旁边的梯子，但只爬到与僵尸脚下所踩的砖齐平的位置……"
 
 #: gamedata/game_GotD.txt:331
 #, kde-format
 msgid "Just Survive"
-msgstr ""
+msgstr "只求活命"
 
 #: gamedata/game_GotD.txt:332
 #, kde-format
@@ -2516,11 +3268,13 @@ msgid ""
 "who are on their own and not in a row with the others will ruin your day. "
 "Therefore the left side is easier, because there are fewer lone zombies. "
 msgstr ""
+"躲开僵尸其实比你想的更容易。只有那几只形单影只、没有和其他僵尸排成一列的僵尸"
+"才会坏了你的事。因此左边更容易，因为那边落单的僵尸更少。"
 
 #: gamedata/game_GotD.txt:335
 #, kde-format
 msgid "Death Race"
-msgstr ""
+msgstr "死亡竞速"
 
 #: gamedata/game_GotD.txt:336
 #, kde-format
@@ -2528,11 +3282,13 @@ msgid ""
 "You can distract the zombie from running down when you are on the same level "
 "as him. Who said it had to be fair play?"
 msgstr ""
+"当你和僵尸处于同一水平高度时，就能吸引他、让他不往下跑。谁说过非得公平竞赛"
+"了？"
 
 #: gamedata/game_GotD.txt:339
 #, kde-format
 msgid "Zombie Free Zone"
-msgstr ""
+msgstr "僵尸禁区"
 
 #: gamedata/game_GotD.txt:340
 #, kde-format
@@ -2540,11 +3296,13 @@ msgid ""
 "Finally, you have escaped the horrors of the zombie-infested world. Now that "
 "you are in the zombie-free zone, nothing can go wrong, can it?"
 msgstr ""
+"终于，你逃离了僵尸横行的恐怖世界。如今身处僵尸禁区，总该不会再出什么岔子了"
+"吧？"
 
 #: gamedata/game_GotD.txt:343
 #, kde-format
 msgid "The End"
-msgstr ""
+msgstr "终局"
 
 #: gamedata/game_GotD.txt:344
 #, kde-format
@@ -2555,11 +3313,16 @@ msgid ""
 "\n"
 "Or have you?"
 msgstr ""
+"恭喜！！！！\n"
+"\n"
+"你已经征服了《活死人黄金》游戏的所有关卡！！！\n"
+"\n"
+"还是说，你并没有？"
 
 #: gamedata/game_GRII.txt:2
 #, kde-format
 msgid "Gold Rush II"
-msgstr ""
+msgstr "淘金热 II"
 
 #: gamedata/game_GRII.txt:3
 #, kde-format
@@ -2577,11 +3340,21 @@ msgid ""
 "doubt, use menu item 'Move->Show a Solution' to watch solutions provided by "
 "the author."
 msgstr ""
+"这 20 个关卡比第一代《淘金热》拥有更困难的挑战、更复杂的谜题和更严苛的时机要"
+"求。它们不适合胆小的人。和以前一样，有时你需要在下落时进行挖掘。祝你玩得开"
+"心！\n"
+"\n"
+"由 Gabriel Miltschitzky [gabriel dot miltschitzky at googlemail dot com] 创"
+"作，他也提供了录制的通关方案。\n"
+"\n"
+"在尝试《淘金热 II》之前，最好先玩第一代《淘金热》的关卡，因为你会用到许多在那"
+"里更容易学习的技巧。《淘金热》和《淘金热 II》中没有任何关卡是不可能完成的。如"
+"有疑问，请使用菜单项“移动->显示解决方案”来观看作者提供的通关方案。"
 
 #: gamedata/game_GRII.txt:10
 #, kde-format
 msgid "A Big Start"
-msgstr ""
+msgstr "宏大的开局"
 
 #: gamedata/game_GRII.txt:11
 #, kde-format
@@ -2600,11 +3373,21 @@ msgid ""
 "\n"
 "Your escape further upwards depends on your speed and dexterity."
 msgstr ""
+"在向左走之前稍等片刻。这样，通过走在敌人头上，你会更容易拿到金块。\n"
+"\n"
+"当梯子出现时，迅速踏上梯子。现在，在你能到达最高的梯子之前，你将不得不借助敌"
+"人的帮助跨越两个缺口。\n"
+"\n"
+"你如何做到这一点取决于当你踏上第一个梯子时有多少敌人在跟着你。最好的情况是有"
+"两个敌人，这样你就可以走回他们身上跨越第一个缺口，然后短暂停顿，同时他们在下"
+"一个缺口上形成一座桥。\n"
+"\n"
+"你进一步向上的逃生取决于你的速度和敏捷度。"
 
 #: gamedata/game_GRII.txt:20
 #, kde-format
 msgid "Teamwork"
-msgstr ""
+msgstr "团队合作"
 
 #: gamedata/game_GRII.txt:21
 #, kde-format
@@ -2624,23 +3407,33 @@ msgid ""
 "moves up and down on the top rungs, choose the right moment to walk over his "
 "head and reach the gold at the top right. The rest is easy."
 msgstr ""
+"右边的金块只是速度和敏捷度的问题。下层的金块也是如此。\n"
+"\n"
+"要到达左边横杆上方的金块，当你的敌人沿着横杆移动时，走在他的头上。\n"
+"\n"
+"中间的金块需要更多的思考。当敌人正在爬左中部的长梯子时，向右跳并挖开横杆左边"
+"的砖块。上楼并等待敌人，然后骑在他的头上，拿上金块，挖开三块砖并进入中央结"
+"构。\n"
+"\n"
+"当你在右边出现时，等待敌人爬上梯子。当他在最上面的几级梯子上上下下移动时，选"
+"择合适的时机走过他的头并到达右上角的金块。剩下的就很容易了。"
 
 #: gamedata/game_GRII.txt:30
 #, kde-format
 msgid "Watch Out For Traps"
-msgstr ""
+msgstr "小心陷阱"
 
 #: gamedata/game_GRII.txt:31
 #, kde-format
 msgid ""
 "Use the four enemies to fill up the false bricks you will find on your way "
 "up the ladders."
-msgstr ""
+msgstr "利用四个敌人来填满你在爬梯子途中会遇到的假砖。"
 
 #: gamedata/game_GRII.txt:34
 #, kde-format
 msgid "Easy Prey"
-msgstr ""
+msgstr "容易的猎物"
 
 #: gamedata/game_GRII.txt:35
 #, kde-format
@@ -2655,11 +3448,18 @@ msgid ""
 "Furthermore some of the bricks are traps, so you can sometimes take a short "
 "cut. But you should not count on it."
 msgstr ""
+"这并不难。主要任务是防止任何敌人拿到一块金块。如果你先收集容易拿到的金块，这"
+"比看起来要容易。\n"
+"\n"
+"尝试将敌人聚集在一起会有帮助。如果你在屏障的另一边，你可以通过上下移动来聚集"
+"他们。\n"
+"\n"
+"此外，有些砖块是陷阱，所以有时你可以走捷径。但你不应该指望它。"
 
 #: gamedata/game_GRII.txt:42
 #, kde-format
 msgid "The Gold Mine"
-msgstr ""
+msgstr "金矿"
 
 #: gamedata/game_GRII.txt:43
 #, kde-format
@@ -2674,11 +3474,18 @@ msgid ""
 "you start digging down to the gold, because you will not have time to "
 "reflect when you are inside the big pit..."
 msgstr ""
+"当然，底部的金块需要最后拿。\n"
+"\n"
+"在收集较高处的金块时，把一些敌人引进坑里可能会有用，但在去拿最后一块金块之前"
+"别忘了把他们放出来。\n"
+"\n"
+"至于底部的金块，在你开始向下挖向金块之前，先想好逃跑路线可能在哪里，因为当你"
+"在大坑里面时，你将没有时间思考……"
 
 #: gamedata/game_GRII.txt:50 gamedata/game_plwv.txt:61
 #, kde-format
 msgid "Entangled"
-msgstr ""
+msgstr "纠缠"
 
 #: gamedata/game_GRII.txt:51
 #, kde-format
@@ -2706,11 +3513,27 @@ msgid ""
 "bricks leading down, dig the brick on the end of the line and take those "
 "pieces fast."
 msgstr ""
+"在右侧的梯子间躲避第一个敌人。\n"
+"\n"
+"现在你来到了一个有几条通向下的假砖竖井的地方。从最左边的竖井掉下去，并在下落"
+"时挖开右边的砖块。敌人需要离你一个梯子的距离，并且必须在你之后立即跳下。向上"
+"爬，从最右边的竖井掉下去，并朝那块单独的金块走去。通过挖开的砖块下方的陷阱逃"
+"脱。时机非常紧迫。\n"
+"\n"
+"要足够快地在第二个敌人挡住你的去路之前到达左边的梯子，然后下到与右边坑相同的"
+"高度。敌人会从你上方经过并掉进坑里。拿走右边的金块，挖开左边的砖块，把第三个"
+"敌人引诱到假砖里，并从他头顶上跨过去向上逃脱。\n"
+"\n"
+"通过在顶部附近挖开一块砖进入左侧区域。你可以通过掉进一个通回右侧区域的陷阱来"
+"躲避下一个敌人，让他跟着你。\n"
+"\n"
+"要到达底部的金块，把敌人引开，寻找通向下的假砖，挖开那一排末端的砖块并迅速拿"
+"走那些金块。"
 
 #: gamedata/game_GRII.txt:62
 #, kde-format
 msgid "Three Friends"
-msgstr ""
+msgstr "三个朋友"
 
 #: gamedata/game_GRII.txt:63
 #, kde-format
@@ -2740,11 +3563,26 @@ msgid ""
 "towards the pit. You need to start your escape to the left when he is just "
 "starting to fall into the pit, to avoid being killed when the bricks close."
 msgstr ""
+"你需要利用两个敌人来帮你完成这一关。当你到达混凝土柱子上的金块时，在边缘等"
+"待。确保当你跳下去时，你的第一个帮手会跟着你。向左拿取金块，然后上去并迅速挖"
+"掘梯子左侧的砖块，直到你能继续向左移动，敌人也会紧随其后。从他头顶跨过去到达"
+"下一个梯子，再次向上爬。\n"
+"\n"
+"跳进坑里，在两边对等地挖掘。当敌人穿过挖开的砖块向你移动时，将他困住，这样你"
+"就可以在左侧再挖两列砖块。当他跑出挖开的砖块时，向左走，站在坑旁边并向右挖掘"
+"再次将他困住。沿着最近的梯子往下走一步，让他跳进坑里。现在拿上金块逃出去！\n"
+"\n"
+"当你向右返回时，你需要找到一条隐藏在可挖掘砖块下的假砖竖井。当你回去时，让第"
+"二个敌人跟着你下到最底层。把他留在那里，但利用他回到向上的梯子。\n"
+"\n"
+"去到中左侧的坑和梯子，开出一条两砖宽的竖井，一直挖到敌人站立位置附近的混凝"
+"土。当他跟着你向左走时，将他困住，向右走到梯子处并等待他向坑里跑来。当他刚开"
+"始掉进坑里时，你需要开始向左逃跑，以免在砖块闭合时被砸死。"
 
 #: gamedata/game_GRII.txt:72
 #, kde-format
 msgid "Let Me Out!"
-msgstr ""
+msgstr "让我出去！"
 
 #: gamedata/game_GRII.txt:73
 #, kde-format
@@ -2756,11 +3594,15 @@ msgid ""
 "that the enemy will move to a position where you can get past him. You need "
 "to be very, very quick!"
 msgstr ""
+"寻找陷阱是没有用的：这里根本没有陷阱！\n"
+"\n"
+"拿第一块金块时，要迅速向下跑，这样敌人就不会跟着你，而是走另一条路线。尽可能"
+"往下跑，这样敌人就会移动到你可以通过的位置。你需要非常、非常快！"
 
 #: gamedata/game_GRII.txt:78
 #, kde-format
 msgid "Let Them Live"
-msgstr ""
+msgstr "让他们活着"
 
 #: gamedata/game_GRII.txt:79
 #, kde-format
@@ -2784,11 +3626,24 @@ msgid ""
 "\n"
 "If you managed to let all three enemies survive, then you are lucky..."
 msgstr ""
+"只要有一点灵巧，就有可能通过三个被困的敌人。杀死他们不是一个选项，因为你需要"
+"这三个敌人中的两个，所以小心不要挖得太早，否则敌人会在右上角的混凝土坑附近重"
+"新出现，你将不得不重新开始这个关卡。\n"
+"\n"
+"接下来的两块金块只能在两个敌人的帮助下才能到达。你可以自由选择先拿哪一块，但"
+"我个人的建议是最后拿较高的那块。一个弹出的梯子会使你更容易继续向上走。\n"
+"\n"
+"最后一个敌人很可能已经在混凝土坑里了，因为他被重新填满的砖块杀死了。他有点难"
+"以通过。最简单的方法是在最高的梯子上等待，直到敌人回到混凝土坑。然后你刚好有"
+"时间在两个大梯子之前到达一个短梯子。在那里等待，直到他跳下来，然后你可以迅速"
+"爬上去并逃脱。\n"
+"\n"
+"如果你设法让所有三个敌人都存活下来，那么你很幸运……"
 
 #: gamedata/game_GRII.txt:88
 #, kde-format
 msgid "Jump And Run!"
-msgstr ""
+msgstr "跳跃与奔跑！"
 
 #: gamedata/game_GRII.txt:89
 #, kde-format
@@ -2805,11 +3660,18 @@ msgid ""
 "If you got that far, start collecting the gold quickly, overtaking the "
 "enemies and staying just below them."
 msgstr ""
+"从右边最高的横杆向左跳。不要等太久：当你跳下时，左边最高横杆下方的敌人不应超"
+"过两个。\n"
+"\n"
+"从你旁边正在坠落的敌人头顶上跨过去，并挖开较高的砖块。越过砖块并拿走金块。在"
+"中间的横杆上等待，直到第一个梯子上没有敌人。不要太早或太晚跳到那个梯子上。\n"
+"\n"
+"如果你走到了这一步，开始快速收集金块，超过敌人并紧贴在它们下方。"
 
 #: gamedata/game_GRII.txt:96
 #, kde-format
 msgid "The Lone Golddigger"
-msgstr ""
+msgstr "孤独的淘金者"
 
 #: gamedata/game_GRII.txt:97
 #, kde-format
@@ -2833,11 +3695,23 @@ msgid ""
 "The gold inside the big box needs a bit of thinking --- and you have to be "
 "fast too..."
 msgstr ""
+"最好从右向左收集左上方的金块。你必须挖开梯子旁边的那列砖块才能再次出去，所以"
+"当你拿走最左边的金块时，只有斜着挖并走捷径，才有足够的时间逃脱。你挖开的砖块"
+"必须先清空上面的金块。\n"
+"\n"
+"在左下方区域，最左边的金块很棘手。挖开那列砖块直到只剩下五块砖。等待上方的砖"
+"块重新填满，并在上方砖块刚重新出现时挖开下一块砖。现在挖开整列砖块，但留下从"
+"下往上数的第六块砖。然后你就可以跑进去，挖掘并掉在左边的金块上。\n"
+"\n"
+"底部的金块需要速度。挖开所有的砖块，拿走所有的金块并返回。在最后一块砖处，你"
+"需要同时挖开两边。\n"
+"\n"
+"大箱子里的金块需要动点脑筋——而且你也必须动作迅速……"
 
 #: gamedata/game_GRII.txt:106
 #, kde-format
 msgid "Left Or Right?"
-msgstr ""
+msgstr "向左还是向右？"
 
 #: gamedata/game_GRII.txt:107
 #, kde-format
@@ -2855,11 +3729,19 @@ msgid ""
 "enemies go up and one comes left to catch you. Walk over his head and escape "
 "upward before the other one gets you."
 msgstr ""
+"向左移动，然后立即向右。继续向下，直到你掉进一个下面有两块混凝土块的假砖中。"
+"在那里等待，直到没有敌人在移动，然后向右走。\n"
+"\n"
+"当你到达底部时，拿走金块并跑向最近的通向顶部的梯子。继续向上走一会儿，但返回"
+"到底部，在敌人的左侧，并朝最左边的梯子走去，这些梯子将通向右上角。\n"
+"\n"
+"通过这两个敌人需要一些技巧。上下移动，直到两个敌人都向上走，并且其中一个向左"
+"走来抓你。从他头顶上走过去，并在另一个敌人抓住你之前向上逃脱。"
 
 #: gamedata/game_GRII.txt:114
 #, kde-format
 msgid "Treasures of Gold"
-msgstr ""
+msgstr "黄金宝藏"
 
 #: gamedata/game_GRII.txt:115
 #, kde-format
@@ -2882,11 +3764,24 @@ msgid ""
 "Make sure the leftmost enemy does not leave his niche. You need him to help "
 "you reach the hidden escape ladders as he climbs across the bar at top left."
 msgstr ""
+"从收集左边的金块开始。然后拿走右边下一个区域的金块。要从那里逃脱，当敌人从挖"
+"开的砖块中爬出来时，从他头顶上跨过去。\n"
+"\n"
+"躲避自由的敌人，爬到最高的金块处并拿走前三块，确保你已经清理出一条逃生路线。"
+"然后把自由的敌人引诱上来并进入这个区域的假砖中，拿走最后一块金块。在向上走的"
+"过程中，有一刻你必须让他非常接近……\n"
+"\n"
+"剩下的区域需要一些思考和精准的时机把握，但应该不太难。\n"
+"\n"
+"最后拿最右边的金块。当隐藏的梯子出现时，回到上面的时间非常少。\n"
+"\n"
+"确保最左边的敌人不离开他的壁龛。你需要他在爬上左上角的横杆时帮助你到达隐藏的"
+"逃生梯子。"
 
 #: gamedata/game_GRII.txt:126
 #, kde-format
 msgid "Never Reaching The Bottom"
-msgstr ""
+msgstr "永远到达不了底部"
 
 #: gamedata/game_GRII.txt:127
 #, kde-format
@@ -2903,11 +3798,20 @@ msgid ""
 "ahead of you when you are below him on a ladder. Push him up and over onto "
 "the concrete. As he falls off it, walk over his head and take the gold."
 msgstr ""
+"在横杆上，通过在他即将到达你身边之前掉到下面的横杆上来躲避敌人，然后走到他下"
+"方并向右。拿走金块并掉到下一个横杆上。等待合适的时机这样做。敌人必须掉在混凝"
+"土柱附近。\n"
+"\n"
+"当你到达中间时，让他掉在两块金块之间。挂在每个横杆上，然后从他身上走过去拿走"
+"金块。\n"
+"\n"
+"要到达最后一块金块，使用当你在梯子上位于他下方时让敌人跑在你前面的技巧。把他"
+"推上去并越过到混凝土上。当他从上面掉下来时，从他头顶上走过去并拿走金块。"
 
 #: gamedata/game_GRII.txt:134
 #, kde-format
 msgid "Getting Past The Enemy"
-msgstr ""
+msgstr "通过敌人"
 
 #: gamedata/game_GRII.txt:135
 #, kde-format
@@ -2926,11 +3830,22 @@ msgid ""
 "when to drop. It is shortly after he has reached the highest point of the "
 "ladder and is moving down."
 msgstr ""
+"第一个敌人需要非常小心的时机把握：你必须在他之前跳进陷阱，然后向左走并跑下梯"
+"子。\n"
+"\n"
+"第二个敌人确实非常棘手。从他头顶上走过去，然后在你下落时挖开左上方的砖块和你"
+"右边的所有砖块。现在通过站在底部来说服敌人掉下来。然后在砖块闭合之前，跑上梯"
+"子并从他身上向右跑过去。\n"
+"\n"
+"下一个坑里的两个敌人应该不成问题。\n"
+"\n"
+"通过最后一个敌人是一项精细的操作。你必须确切地知道什么时候掉下去。那是在他到"
+"达梯子的最高点并向下移动后不久。"
 
 #: gamedata/game_GRII.txt:144
 #, kde-format
 msgid "Narrow Paths"
-msgstr ""
+msgstr "狭窄的道路"
 
 #: gamedata/game_GRII.txt:145
 #, kde-format
@@ -2969,11 +3884,35 @@ msgid ""
 "dig through to him. He is only enemy in this level who can be trapped by "
 "digging. Have fun!"
 msgstr ""
+"在底部等待第一个敌人。那两个较长的梯子给了你通过他的机会。爬上最右边的梯子，"
+"到达与那两个梯子相同的高度。然后敌人就会爬上那两个梯子，不会再给你造成任何麻"
+"烦。\n"
+"\n"
+"守卫金块的敌人可以在三块砖中最左边的那块（这是一块假砖）处通过。等他爬上梯"
+"子，然后迅速从陷阱掉下去并去拿金块。要再次通过他，使用与你用在第一个敌人身上"
+"类似的技巧。\n"
+"\n"
+"当你再次往上爬时，确保接下来的四个敌人中只有一个向右走。在最右边的梯子处，只"
+"往上爬一步，等待直到下一个敌人刚好在梯子的缺口下方。如果你在那里等待，前面的"
+"敌人就不会跟着你。现在向左上方爬，并从你想通过的那个敌人旁边的假砖列掉下"
+"去。\n"
+"\n"
+"迅速下梯子，让自己从左侧下方的假砖掉下去。等待直到那两个敌人开始掉落，然后在"
+"下一个敌人堵住出口之前迅速跑上梯子。\n"
+"\n"
+"最左边的砖列又是你可以掉下去的地方。等待直到下一个敌人爬得足够高，让你能把他"
+"顺着梯子推到你前面。现在把另外两个敌人引诱到假砖列旁边的一些陷阱里。\n"
+"\n"
+"回到你原来所在的底部，拿上金块并让敌人跟着你穿过去。当他开始掉落时，再次往上"
+"跑并逃脱。在最底层躲避接下来的三个敌人，那里有足够的空间通过他们。\n"
+"\n"
+"现在确保当你挖穿到他那里时，最后一个敌人还在右边的梯子上徘徊。他是这一关中唯"
+"一可以通过挖掘来困住的敌人。玩得开心！"
 
 #: gamedata/game_GRII.txt:160
 #, kde-format
 msgid "The Breakout"
-msgstr ""
+msgstr "突围"
 
 #: gamedata/game_GRII.txt:161
 #, kde-format
@@ -2998,11 +3937,25 @@ msgid ""
 "Lure the last enemy down to the two rightmost ladders at the bottom. There "
 "you can dodge him if you are fast enough."
 msgstr ""
+"通过第一个敌人需要小心的时机把握。当你爬上梯子时，你可以让他在最上面的两级台"
+"阶上来回走动。在合适的时机，你可以溜进去并挖开梯子左边的砖块。\n"
+"\n"
+"通往下一个敌人的道路是一个挖掘时机谜题。拿到砖块中间的两块金块相当复杂且非常"
+"困难，即使你知道方法，所以如果看起来不可能也不要放弃。在最坏的情况下，你可能"
+"不得不使用游戏编辑器偷看砖块，甚至重放解决方案。\n"
+"\n"
+"当你到达有第二个敌人的区域时，你需要把他引诱到坑里。坑里的砖块是一个陷阱，所"
+"以你必须有足够快的速度跨过他的头并在他掉进陷阱前向左移动。时机非常重要。\n"
+"\n"
+"要通过第三个敌人，只需挖掘。\n"
+"\n"
+"把最后一个敌人引诱到底部最右边的两把梯子那里。在那里，如果你足够快，就可以躲"
+"避他。"
 
 #: gamedata/game_GRII.txt:172 gamedata/game_plws.txt:254
 #, kde-format
 msgid "Digging Hassle"
-msgstr ""
+msgstr "挖掘麻烦"
 
 #: gamedata/game_GRII.txt:173
 #, kde-format
@@ -3036,11 +3989,29 @@ msgid ""
 "\n"
 "Now you can head right and find a way to the bottom over there."
 msgstr ""
+"要离开第一个区域，跳过高杆下方的陷阱隧道并挖开你左边的砖柱。你永远不会快到足"
+"以及时回到高杆，因为有一块砖会减慢你的速度。你可以通过先挖开它来节省时间。然"
+"而，时机仍然很紧。\n"
+"\n"
+"在第二个区域，爬上高杆并移动到最右边短梯子上方的假砖柱。掉进隧道并同时挖开两"
+"边，但留下最低的砖块。现在回去，掉进右边的陷阱并挖掘直到你到达金块。然后逃到"
+"左边的梯子。\n"
+"\n"
+"爬上去并挖开你左边的顶部砖块。穿过它下面的假砖掉下去，别忘了再挖开你左边的三"
+"块砖。现在你需要很好的时机来拿到金块并进入下层。挖开你左边的两列砖块，除了最"
+"低的两块。当砖块开始重新填满时，挖开所有剩下的砖块，跑上梯子，挖开右边最高的"
+"砖块并拿到金块。之后，挖一条路下到这一关的下半部分。\n"
+"\n"
+"到底部并穿过到右边高梯子的路非常棘手。地标是两个各有五块砖的十字形。掉进左下"
+"角的十字并挖开它最高的砖块，然后迅速上去挖开第二个十字左边的砖块。在你回到你"
+"最先挖开的砖块之前，有三个陷阱可以掉下去。进入它并穿过它下面的两个陷阱。\n"
+"\n"
+"现在你可以向右走并在那边找到一条到底部的路。"
 
 #: gamedata/game_GRII.txt:184
 #, kde-format
 msgid "Synchronised Running 2"
-msgstr ""
+msgstr "同步奔跑 2"
 
 #: gamedata/game_GRII.txt:185
 #, kde-format
@@ -3053,16 +4024,20 @@ msgid ""
 "real challenge, try it in keyboard mode. That will make things a little more "
 "demanding..."
 msgstr ""
+"这一关以“Challenge”游戏中原本的“同步奔跑”命名。\n"
+"\n"
+"诚然，当你走在敌人头上时保持与他相同的速度非常困难，但这绝对不是不可能的。如"
+"果你想要真正的挑战，试试在键盘模式下玩。那会让事情变得有点更具挑战性……"
 
 #: gamedata/game_GRII.txt:190
 #, kde-format
 msgid "The Heartbreaker"
-msgstr ""
+msgstr "伤心人"
 
 #: gamedata/game_GRII.txt:191 gamedata/game_lars.txt:85
 #, kde-format
 msgid "No hint!"
-msgstr "无提示信息!"
+msgstr "无提示！"
 
 #: gamedata/game_kgr.txt:3 src/main.cpp:47
 #, kde-format
@@ -3077,11 +4052,13 @@ msgid ""
 "KGoldrunner rules.  The enemies run fast and have an aggressive search "
 "strategy.  Enjoy!"
 msgstr ""
+"这些关卡由 KGoldrunner 程序的原作者 Marco Krüger 及其部分朋友和贡献者创作。它"
+"们使用 KGoldrunner 规则，敌人跑得快，且搜索策略更具攻击性。祝游戏愉快！"
 
 #: gamedata/game_lars.txt:2
 #, kde-format
 msgid "Demolition"
-msgstr ""
+msgstr "拆除"
 
 #: gamedata/game_lars.txt:3
 #, kde-format
@@ -3091,11 +4068,14 @@ msgid ""
 "\n"
 "Created by Lars Luthman <lars luthman at gmail com>."
 msgstr ""
+"二十个需要一点思考和一点时机把握的关卡。有时你需要在坠落过程中挖洞。\n"
+"\n"
+"由 Lars Luthman <lars luthman at gmail com> 创作。"
 
 #: gamedata/game_lars.txt:8
 #, kde-format
 msgid "Ups And Downs"
-msgstr ""
+msgstr "上上下下"
 
 #: gamedata/game_lars.txt:9
 #, kde-format
@@ -3104,104 +4084,106 @@ msgid ""
 "make them follow you up in small groups. Once they are up on the bricks you "
 "can kill them and take their gold."
 msgstr ""
+"诀窍是绕过所有敌人，爬到最高的梯子上，然后让他们分成小组跟着你上来。等他们上"
+"了砖块，你就可以杀死他们并拿走他们的金块。"
 
 #: gamedata/game_lars.txt:12
 #, kde-format
 msgid "Dig, Baby, Dig!"
-msgstr ""
+msgstr "挖吧，宝贝，挖吧！"
 
 #: gamedata/game_lars.txt:13
 #, kde-format
 msgid "This should be fairly easy. No hint!"
-msgstr ""
+msgstr "这关应该相当简单，没有提示！"
 
 #: gamedata/game_lars.txt:16
 #, kde-format
 msgid "Fetch!"
-msgstr "获取!"
+msgstr "去拿！"
 
 #: gamedata/game_lars.txt:17
 #, kde-format
 msgid "Make your enemies fetch the gold pieces you cannot reach yourself."
-msgstr ""
+msgstr "让你的敌人去拿那些你自己够不到的金块。"
 
 #: gamedata/game_lars.txt:20
 #, kde-format
 msgid "Acrophobia"
-msgstr ""
+msgstr "恐高症"
 
 #: gamedata/game_lars.txt:21
 #, kde-format
 msgid "To get that last piece of gold, kill an enemy and have him fetch it."
-msgstr ""
+msgstr "要拿到最后那块金块，杀死一个敌人并让他去拿。"
 
 #: gamedata/game_lars.txt:24
 #, kde-format
 msgid "Panic!"
-msgstr ""
+msgstr "恐慌！"
 
 #: gamedata/game_lars.txt:25
 #, kde-format
 msgid ""
 "Sometimes you can make the enemies run towards or away from you by moving "
 "one step up or down a ladder."
-msgstr ""
+msgstr "有时你可以通过在梯子上向上或向下移动一步，让敌人朝你跑来或离你远去。"
 
 #: gamedata/game_lars.txt:28
 #, kde-format
 msgid "Landfill"
-msgstr ""
+msgstr "垃圾填埋场"
 
 #: gamedata/game_lars.txt:29
 #, kde-format
 msgid "You can walk on top of trapped enemies."
-msgstr ""
+msgstr "你可以走在被困住的敌人头顶上。"
 
 #: gamedata/game_lars.txt:32
 #, kde-format
 msgid "Inwards And Upwards"
-msgstr ""
+msgstr "向内与向上"
 
 #: gamedata/game_lars.txt:33
 #, kde-format
 msgid "You only get one chance to grab those first three pieces of gold."
-msgstr ""
+msgstr "你只有一次机会去拿那前三块金块。"
 
 #: gamedata/game_lars.txt:36
 #, kde-format
 msgid "Vertical"
-msgstr "水平"
+msgstr "垂直"
 
 #: gamedata/game_lars.txt:37
 #, kde-format
 msgid ""
 "If you dig a hole quickly and jump into it, the enemy will jump into the "
 "concrete hole to the right."
-msgstr ""
+msgstr "如果你快速挖一个洞并跳进去，敌人就会跳进右边的混凝土坑里。"
 
 #: gamedata/game_lars.txt:40
 #, kde-format
 msgid "The Divide"
-msgstr ""
+msgstr "隔板"
 
 #: gamedata/game_lars.txt:41
 #, kde-format
 msgid ""
 "You can kill one enemy by digging away one of the bottom bricks in the "
 "divider and making him go in there."
-msgstr ""
+msgstr "你可以通过挖掉隔板底部的其中一块砖，让一个敌人掉进去来杀死他。"
 
 #: gamedata/game_lars.txt:45
 #, kde-format
 msgid ""
 "The way up to the escape route on the right is tricky. How do you get past "
 "that last enemy? Timing is everything!"
-msgstr ""
+msgstr "通往右侧逃生路线的道路很棘手。你该如何绕过最后一个敌人？时机就是一切！"
 
 #: gamedata/game_lars.txt:48
 #, kde-format
 msgid "The Box (1)"
-msgstr ""
+msgstr "盒子 (1)"
 
 #: gamedata/game_lars.txt:49
 #, kde-format
@@ -3209,59 +4191,61 @@ msgid ""
 "This level is fairly straightforward. There are some places where you can "
 "trap enemies if you do not like all of them running around."
 msgstr ""
+"这一关相当简单直接。如果你不喜欢所有敌人都到处乱跑，有一些地方可以把他们困"
+"住。"
 
 #: gamedata/game_lars.txt:52
 #, kde-format
 msgid "Crowd Control"
-msgstr ""
+msgstr "人群控制"
 
 #: gamedata/game_lars.txt:53
 #, kde-format
 msgid "Remember 'Landfill'?"
-msgstr ""
+msgstr "还记得“垃圾填埋场”吗？"
 
 #: gamedata/game_lars.txt:56
 #, kde-format
 msgid "One Way Up"
-msgstr ""
+msgstr "只有一条路"
 
 #: gamedata/game_lars.txt:57 gamedata/game_lars.txt:81
 #, kde-format
 msgid "This one is easy. No hint!"
-msgstr ""
+msgstr "这关很简单，没有提示！"
 
 #: gamedata/game_lars.txt:60
 #, kde-format
 msgid "Use Your Enemy"
-msgstr ""
+msgstr "利用敌人"
 
 #: gamedata/game_lars.txt:61
 #, kde-format
 msgid "Use yourself as bait."
-msgstr ""
+msgstr "把自己当诱饵。"
 
 #: gamedata/game_lars.txt:64
 #, kde-format
 msgid "Race To The Bottom"
-msgstr ""
+msgstr "竞速到底部"
 
 #: gamedata/game_lars.txt:65
 #, kde-format
 msgid ""
 "Unless you can stop all the enemies from reaching the bottom before you, you "
 "are dead."
-msgstr ""
+msgstr "除非你能阻止所有敌人比你先到达底部，否则你就死定了。"
 
 #: gamedata/game_lars.txt:68
 #, kde-format
 msgid "No-Brainer"
-msgstr ""
+msgstr "不用动脑子"
 
 #: gamedata/game_lars.txt:69
 #, kde-format
 msgid ""
 "You need to walk on an enemy's head to get that gold piece in the middle."
-msgstr ""
+msgstr "你需要踩在敌人的头上才能拿到中间那块金块。"
 
 #: gamedata/game_lars.txt:72
 #, kde-format
@@ -3274,6 +4258,8 @@ msgid ""
 "Get some enemies into the concrete pit so that you can go across it. Then "
 "push them one step further down before you dig and grab the gold."
 msgstr ""
+"把一些敌人弄进混凝土坑里，这样你就可以过去了。然后把他们再往下推一步，接着挖"
+"土并拿到金块。"
 
 #: gamedata/game_lars.txt:76
 #, kde-format
@@ -3283,17 +4269,17 @@ msgstr "密度"
 #: gamedata/game_lars.txt:77
 #, kde-format
 msgid "Avoid killing enemies. That will make the last bit much easier."
-msgstr ""
+msgstr "避免杀死敌人。这会让最后部分变得容易得多。"
 
 #: gamedata/game_lars.txt:80
 #, kde-format
 msgid "The Box (2)"
-msgstr ""
+msgstr "盒子 (2)"
 
 #: gamedata/game_lars.txt:84
 #, kde-format
 msgid "Concrete Towers"
-msgstr ""
+msgstr "混凝土塔"
 
 #: gamedata/game_MAZ.txt:2
 #, kde-format
@@ -3313,6 +4299,13 @@ msgid ""
 "(with a few named after elves), beginning with the seven dwarves from "
 "Disney's version of Snow White."
 msgstr ""
+"迷宫，迷宫，迷宫。有些有敌人，有些没有。虽然偶尔你需要杀死一个敌人，但一般来"
+"说最好别杀他们，因为他们会在顶部重新出现并堵住你的出口。你有时还需要在下落时"
+"挖掘。\n"
+"\n"
+"这是来自 Steve Mann <smann at cgl uwaterloo ca> 的另一组精彩的锦标赛关卡。关"
+"卡以神话和故事中的小矮人命名（有几个以精灵命名），从迪士尼版《白雪公主》中的"
+"七个小矮人开始。"
 
 #: gamedata/game_MAZ.txt:8
 #, kde-format
@@ -3327,6 +4320,9 @@ msgid ""
 "tall vertical ladder, just below the second highest horizontal ladder, until "
 "the path to the exit is clear."
 msgstr ""
+"相当简单，只要别从梯子上摔下来就行。绕过最后那两个敌人有好几种方法。最快的方"
+"法之一是在一根高垂直梯子上等待，位置就在第二高的水平梯子正下方，直到通往出口"
+"的路线畅通。"
 
 #: gamedata/game_MAZ.txt:12
 #, kde-format
@@ -3336,7 +4332,7 @@ msgstr "瞌睡"
 #: gamedata/game_MAZ.txt:13
 #, kde-format
 msgid "A lot of backtracking, but nothing too difficult here."
-msgstr ""
+msgstr "需要走很多回头路，但这里没有太困难的地方。"
 
 #: gamedata/game_MAZ.txt:16
 #, kde-format
@@ -3346,22 +4342,22 @@ msgstr "文档"
 #: gamedata/game_MAZ.txt:17
 #, kde-format
 msgid "A few tricks to figure out how to get the gold, but nothing too hard."
-msgstr ""
+msgstr "需要想点窍门才能拿到金块，但没有太难的地方。"
 
 #: gamedata/game_MAZ.txt:20
 #, kde-format
 msgid "Grumpy"
-msgstr "躁狂"
+msgstr "暴躁"
 
 #: gamedata/game_MAZ.txt:21
 #, kde-format
 msgid "Visually confusing, but otherwise a simple maze."
-msgstr ""
+msgstr "视觉上容易让人迷惑，但除此之外只是个简单的迷宫。"
 
 #: gamedata/game_MAZ.txt:24
 #, kde-format
 msgid "Sneezy"
-msgstr ""
+msgstr "喷嚏"
 
 #: gamedata/game_MAZ.txt:25
 #, kde-format
@@ -3374,11 +4370,15 @@ msgid ""
 "until you find a way back past him, then lure the second one to the section "
 "with the pole near the top."
 msgstr ""
+"大部分都很直接，这里唯一的诀窍是如何引开敌人以便通过他们。开始时，试着把最上"
+"面的两个敌人引诱到顶部中间的坑里。这能给你足够的时间溜过去。底部的敌人相对容"
+"易躲避（两次）。在返回的路上通过最上面的两个敌人时，把第一个引诱到迷宫深处，"
+"直到你找到绕过他回去的路，然后把第二个引诱到顶部附近有杆子的区域。"
 
 #: gamedata/game_MAZ.txt:28
 #, kde-format
 msgid "Bashful"
-msgstr ""
+msgstr "害羞"
 
 #: gamedata/game_MAZ.txt:29
 #, kde-format
@@ -3388,6 +4388,9 @@ msgid ""
 "\n"
 "Leave the piece of gold at the upper left until the very last."
 msgstr ""
+"要到达上下叠放的两块金块，你必须从该区域上方其中一个梯子下面的陷阱掉下去。\n"
+"\n"
+"把左上角的那块金块留到最后再拿。"
 
 #: gamedata/game_MAZ.txt:34
 #, kde-format
@@ -3403,11 +4406,14 @@ msgid ""
 "on a vertical ladder with an enemy above you, sometimes the enemy will run "
 "away from you."
 msgstr ""
+"这一关有两个诀窍。第一，如果你想要高处的金块，就先在低处移动把敌人引下来，然"
+"后再上去拿金块——反之亦然。第二，有时你需要使用梯子技巧：如果你在垂直梯子上且"
+"上方有一个敌人，有时敌人会远离你。"
 
 #: gamedata/game_MAZ.txt:38
 #, kde-format
 msgid "Glorfindel"
-msgstr ""
+msgstr "格洛芬德尔"
 
 #: gamedata/game_MAZ.txt:39
 #, kde-format
@@ -3417,11 +4423,14 @@ msgid ""
 "trick will be needed to get back, unless he follows you back across the "
 "pole; then you will need to find another place to dodge past him."
 msgstr ""
+"要拿到左侧中间的金块，你需要把敌人引诱过杆子，并在他到达杆子尽头时从他身上跑"
+"过去。返回时也需要使用同样的技巧，除非他跟着你穿过杆子；那样的话，你需要找另"
+"一个地方躲避他。"
 
 #: gamedata/game_MAZ.txt:42
 #, kde-format
 msgid "Hreidmar"
-msgstr ""
+msgstr "赫瑞德玛"
 
 #: gamedata/game_MAZ.txt:43
 #, kde-format
@@ -3434,6 +4443,10 @@ msgid ""
 "move over the enemy.  But it is better to maneuver the enemies so that they "
 "stay away from the bottom section while you are down there getting the gold."
 msgstr ""
+"小心别让敌人拿到金块——很难从他们手里夺回来！否则，通过移动到中间区域，你可以"
+"让大部分敌人向右上方移动。这样你就可以拿到最下层的金块。最下层的某些砖块是陷"
+"阱。当敌人靠近时，你可以掉进陷阱，侧身一步并从敌人上方越过。但更好的做法是操"
+"纵敌人，让他们在你下去拿金块时远离底部区域。"
 
 #: gamedata/game_MAZ.txt:46
 #, kde-format
@@ -3445,7 +4458,7 @@ msgstr "Ori"
 msgid ""
 "A straightforward maze: the false brick underneath the ladder near the "
 "bottom center may prove useful."
-msgstr ""
+msgstr "一个直截了当的迷宫：中下方梯子下面的假砖可能会派上用场。"
 
 #: gamedata/game_MAZ.txt:50
 #, kde-format
@@ -3460,6 +4473,9 @@ msgid ""
 "it and then go up to trap the other.  Otherwise, clever digging should deal "
 "with them."
 msgstr ""
+"最难的部分是当两个敌人进入迷宫中心而你需要通过他们时。试着向下并向他们的左侧"
+"移动，引诱一个下来，困住他，然后再上去困住另一个。否则，巧妙的挖掘应该能解决"
+"他们。"
 
 #: gamedata/game_MAZ.txt:54
 #, kde-format
@@ -3471,12 +4487,12 @@ msgstr "多里"
 msgid ""
 "The only trick to this level is using the hidden passages and enticing the "
 "enemies to use them."
-msgstr ""
+msgstr "这一关的唯一诀窍是利用隐藏的通道并诱使敌人使用它们。"
 
 #: gamedata/game_MAZ.txt:58
 #, kde-format
 msgid "Bombur"
-msgstr ""
+msgstr "庞伯"
 
 #: gamedata/game_MAZ.txt:59
 #, kde-format
@@ -3488,11 +4504,15 @@ msgid ""
 "Avoid this.  One of the three can break out of the loop, but the other two "
 "remain trapped, leaving you no way to get past them."
 msgstr ""
+"有几种方法可以越过在梯子陷阱循环中的敌人。一种方法是在陷阱旁边等待，当敌人爬"
+"到梯子一半时，踏入陷阱并立即向左和向下移动。然而，在开始时，你可能会让三个敌"
+"人进入梯子陷阱循环。要避免这种情况。三个敌人中有一个可以打破循环，但另外两个"
+"会被困住，让你无法通过他们。"
 
 #: gamedata/game_MAZ.txt:62
 #, kde-format
 msgid "Luthien"
-msgstr ""
+msgstr "Luthien"
 
 #: gamedata/game_MAZ.txt:63
 #, kde-format
@@ -3502,11 +4522,14 @@ msgid ""
 "just dodged will drop to the lower level, grab a piece of gold and head for "
 "the floor where you can not get the gold away from him."
 msgstr ""
+"在躲过你遇到的第一个敌人后，尽量不要过早跳下去拿走中间悬浮的金块。如果你这样"
+"做，你刚躲过的敌人会掉到下层，抓起一块金块并前往一个你无法从他手中夺回金块的"
+"楼层。"
 
 #: gamedata/game_MAZ.txt:66
 #, kde-format
 msgid "Bofur"
-msgstr ""
+msgstr "波弗"
 
 #: gamedata/game_MAZ.txt:67
 #, kde-format
@@ -3515,11 +4538,13 @@ msgid ""
 "may find the diggable columns useful.  Dig two layers, wait one from the top "
 "to trap the first enemy and then move to the top to trap the second enemy."
 msgstr ""
+"如果你和你想去的地方之间有两个或更多敌人，你会发现可挖掘的柱子很有用。挖两"
+"层，从上面等一个来困住第一个敌人，然后移动到顶部困住第二个敌人。"
 
 #: gamedata/game_MAZ.txt:70
 #, kde-format
 msgid "Bifur"
-msgstr ""
+msgstr "毕弗"
 
 #: gamedata/game_MAZ.txt:71
 #, kde-format
@@ -3533,11 +4558,16 @@ msgid ""
 "to the last.  And watch out - since there is only one enemy, it is pretty "
 "fast!"
 msgstr ""
+"很多金块，只有一个敌人而且他被困住了！这应该是小菜一碟！\n"
+"\n"
+"第一部分只涉及（最多）挖掘来收集金块。但之后没有明显的方法可以拿到底部和左边"
+"的金块。寻找梯子底部的陷阱来获取它。唯一的另一个诀窍是拿走所有其他的金块，把"
+"敌人和它的金块留到最后。小心——因为只有一个敌人，他速度相当快！"
 
 #: gamedata/game_MAZ.txt:76
 #, kde-format
 msgid "Gloin"
-msgstr ""
+msgstr "葛罗音"
 
 #: gamedata/game_MAZ.txt:77
 #, kde-format
@@ -3547,6 +4577,8 @@ msgid ""
 "the gold out.  And if two enemies get in the pit before you get the gold, "
 "forget it."
 msgstr ""
+"右上角的深坑很棘手。要离开迷宫，你需要一个敌人在坑里。但你最好在你拿出金块之"
+"前不要让他在那里。如果两个敌人在你拿到金块之前进入坑里，那就没戏了。"
 
 #: gamedata/game_MAZ.txt:80
 #, kde-format
@@ -3558,7 +4590,7 @@ msgstr "Oin"
 msgid ""
 "Look for false floors to get to places that are otherwise inaccessible.  You "
 "have to dig to find a couple of them."
-msgstr ""
+msgstr "寻找假地板以到达原本无法到达的地方。你必须挖掘才能找到其中几个。"
 
 #: gamedata/game_MAZ.txt:84
 #, kde-format
@@ -3573,11 +4605,14 @@ msgid ""
 "the left is just asking for it) then they only block your way to the exit "
 "rather than make it impossible to gather the remaining gold."
 msgstr ""
+"在拿到底部或左下方的金块之前，先拿到中间和顶部的金块。这样，如果你不得不杀死"
+"一个敌人（左边的那个简直是在找死），那么他们只会阻挡你去出口的路，而不是让你"
+"无法收集剩余的金块。"
 
 #: gamedata/game_MAZ.txt:88
 #, kde-format
 msgid "Fili"
-msgstr ""
+msgstr "菲力"
 
 #: gamedata/game_MAZ.txt:89
 #, kde-format
@@ -3595,11 +4630,19 @@ msgid ""
 "escape from the lower right comes when all the gold is gathered and a small "
 "section of ladder appears in the center."
 msgstr ""
+"有许多假砖块会困住你，或者让你进入迷宫的不同部分。在梯子下方和其他地方进行测"
+"试。\n"
+"\n"
+"中间的四格高陷阱是一个拦路虎：只有收集了所有金块后，你才能通过它返回。所以在"
+"你清除了其余的金块之前，不要进入右下角。然后从右上角梯子下方的陷阱掉下去——没"
+"有其他方法可以获得它下面的金块。一旦你到了这里，在清除所有金块之前，无法回到"
+"右上角。拿到右中间的金块后，向下挖以获得相邻两块中左边的那块。当收集了所有金"
+"块并且中间出现一小段梯子时，就可以从右下角逃脱了。"
 
 #: gamedata/game_MAZ.txt:94
 #, kde-format
 msgid "Dwalin"
-msgstr ""
+msgstr "德瓦林"
 
 #: gamedata/game_MAZ.txt:95
 #, kde-format
@@ -3608,11 +4651,13 @@ msgid ""
 "floors.  Trial and error is your only hope - try mapping it on paper if you "
 "are having trouble."
 msgstr ""
+"一个迷宫，但你看不见出路。你必须使用假地板。试错是你唯一的希望——如果你遇到困"
+"难，试着在纸上画地图。"
 
 #: gamedata/game_MAZ.txt:98 gamedata/game_MAZ.txt:184
 #, kde-format
 msgid "Durin"
-msgstr ""
+msgstr "杜林"
 
 #: gamedata/game_MAZ.txt:99
 #, kde-format
@@ -3621,11 +4666,13 @@ msgid ""
 "get trapped in and that lone enemy is fast.  Try to lure the enemy down and "
 "into one of the pits.  Then the rest is almost a cake walk."
 msgstr ""
+"这个对角线迷宫不太难，除了偶尔有坑会把你困住，而且那个单独的敌人速度很快。试"
+"着把敌人引诱下来并进入其中一个坑里。剩下的就几乎是易如反掌了。"
 
 #: gamedata/game_MAZ.txt:102
 #, kde-format
 msgid "Dain"
-msgstr ""
+msgstr "戴恩"
 
 #: gamedata/game_MAZ.txt:103
 #, kde-format
@@ -3642,11 +4689,20 @@ msgid ""
 "you should be able to complete the level without intentionally trapping any "
 "enemies, but some may inadvertently fall into your two pits."
 msgstr ""
+"在顶层有太多敌人要对付（那里的砖块不多是有原因的）。相反，在下一层等待，让他"
+"们来找你。挖掘以逃脱并拿到左下角的金块。\n"
+"\n"
+"在回来的路上，站在顶层并使用同样的技巧把敌人引上去。挖开一块向下引的砖块并前"
+"往出口。\n"
+"\n"
+"唯一棘手的部分是在左下角、中间（在回来的路上）或右上角遇到两个敌人。除了最后"
+"一种情况，你应该能够在不故意困住任何敌人的情况下完成关卡，但有些敌人可能会无"
+"意中掉进你的两个坑里。"
 
 #: gamedata/game_MAZ.txt:110
 #, kde-format
 msgid "Duergar "
-msgstr ""
+msgstr "杜尔加"
 
 #: gamedata/game_MAZ.txt:111
 #, kde-format
@@ -3657,11 +4713,14 @@ msgid ""
 "digging, but that can lead to a rather slow game while you wait for the "
 "bricks you dig to refill."
 msgstr ""
+"一个没有墙壁或敌人的迷宫——能有多难？但陷阱充当墙壁，而敌人只会填满陷阱，所以"
+"也许这是另一个你需要画地图的关卡。请注意，你可以通过挖掘来探测陷阱，但在等待"
+"你挖开的砖块重新填满时，这会导致游戏变得相当慢。"
 
 #: gamedata/game_MAZ.txt:114
 #, kde-format
 msgid "Balin"
-msgstr ""
+msgstr "巴林"
 
 #: gamedata/game_MAZ.txt:115
 #, kde-format
@@ -3675,6 +4734,12 @@ msgid ""
 "of ladders.  Beneath one of them is a false floor to use for your escape "
 "route."
 msgstr ""
+"要穿过中心，你必须清除那里的敌人，但只有一块可挖的砖块。利用它掉下去，向右冲"
+"并爬到挖开的砖块上方的一排。刚好有足够的时间引诱敌人进入正在闭合的洞里。根据"
+"需要重复。\n"
+"\n"
+"要离开迷宫，你需要找到穿过梯子组成的长对角线屏障的方法。其中一根梯子下面有一"
+"块假地板，可以作为你的逃生路线。"
 
 #: gamedata/game_MAZ.txt:120
 #, kde-format
@@ -3697,11 +4762,20 @@ msgid ""
 "\n"
 "To get out of the center section, search for the double trap on the left."
 msgstr ""
+"敌人都是纸老虎，尽管你需要一个技巧来通过第一个敌人。站在假砖块左侧梯子的顶"
+"部。当敌人移动到假砖块右侧的梯子上方时，顺着你的梯子往下走，引诱敌人向下移动"
+"进入假砖块。迅速向上移动并越过敌人的头顶。\n"
+"\n"
+"否则，这只是一个将敌人引到你可以困住他们或经过他们的地方的问题。唯一真正的问"
+"题是，如果一个敌人抓起一块金块并被困在某处，而你无法挖出他。哎，有时候你也会"
+"输。\n"
+"\n"
+"要离开中心区域，寻找左边的双重陷阱。"
 
 #: gamedata/game_MAZ.txt:128
 #, kde-format
 msgid "Brokkr"
-msgstr ""
+msgstr "布罗克"
 
 #: gamedata/game_MAZ.txt:129
 #, kde-format
@@ -3713,11 +4787,14 @@ msgid ""
 "pits fill with ladders once you have all the gold, allowing the trapped "
 "enemies to escape."
 msgstr ""
+"把正下方偏右的那块金块留到最后。要回到迷宫的这个区域，你需要在更下方偏右的地"
+"方挖穿墙壁。对付大多数敌人的最简单方法是将他们引诱过来，直到他们掉进坑里。但"
+"要小心，一旦你收集了所有金块，坑里就会长出梯子，让被困的敌人逃脱。"
 
 #: gamedata/game_MAZ.txt:132 gamedata/game_MAZ.txt:168
 #, kde-format
 msgid "Thrain"
-msgstr ""
+msgstr "瑟雷恩"
 
 #: gamedata/game_MAZ.txt:133
 #, kde-format
@@ -3728,11 +4805,14 @@ msgid ""
 "of gold.  You will also need to use the false floor on the far right at the "
 "top."
 msgstr ""
+"大部分都很直接，但要小心几个单向门，特别是在顶部中间偏右的区域。在释放右上角"
+"携带金块的被困敌人之前，一定要清除所有的金块。你还需要使用顶部最右边的假地"
+"板。"
 
 #: gamedata/game_MAZ.txt:136
 #, kde-format
 msgid "Thorin"
-msgstr ""
+msgstr "索林"
 
 #: gamedata/game_MAZ.txt:137
 #, kde-format
@@ -3753,11 +4833,21 @@ msgid ""
 "\n"
 "The rest is just hard work."
 msgstr ""
+"一开始，冲到金字塔状结构的顶部，挖开顶部，下去并拿到两块金块。然后将敌人引诱"
+"到金字塔下方的区域，并向下向左移动。这会导致一个敌人被困住，而其他敌人会移动"
+"到无害的区域。如果有敌人跟着你，逃到左下角，沿途收集一些金块。\n"
+"\n"
+"要拿到左上角的那块金块，你必须先把那个区域里的唯一敌人引诱出来。收集金块后，"
+"你可能会发现自己受到右边敌人的威胁。如果是这样，去到你不用挖掘就能到达的该区"
+"域的最低层。敌人会进入侧面的走廊，给你足够的时间跑过横杆，并在他们前面到达金"
+"字塔的顶部。\n"
+"\n"
+"剩下的只是苦力活。"
 
 #: gamedata/game_MAZ.txt:144
 #, kde-format
 msgid "Telchar"
-msgstr ""
+msgstr "特尔查"
 
 #: gamedata/game_MAZ.txt:145
 #, kde-format
@@ -3767,11 +4857,14 @@ msgid ""
 "Save the middle bottom gold for last: you can not get out of this section "
 "until a hidden ladder appears."
 msgstr ""
+"假地板是这个关卡的关键。进入一个区域的路往往不是出去的路。如果你移动得足够"
+"低，许多敌人会被困住。把底部中间的金块留到最后：在隐藏的梯子出现之前，你无法"
+"离开这个区域。"
 
 #: gamedata/game_MAZ.txt:148
 #, kde-format
 msgid "Dvergar"
-msgstr ""
+msgstr "德弗加尔"
 
 #: gamedata/game_MAZ.txt:149
 #, kde-format
@@ -3787,11 +4880,18 @@ msgid ""
 "After getting the last piece of gold, you can exit through the center, where "
 "a new piece of ladder allows you to dig and re-enter the left of the maze."
 msgstr ""
+"当你收集左上角的金块时，你可能很难离开该区域。明显的出口（在梯子底部）行不"
+"通，因为有一块假砖。相反，当你挖进这个区域时需要提前计划。挖开挡住你向右出口"
+"的那块墙，然后迅速上去抓起金块，然后在它重新出现之前，退下来并通过缺失的墙出"
+"去。这里有一块假砖，所以在你掉进去时一定要挖。\n"
+"\n"
+"拿到最后一块金块后，你可以通过中心离开，那里有一段新梯子让你可以挖掘并重新进"
+"入迷宫的左侧。"
 
 #: gamedata/game_MAZ.txt:154
 #, kde-format
 msgid "Thingol"
-msgstr ""
+msgstr "辛格罗"
 
 #: gamedata/game_MAZ.txt:155
 #, kde-format
@@ -3811,11 +4911,20 @@ msgid ""
 "grouping all three enemies on the right, because you will then have more "
 "choice of ladders when dodging enemies on your way to the top."
 msgstr ""
+"有一块金块必须在开始时抓取。\n"
+"\n"
+"当你去迷宫的下半部分时，敌人会下去并留在那里。这使得很容易拿到高处的金块，但"
+"收集左下角的金块变得很困难。试着在第一次下去时拿到一到两块。\n"
+"\n"
+"通过在右下角的梯子上上下移动，你可以说服敌人聚集在左边或右边。把他们聚集在左"
+"边使得很容易拿到正下方偏右中间的那块金块。让一个敌人留在左边，两个在右边，给"
+"了你拿到左下角剩余金块的机会，但考虑在把三个敌人都聚集在右边之后最后去拿它，"
+"因为这样你在去顶部的路上躲避敌人时会有更多的梯子选择。"
 
 #: gamedata/game_MAZ.txt:162
 #, kde-format
 msgid "Dvalin"
-msgstr ""
+msgstr "德瓦林"
 
 #: gamedata/game_MAZ.txt:163
 #, kde-format
@@ -3839,16 +4948,26 @@ msgid ""
 "tight - good luck!  Alternatively, you can run around and trust to luck - "
 "the enemy will drop the piece of gold eventually!"
 msgstr ""
+"有两个问题。首先，在前期，你希望把中间偏右的那个敌人困在该区域的底部。这需要"
+"拿到左边的金块并在正确的时间穿过活板门，还要赶去拿左下角的金块。右下角的金块"
+"没什么大技巧：只需要一点时机把握和穿过陷阱。\n"
+"\n"
+"第二个问题是至少会有一个敌人捡起一块金块。让他放下那块金块很困难。你需要把那"
+"个敌人引诱到右上角的区域或者该区域左下方的区域。把敌人引诱到该区域中间那个上"
+"方有缺口的梯子处。在这个空方格的两侧相隔两格的地方等待，在你和空方格之间留一"
+"块砖。敌人会在梯子上上下下，进出那个空方格。最终他会把金块掉在梯子顶部，这时"
+"你必须向下移动，防止他重新爬上梯子并再次拿走金块。时机非常紧凑——祝你好运！或"
+"者，你可以到处跑并相信运气——敌人最终会放下那块金块的！"
 
 #: gamedata/game_MAZ.txt:169
 #, kde-format
 msgid "Lots of false floors to use and avoid."
-msgstr ""
+msgstr "有很多假地板可以利用和躲避。"
 
 #: gamedata/game_MAZ.txt:172
 #, kde-format
 msgid "Rumpelstiltskin"
-msgstr ""
+msgstr "鲁佩尔茨尔茨金"
 
 #: gamedata/game_MAZ.txt:173
 #, kde-format
@@ -3864,11 +4983,17 @@ msgid ""
 "square and drop down, there is a path through a false floor that avoids "
 "retracing all the early part of the maze."
 msgstr ""
+"这一关的主要技巧是引诱敌人，以便你能绕过他们，或者在一种情况下，以便你能走过"
+"敌人来收集一块金块。引诱并不难，但你必须引诱他们的距离很长。操纵敌人以便你能"
+"走过他拿到金块的时机有点紧，但还不算太糟。\n"
+"\n"
+"当你到达起点上方的区域时，有两条出路：一条是短梯子下面的假砖。但如果你挖开另"
+"一个方块并掉下去，有一条穿过假地板的路径，可以避免重走迷宫的所有早期部分。"
 
 #: gamedata/game_MAZ.txt:178
 #, kde-format
 msgid "Thror"
-msgstr ""
+msgstr "索尔"
 
 #: gamedata/game_MAZ.txt:179
 #, kde-format
@@ -3884,6 +5009,12 @@ msgid ""
 "dropping to the floor where you have a ladder to climb back up, but with the "
 "enemy above a square without a ladder, thus trapping him."
 msgstr ""
+"左下角的两块金块与迷宫的其余部分隔绝。在这个区域的右边，有一个你可以挖砖的空"
+"方块。要访问孤立的区域，挖开砖块并向左下穿过假砖。你必须赶时间拿到一块金块并"
+"通过另一块假砖返回，刚好在挖开的砖块关闭前通过。\n"
+"\n"
+"敌人有点麻烦。试着把他引诱到迷宫底部，掉到你有梯子可以爬回去的地板上，但让敌"
+"人在没有梯子的方块上方，从而困住他。"
 
 #: gamedata/game_MAZ.txt:185
 #, kde-format
@@ -3902,11 +5033,19 @@ msgid ""
 "upper right the exit seems to be blocked.  Dig down two bricks and fall for "
 "a while, then you will find the way out."
 msgstr ""
+"迷宫更稀疏、更难。敌人更狡猾。陷阱更险恶。迷宫会变化。祝你走过有趣的迷宫。\n"
+"\n"
+"要拿到最后几块金块，你必须进入左边和左下角与其余部分隔开的迷宫区域。这个区域"
+"形状像一个大写字母“L”。在 L 的右边缘（中心左侧）挖两块砖并跳进去——有一块假砖"
+"让你通过。\n"
+"\n"
+"在你收集了所有的金块后，迷宫会发生变化。你必须掉到靠近开始的地方并原路返回。"
+"在右上角，出口似乎被堵住了。向下挖两块砖并掉一会儿，然后你就会找到出路。"
 
 #: gamedata/game_plws.txt:3
 #, kde-format
 msgid "Initiation"
-msgstr ""
+msgstr "入门"
 
 #: gamedata/game_plws.txt:4
 #, kde-format
@@ -3918,11 +5057,16 @@ msgid ""
 "The last few levels are very hard, but if you are looking for even more of a "
 "challenge, have a go at 'Vengeance of Peter W' ..."
 msgstr ""
+"这 100 个关卡构成了一款极好的入门游戏，也是专家们积累高分的好机会。它们由 "
+"Peter Wadham 创作并使用传统的游戏规则。\n"
+"\n"
+"最后几个关卡非常难，但如果你在寻找更大的挑战，可以试试“Vengeance of Peter "
+"W”……"
 
 #: gamedata/game_plws.txt:9
 #, kde-format
 msgid "Don't Panic"
-msgstr ""
+msgstr "不要恐慌"
 
 #: gamedata/game_plws.txt:10
 #, kde-format
@@ -3931,358 +5075,360 @@ msgid ""
 "so, in large friendly letters, so there is no need to panic.  The enemies "
 "are behind a wall and can not reach you."
 msgstr ""
+"道格拉斯·亚当斯的《银河系搭车客指南》封面上用大而友好的字体写着这句话，所以没"
+"必要恐慌。敌人在墙后面，够不到你。"
 
 #: gamedata/game_plws.txt:13
 #, kde-format
 msgid "Lust for Gold"
-msgstr ""
+msgstr "贪金之欲"
 
 #: gamedata/game_plws.txt:14
 #, kde-format
 msgid ""
 "When you kill the enemies you can trap them permanently in the pit at top "
 "right."
-msgstr ""
+msgstr "杀死敌人后，你可以把他们永久困在右上角的坑里。"
 
 #: gamedata/game_plws.txt:17
 #, kde-format
 msgid "Ladders?  Trust me!"
-msgstr ""
+msgstr "梯子？相信我！"
 
 #: gamedata/game_plws.txt:20
 #, kde-format
 msgid "Drop In and Say Hello"
-msgstr ""
+msgstr "顺道打个招呼"
 
 #: gamedata/game_plws.txt:23
 #, kde-format
 msgid "The Mask"
-msgstr ""
+msgstr "面具"
 
 #: gamedata/game_plws.txt:26
 #, kde-format
 msgid "Check for Traps"
-msgstr ""
+msgstr "检查陷阱"
 
 #: gamedata/game_plws.txt:29
 #, kde-format
 msgid "Take It Easy!"
-msgstr ""
+msgstr "放轻松！"
 
 #: gamedata/game_plws.txt:32
 #, kde-format
 msgid "Fall on a Fortune"
-msgstr ""
+msgstr "因祸得福"
 
 #: gamedata/game_plws.txt:35
 #, kde-format
 msgid "The Lattice"
-msgstr ""
+msgstr "格子"
 
 #: gamedata/game_plws.txt:38
 #, kde-format
 msgid "Shower of Gold"
-msgstr ""
+msgstr "金雨"
 
 #: gamedata/game_plws.txt:41
 #, kde-format
 msgid "The Foundry"
-msgstr ""
+msgstr "铸造厂"
 
 #: gamedata/game_plws.txt:44
 #, kde-format
 msgid "Soft Landings"
-msgstr ""
+msgstr "软着陆"
 
 #: gamedata/game_plws.txt:47
 #, kde-format
 msgid "Unlucky for Some"
-msgstr ""
+msgstr "有人倒霉"
 
 #: gamedata/game_plws.txt:50
 #, kde-format
 msgid "The Balance"
-msgstr ""
+msgstr "平衡"
 
 #: gamedata/game_plws.txt:53
 #, kde-format
 msgid "Gold Bars"
-msgstr ""
+msgstr "金条"
 
 #: gamedata/game_plws.txt:56
 #, kde-format
 msgid "Hard Row to Hoe"
-msgstr ""
+msgstr "难啃的硬骨头"
 
 #: gamedata/game_plws.txt:59
 #, kde-format
 msgid "Golden Maze"
-msgstr ""
+msgstr "黄金迷宫"
 
 #: gamedata/game_plws.txt:62
 #, kde-format
 msgid "Delayed Trap"
-msgstr ""
+msgstr "延迟陷阱"
 
 #: gamedata/game_plws.txt:65
 #, kde-format
 msgid "Nowhere to Hide"
-msgstr ""
+msgstr "无处藏身"
 
 #: gamedata/game_plws.txt:68
 #, kde-format
 msgid "Watch the Centre"
-msgstr ""
+msgstr "注意中央"
 
 #: gamedata/game_plws.txt:71
 #, kde-format
 msgid "Where to Dig?"
-msgstr ""
+msgstr "往哪挖？"
 
 #: gamedata/game_plws.txt:74
 #, kde-format
 msgid "Easy Stages"
-msgstr ""
+msgstr "简单关卡"
 
 #: gamedata/game_plws.txt:77
 #, kde-format
 msgid "Gold Mesh"
-msgstr ""
+msgstr "金网"
 
 #: gamedata/game_plws.txt:80
 #, kde-format
 msgid "Acrobat"
-msgstr ""
+msgstr "杂技演员"
 
 #: gamedata/game_plws.txt:83
 #, kde-format
 msgid "Mongolian Horde"
-msgstr ""
+msgstr "蒙古铁骑"
 
 #: gamedata/game_plws.txt:86
 #, kde-format
 msgid "Rocky Terrain"
-msgstr ""
+msgstr "岩石地形"
 
 #: gamedata/game_plws.txt:89
 #, kde-format
 msgid "Down the Chimney"
-msgstr ""
+msgstr "下烟囱"
 
 #: gamedata/game_plws.txt:92
 #, kde-format
 msgid "Space Invader"
-msgstr ""
+msgstr "太空入侵者"
 
 #: gamedata/game_plws.txt:95
 #, kde-format
 msgid "Winding Road"
-msgstr ""
+msgstr "蜿蜒之路"
 
 #: gamedata/game_plws.txt:98
 #, kde-format
 msgid "Light My Fire"
-msgstr ""
+msgstr "点燃我的火"
 
 #: gamedata/game_plws.txt:101
 #, kde-format
 msgid "Cockroach"
-msgstr ""
+msgstr "小强"
 
 #: gamedata/game_plws.txt:104 gamedata/game_plwv.txt:13
 #, kde-format
 msgid "The Runaround"
-msgstr ""
+msgstr "团团转"
 
 #: gamedata/game_plws.txt:107
 #, kde-format
 msgid "Speedy"
-msgstr ""
+msgstr "飞速"
 
 #: gamedata/game_plws.txt:110
 #, kde-format
 msgid "Dig Deep"
-msgstr ""
+msgstr "深挖"
 
 #: gamedata/game_plws.txt:119
 #, kde-format
 msgid "Forgotten Gold"
-msgstr ""
+msgstr "被遗忘的金子"
 
 #: gamedata/game_plws.txt:122
 #, kde-format
 msgid "Two of Diamonds"
-msgstr ""
+msgstr "方块二"
 
 #: gamedata/game_plws.txt:125
 #, kde-format
 msgid "Suicide Jump"
-msgstr ""
+msgstr "自杀式跳跃"
 
 #: gamedata/game_plws.txt:128
 #, kde-format
 msgid "Easy Access"
-msgstr ""
+msgstr "轻松通行"
 
 #: gamedata/game_plws.txt:131
 #, kde-format
 msgid "Gold Braid"
-msgstr ""
+msgstr "金辫"
 
 #: gamedata/game_plws.txt:134
 #, kde-format
 msgid "Cat's Eyes"
-msgstr ""
+msgstr "猫眼"
 
 #: gamedata/game_plws.txt:137
 #, kde-format
 msgid "Keep Them Coming"
-msgstr ""
+msgstr "让他们来"
 
 #: gamedata/game_plws.txt:140
 #, kde-format
 msgid "The Funnel"
-msgstr ""
+msgstr "漏斗"
 
 #: gamedata/game_plws.txt:143
 #, kde-format
 msgid "Lattice Maze"
-msgstr ""
+msgstr "格子迷宫"
 
 #: gamedata/game_plws.txt:146
 #, kde-format
 msgid "Hard Work for Poor Pay"
-msgstr ""
+msgstr "吃力不讨好"
 
 #: gamedata/game_plws.txt:149
 #, kde-format
 msgid "Forked Ladders"
-msgstr ""
+msgstr "分叉梯子"
 
 #: gamedata/game_plws.txt:152
 #, kde-format
 msgid "Snowing Gold"
-msgstr ""
+msgstr "金雪纷飞"
 
 #: gamedata/game_plws.txt:155
 #, kde-format
 msgid "Left or Right?"
-msgstr ""
+msgstr "左还是右？"
 
 #: gamedata/game_plws.txt:158
 #, kde-format
 msgid "Houndstooth"
-msgstr ""
+msgstr "千鸟格"
 
 #: gamedata/game_plws.txt:161
 #, kde-format
 msgid "Five Levels"
-msgstr ""
+msgstr "五关"
 
 #: gamedata/game_plws.txt:164
 #, kde-format
 msgid "Pitfalls"
-msgstr ""
+msgstr "陷阱"
 
 #: gamedata/game_plws.txt:167
 #, kde-format
 msgid "Get IN There!"
-msgstr ""
+msgstr "进去！"
 
 #: gamedata/game_plws.txt:170
 #, kde-format
 msgid "A Steady Climb"
-msgstr ""
+msgstr "稳步攀登"
 
 #: gamedata/game_plws.txt:173
 #, kde-format
 msgid "Fall-through Lattice"
-msgstr ""
+msgstr "漏格"
 
 #: gamedata/game_plws.txt:176
 #, kde-format
 msgid "Get me OUT of Here!"
-msgstr ""
+msgstr "带我出去！"
 
 #: gamedata/game_plws.txt:179
 #, kde-format
 msgid "Empty Cellar"
-msgstr ""
+msgstr "空酒窖"
 
 #: gamedata/game_plws.txt:182
 #, kde-format
 msgid "The Rose"
-msgstr ""
+msgstr "玫瑰"
 
 #: gamedata/game_plws.txt:185
 #, kde-format
 msgid "Lotus Puzzle"
-msgstr ""
+msgstr "莲花谜题"
 
 #: gamedata/game_plws.txt:188
 #, kde-format
 msgid "Long Drop"
-msgstr ""
+msgstr "长落"
 
 #: gamedata/game_plws.txt:191
 #, kde-format
 msgid "Party On!"
-msgstr ""
+msgstr "继续狂欢！"
 
 #: gamedata/game_plws.txt:194
 #, kde-format
 msgid "Cross-stitch"
-msgstr ""
+msgstr "十字绣"
 
 #: gamedata/game_plws.txt:197
 #, kde-format
 msgid "Cannot Get Up There"
-msgstr ""
+msgstr "上不去"
 
 #: gamedata/game_plws.txt:200
 #, kde-format
 msgid "They Are Everywhere!"
-msgstr ""
+msgstr "到处都是！"
 
 #: gamedata/game_plws.txt:203
 #, kde-format
 msgid "Rooftops"
-msgstr ""
+msgstr "屋顶"
 
 #: gamedata/game_plws.txt:206
 #, kde-format
 msgid "Tricky Traps"
-msgstr ""
+msgstr "狡猾的陷阱"
 
 #: gamedata/game_plws.txt:209
 #, kde-format
 msgid "Make Them Work for You"
-msgstr ""
+msgstr "让他们为你干活"
 
 #: gamedata/game_plws.txt:212
 #, kde-format
 msgid "Get Going!"
-msgstr ""
+msgstr "出发！"
 
 #: gamedata/game_plws.txt:215
 #, kde-format
 msgid "Three Chimneys"
-msgstr ""
+msgstr "三个烟囱"
 
 #: gamedata/game_plws.txt:218
 #, kde-format
 msgid "The Archway"
-msgstr ""
+msgstr "拱门"
 
 #: gamedata/game_plws.txt:221
 #, kde-format
 msgid "Starwave"
-msgstr ""
+msgstr "星波"
 
 #: gamedata/game_plws.txt:224
 #, kde-format
 msgid "Amazing Finish"
-msgstr ""
+msgstr "惊艳收尾"
 
 #: gamedata/game_plws.txt:230
 #, kde-format
@@ -4292,32 +5438,32 @@ msgstr "台柱"
 #: gamedata/game_plws.txt:233
 #, kde-format
 msgid "Hopeful Descent"
-msgstr ""
+msgstr "希望的下坠"
 
 #: gamedata/game_plws.txt:236
 #, kde-format
 msgid "The Rack"
-msgstr ""
+msgstr "刑架"
 
 #: gamedata/game_plws.txt:239
 #, kde-format
 msgid "Twists and Turns"
-msgstr ""
+msgstr "曲折蜿蜒"
 
 #: gamedata/game_plws.txt:242
 #, kde-format
 msgid "The Saucer"
-msgstr ""
+msgstr "飞碟"
 
 #: gamedata/game_plws.txt:245
 #, kde-format
 msgid "The Dotted Line"
-msgstr ""
+msgstr "虚线"
 
 #: gamedata/game_plws.txt:248
 #, kde-format
 msgid "Do Not Look Down (1)"
-msgstr ""
+msgstr "别往下看（1）"
 
 #: gamedata/game_plws.txt:251
 #, kde-format
@@ -4327,57 +5473,57 @@ msgstr "入门"
 #: gamedata/game_plws.txt:257
 #, kde-format
 msgid "Easy Middle"
-msgstr ""
+msgstr "简单中段"
 
 #: gamedata/game_plws.txt:260
 #, kde-format
 msgid "Do Not Look Down (2)"
-msgstr ""
+msgstr "别往下看（2）"
 
 #: gamedata/game_plws.txt:263
 #, kde-format
 msgid "Which Way?"
-msgstr ""
+msgstr "哪条路？"
 
 #: gamedata/game_plws.txt:266
 #, kde-format
 msgid "Do Not Look Down (3)"
-msgstr ""
+msgstr "别往下看（3）"
 
 #: gamedata/game_plws.txt:269
 #, kde-format
 msgid "Drop?"
-msgstr "删除?"
+msgstr "掉落？"
 
 #: gamedata/game_plws.txt:272
 #, kde-format
 msgid "Help!"
-msgstr "帮助!"
+msgstr "救命！"
 
 #: gamedata/game_plws.txt:275
 #, kde-format
 msgid "Yorick's Skull"
-msgstr ""
+msgstr "约里克的头骨"
 
 #: gamedata/game_plws.txt:278
 #, kde-format
 msgid "No Mercy"
-msgstr ""
+msgstr "毫不留情"
 
 #: gamedata/game_plws.txt:281
 #, kde-format
 msgid "Gold Sandwich"
-msgstr ""
+msgstr "金三明治"
 
 #: gamedata/game_plws.txt:284
 #, kde-format
 msgid "Golden Curtain"
-msgstr ""
+msgstr "黄金幕帘"
 
 #: gamedata/game_plws.txt:287
 #, kde-format
 msgid "Are you spider or fly?"
-msgstr ""
+msgstr "你是蜘蛛还是苍蝇？"
 
 #: gamedata/game_plws.txt:290
 #, kde-format
@@ -4387,12 +5533,12 @@ msgstr "有趣的?"
 #: gamedata/game_plws.txt:293
 #, kde-format
 msgid "Hard Landings"
-msgstr ""
+msgstr "硬着陆"
 
 #: gamedata/game_plws.txt:296
 #, kde-format
 msgid "Golden Tower"
-msgstr ""
+msgstr "黄金塔"
 
 #: gamedata/game_plws.txt:300
 #, kde-format
@@ -4404,26 +5550,30 @@ msgid ""
 "Just one small hint ... if you stand on the right hand end of the boat you "
 "can get the enemy to fall towards you ... the rest is up to you!"
 msgstr ""
+"这一关以著名的德国潜艇战争电影《从海底出击》（Das Boot）命名，并献给柏林的 "
+"Marco Krüger，即 KGoldrunner 的原作者。\n"
+"\n"
+"一个小提示……如果你站在船的右端，你可以让敌人向你掉落……剩下的就看你的了！"
 
 #: gamedata/game_plws.txt:305
 #, kde-format
 msgid "Quick!  RUN!"
-msgstr ""
+msgstr "快！跑！"
 
 #: gamedata/game_plws.txt:308
 #, kde-format
 msgid "Surprise Ending"
-msgstr ""
+msgstr "惊喜结局"
 
 #: gamedata/game_plws.txt:311
 #, kde-format
 msgid "Diagonal Disaster"
-msgstr ""
+msgstr "对角线灾难"
 
 #: gamedata/game_plwv.txt:3
 #, kde-format
 msgid "Vengeance of Peter W"
-msgstr ""
+msgstr "Peter W 的复仇"
 
 #: gamedata/game_plwv.txt:4
 #, kde-format
@@ -4431,13 +5581,15 @@ msgid ""
 "Gooood luck!\n"
 "Mwarrhh hwwarrrr haarrrr!"
 msgstr ""
+"祝你好运！\n"
+"哇哈哈哈！"
 
 #: gamedata/game_plwv.txt:10
 #, kde-format
 msgid ""
 "No, it is not impossible.  There is a trick in how you dig the bricks next "
 "to the gold nuggets."
-msgstr ""
+msgstr "不，这并非不可能。挖掘金块旁边砖块的方式有一个诀窍。"
 
 #: gamedata/game_plwv.txt:14
 #, kde-format
@@ -4448,23 +5600,27 @@ msgid ""
 "When starting, wait on a short ladder while the enemy above falls past you "
 "on the left."
 msgstr ""
+"沿左侧上去到顶部并横穿过去。从砖块左侧掉下去。从这些横杆到金块有不止一条路"
+"线。\n"
+"\n"
+"开始时，在短梯子上等待，让上方的敌人从你左侧掉落经过。"
 
 #: gamedata/game_plwv.txt:19
 #, kde-format
 msgid "Short Cut?"
-msgstr ""
+msgstr "捷径？"
 
 #: gamedata/game_plwv.txt:20
 #, kde-format
 msgid ""
 "Yes, you just have time to zip across the bottom, dodging all the enemies to "
 "get to the gold."
-msgstr ""
+msgstr "是的，你刚好有时间从底部快速穿过，躲过所有敌人去拿金块。"
 
 #: gamedata/game_plwv.txt:23
 #, kde-format
 msgid "Sky Walker"
-msgstr ""
+msgstr "天空漫步者"
 
 #: gamedata/game_plwv.txt:24
 #, kde-format
@@ -4477,11 +5633,16 @@ msgid ""
 "he falls to the floor next to you.  Finally, take a wandering route through "
 "the sky and emerge at the top left."
 msgstr ""
+"要拿到洞穴里的金块，挖两块砖，等它们开始重新出现，然后迅速挖第三块砖（你的逃"
+"生路线）。跑回去上面，挖掘并掉到金块上。\n"
+"\n"
+"如果你在最下面的梯子上等待，当第四个敌人掉到你旁边的地板上时，你刚好可以通过"
+"他。最后，在天空中走一条迂回的路线，并从左上角出现。"
 
 #: gamedata/game_plwv.txt:29
 #, kde-format
 msgid "The Vault"
-msgstr ""
+msgstr "金库"
 
 #: gamedata/game_plwv.txt:30
 #, kde-format
@@ -4490,11 +5651,13 @@ msgid ""
 "long ladder.  To kill them, come out, dig one brick, then go back and wait "
 "again."
 msgstr ""
+"你可以通过在长梯底部等待，把敌人困在底部的金库里。要杀死他们，出来，挖一块"
+"砖，然后回去再次等待。"
 
 #: gamedata/game_plwv.txt:33
 #, kde-format
 msgid "Patchwork Quilt"
-msgstr ""
+msgstr "拼布被子"
 
 #: gamedata/game_plwv.txt:34
 #, kde-format
@@ -4505,11 +5668,15 @@ msgid ""
 "\n"
 "Now you can dig and get onto the ladders before he gets back to you."
 msgstr ""
+"要拿到顶部中间区域的金块，在被困住的敌人旁边挖三块砖，等它们开始重新出现，再"
+"挖一次，然后向右上方跑去，掉回到敌人原来的位置。\n"
+"\n"
+"现在你可以在他回到你身边之前挖掘并爬上梯子。"
 
 #: gamedata/game_plwv.txt:39
 #, kde-format
 msgid "Do You Need Him?"
-msgstr ""
+msgstr "你需要他吗？"
 
 #: gamedata/game_plwv.txt:40
 #, kde-format
@@ -4520,11 +5687,15 @@ msgid ""
 "and get the two nuggets at the top left.  Then you can come back down to "
 "where you were and complete the level."
 msgstr ""
+"你可以把敌人留在原地。\n"
+"\n"
+"走到右下角金块附近。先不要拿它，而是上去拿左上角的两块金块。然后你可以回到原"
+"来的位置并完成这一关。"
 
 #: gamedata/game_plwv.txt:45
 #, kde-format
 msgid "Stuck in Storage"
-msgstr ""
+msgstr "困在仓库里"
 
 #: gamedata/game_plwv.txt:46
 #, kde-format
@@ -4537,17 +5708,22 @@ msgid ""
 "platform, then dig and get the right hand nugget in the cave.  Finally pick "
 "up the left hand nugget."
 msgstr ""
+"首先通过在右侧挖三块砖来清理洞穴。稍后你可以在底部的砖块上杀死敌人并将他们困"
+"在洞穴里。\n"
+"\n"
+"在右侧，先拿到垂直排列的金块，然后横穿过去拿水平平台上的金块。保持在右侧，挖"
+"穿最后一个平台，然后挖掘并拿到洞穴里右边的金块。最后拿起左边的金块。"
 
 #: gamedata/game_plwv.txt:51
 #, kde-format
 msgid "So Far for So Little"
-msgstr ""
+msgstr "劳师动众"
 
 #: gamedata/game_plwv.txt:52
 #, kde-format
 msgid ""
 "At the start, go down and dig.  At the finish, approach the gold from below."
-msgstr ""
+msgstr "开始时，向下走并挖掘。结束时，从下方接近金块。"
 
 #: gamedata/game_plwv.txt:56
 #, kde-format
@@ -4560,6 +5736,11 @@ msgid ""
 "The rest is several digging puzzles, often with limited time to get out "
 "before your escape route closes.  Enjoy!"
 msgstr ""
+"最后通过收集左侧梯子两边的两块金块，然后是墓穴最底部的四块金块来完成。你需要"
+"让一个敌人掉到金字塔左侧悬挂的金块上。你还需要另一个敌人来填补左下角的坑。\n"
+"\n"
+"剩下的是一些挖掘谜题，通常在你逃生路线关闭之前只有有限的时间逃出去。玩得开"
+"心！"
 
 #: gamedata/game_plwv.txt:62
 #, kde-format
@@ -4572,23 +5753,28 @@ msgid ""
 "into the second one, stay inside it and dig right.  Now fall into a string "
 "of ladders that leads down and to the left ..."
 msgstr ""
+"从左上角的横杆掉下去，你就能拿到金块。向右并向上出去，沿着出现的梯子。在顶部"
+"横穿过去，直到你距离右侧七或八个空格，然后下去。\n"
+"\n"
+"当你向左下方对角线移动时，有两块假砖。掉进第二块里，待在里面并向右挖。现在掉"
+"进一连串向左下方延伸的梯子……"
 
 #: gamedata/game_plwv.txt:67
 #, kde-format
 msgid "Flying Tower"
-msgstr ""
+msgstr "飞天塔"
 
 #: gamedata/game_plwv.txt:68
 #, kde-format
 msgid ""
 "Well you just have to be fast and accurate on this one and that is all we "
 "can say ..."
-msgstr ""
+msgstr "好吧，在这一关你只需要动作迅速且精准，这就是我们所能说的一切……"
 
 #: gamedata/game_plwv.txt:71
 #, kde-format
 msgid "Pot Hole"
-msgstr ""
+msgstr "壶穴"
 
 #: gamedata/game_plwv.txt:72
 #, kde-format
@@ -4600,11 +5786,15 @@ msgid ""
 "enemies right at the start, but chances are he will fall into the pot hole "
 "on the right and you will have no chance of collecting the last lot of gold."
 msgstr ""
+"好吧，老 MG 在它那个时代相当快速和敏捷，你也必须如此。\n"
+"\n"
+"你可以尝试向左挖三块砖，中间挖一块，在游戏一开始就杀死其中一个敌人，但很有可"
+"能他会掉进右边的坑里，而你就没有机会收集最后那批金块了。"
 
 #: gamedata/game_plwv.txt:77
 #, kde-format
 msgid "Sticky Ladders"
-msgstr ""
+msgstr "黏糊糊的梯子"
 
 #: gamedata/game_plwv.txt:78
 #, kde-format
@@ -4620,11 +5810,17 @@ msgid ""
 "the second space from the bottom of the long ladder, next to a row of "
 "bricks.  The enemy should run into the pits on the left."
 msgstr ""
+"开始时爬到梯子约四分之三的高度。敌人向右跑。及时跑到顶部，让其中一个从假砖掉"
+"下去，而其他的则向你跑来。向左走，挖两个洞来困住他们，然后向右跑，挖掘并掉到"
+"右边第一个小梯子的底部。敌人应该会从长梯子下来，并堵住其底部的两块假砖。\n"
+"\n"
+"在厚砖区域顶部挖掘并困住第三个敌人，然后跑到长梯子底部往上数的第二个空格处，"
+"紧挨着一排砖。敌人应该会掉进左边的坑里。"
 
 #: gamedata/game_plwv.txt:83
 #, kde-format
 msgid "The Laboratory"
-msgstr ""
+msgstr "实验室"
 
 #: gamedata/game_plwv.txt:84
 #, kde-format
@@ -4638,11 +5834,16 @@ msgid ""
 "will fall after you OR by jumping left over their heads before they get to "
 "the top of the burner."
 msgstr ""
+"你必须爬上最左边的梯子才能拿到每一块金块，然后进入下一关。从右边过来收集顶部"
+"中间的金块。\n"
+"\n"
+"通过在“本生灯”右侧杀死敌人来通过那里的敌人，或者在他们几乎碰到你并且会跟着你"
+"掉下来时从中间掉下去，或者在他们到达本生灯顶部之前向左跳过他们的头顶。"
 
 #: gamedata/game_plwv.txt:89
 #, kde-format
 msgid "Pete likes Ladders"
-msgstr ""
+msgstr "皮特喜欢梯子"
 
 #: gamedata/game_plwv.txt:90
 #, kde-format
@@ -4651,11 +5852,13 @@ msgid ""
 "when you can.  If the enemy gets one he can only drop it in one of the empty "
 "spaces.  So keep him running through them and wait patiently ..."
 msgstr ""
+"不断在顶部和底部之间来回移动以躲避敌人。尽可能捡起金块。如果敌人拿到了一块，"
+"他只能在其中一个空格里放下它。所以让他一直跑过这些空格，耐心等待……"
 
 #: gamedata/game_plwv.txt:93
 #, kde-format
 msgid "Where is the Roof?"
-msgstr ""
+msgstr "屋顶在哪里？"
 
 #: gamedata/game_plwv.txt:94
 #, kde-format
@@ -4668,11 +5871,16 @@ msgid ""
 "get you.  This will not work if there is gold on the brick you want to "
 "dig ..."
 msgstr ""
+"首先清除左边和顶部的所有金块，然后挖开洞穴，收集两道假砖矮墙之间梯子上的金"
+"块。\n"
+"\n"
+"如果那个区域里有敌人，通过躲在假墙的底部并在旁边挖一个洞来杀死他。当他试图抓"
+"你时就会死。如果你想挖的砖块上有金块，这招就不管用了……"
 
 #: gamedata/game_plwv.txt:99
 #, kde-format
 msgid "Ninja Style"
-msgstr ""
+msgstr "忍者风格"
 
 #: gamedata/game_plwv.txt:100
 #, kde-format
@@ -4696,11 +5904,25 @@ msgid ""
 "If the enemies are still carrying gold, keep them chasing you around on the "
 "middle ladder and falling to the concrete until they release it."
 msgstr ""
+"在收集完左侧所有的金块后，留在那边，爬到高处，让敌人跟着你，然后掉到地板上。"
+"如果有敌人掉在右侧中间的梯子附近，迅速爬到比那个梯子更高的地方。经过几次尝"
+"试，你应该能把右侧的三个敌人都引到最右边的长梯子上。现在，清除右侧前两个区域"
+"的金块就很容易了。\n"
+"\n"
+"把三个或者可能只有两个敌人引到右侧中间的梯子上。爬到靠近混凝土洞的地方，跳"
+"下，向右跑，爬上长梯子，向左跳下并收集金块。\n"
+"\n"
+"如果你只把两个敌人引到了中间的梯子上，在你跑过去之前，要确保第三个敌人正从右"
+"边的梯子上掉下来。然后你必须一路爬上长梯子，等待直到可以安全地向左跳下并收集"
+"金块。\n"
+"\n"
+"如果敌人还带着金块，就让他们在中间的梯子上追着你跑并掉到混凝土上，直到他们放"
+"下金块。"
 
 #: gamedata/game_plwv.txt:109
 #, kde-format
 msgid "Cooperation?"
-msgstr ""
+msgstr "合作？"
 
 #: gamedata/game_plwv.txt:110
 #, kde-format
@@ -4724,11 +5946,24 @@ msgid ""
 "left.  You have to collect the gold in separate trips from the left and the "
 "right."
 msgstr ""
+"看起来你应该把两个敌人困在底部的两个坑里。试试看，但很难把一个弄进右边的坑"
+"里，而且你很容易让一个带着金块的敌人掉进左边的坑里。再往左的四块假砖阻止了你"
+"从左边跑过来挖掘。\n"
+"\n"
+"最好最后再捡底部那一排金块，通过右边悬挂的金块掉进去，然后通过出现的梯子逃出"
+"来。\n"
+"\n"
+"清理左边区域的关键是嵌在砖块里的那排梯子。通过下面有假砖的那三个地方出去。掉"
+"到 T 形砖块中间无异于自杀。\n"
+"\n"
+"先收集 T 形右侧的金块：然后你就可以让一个敌人跑进 U 形坑里。\n"
+"\n"
+"小心左下角平台中间的假砖。你必须分别从左边和右边分几次来收集金块。"
 
 #: gamedata/game_plwv.txt:121
 #, kde-format
 msgid "Triple Trap"
-msgstr ""
+msgstr "三重陷阱"
 
 #: gamedata/game_plwv.txt:122
 #, kde-format
@@ -4774,11 +6009,40 @@ msgid ""
 "P.P.S.  There is no room for error or hesitation in this method!  Not much "
 "in the first method either!"
 msgstr ""
+"立刻困住第一个敌人。向上并向右走，挂在一根短横杆右边的梯子上。当敌人到来时，"
+"迅速向上爬。当他再次靠近你时，向左走，跳下，然后爬上左边的梯子到顶部。\n"
+"\n"
+"敌人应该向右走，越过混凝土，然后掉下去。现在下到左下角。敌人应该会掉进金块旁"
+"边的一块假砖里。\n"
+"\n"
+"收集顶部所有的金块，然后挖掘并掉到下一个敌人那里。站在他身上，向左挖并向右移"
+"动。敌人会掉进坑里。向右移动并在下落时收集更多金块。\n"
+"\n"
+"爬到顶部，通过一根横杆下的假砖掉到被困的敌人身上，再收集五块金块。现在挖掘并"
+"沿着砖块右边的短梯子下去，杀死坑里的敌人（他带着更多金块）。他应该会重新出现"
+"在你上方，并通过一块假砖掉回坑里。\n"
+"\n"
+"在两个敌人之间挖三块砖，沿着短梯子下去，直到敌人聚集在一起。再挖两块砖释放他"
+"们。爬上梯子，越过混凝土，就在敌人到达混凝土之前，掉到地板上，跑到短梯子底"
+"部。敌人应该会下来并跑进右边的双坑里。\n"
+"\n"
+"迅速向右跑出去，越过敌人。掉到右边最后一块金块上，隐藏的梯子就会出现。呼！\n"
+"\n"
+"附言：把左边敌人困在假砖里的另一种方法是，让他跟着你爬上最左边的梯子，而你从"
+"顶部跑过去，挖掘并掉到第二个敌人身上。时机非常紧迫。你必须在敌人爬上左上角并"
+"向右跑之前挖掘并掉下去。\n"
+"\n"
+"稍后，爬上右边的梯子到顶部，在假砖上方的左边横杆上等待，直到最左边的敌人开始"
+"向你跑来，然后跳下。再次等待直到他开始下落，然后在短梯子右边挖两块砖，向右走"
+"并跳下，然后向左跑到短梯子底部。敌人应该会穿过一块假砖和一个梯子掉进下面的假"
+"砖里。\n"
+"\n"
+"附言二：这种方法没有任何出错或犹豫的余地！第一种方法也没多少余地！"
 
 #: gamedata/game_sot.txt:2
 #, kde-format
 msgid "State Of Terror"
-msgstr ""
+msgstr "恐怖状态"
 
 #: gamedata/game_sot.txt:3
 #, kde-format
@@ -4789,11 +6053,15 @@ msgid ""
 "\n"
 "Composed by Stuart Popejoy - spopejoy@panix.com"
 msgstr ""
+"就在你以为安全的时候……十五关纯粹的恐怖，使用那些古怪但快速的 KGoldrunner 规"
+"则。你经常需要在下落时挖掘。\n"
+"\n"
+"作者：Stuart Popejoy - spopejoy@panix.com"
 
 #: gamedata/game_sot.txt:8
 #, kde-format
 msgid "Easy Gold"
-msgstr ""
+msgstr "轻松的金块"
 
 #: gamedata/game_sot.txt:9
 #, kde-format
@@ -4804,11 +6072,14 @@ msgid ""
 "falling, and escape back to the top of the platform. Head upward as quickly "
 "as you can."
 msgstr ""
+"从平台到平台向下走，直到倒数第三个平台。在最右边等待，让敌人掉到底部。\n"
+"掉到最低的平台，在金块上方挖掘，然后在下落时向右挖，并逃回平台顶部。尽快向上"
+"走。"
 
 #: gamedata/game_sot.txt:13
 #, kde-format
 msgid "Fear of Heights"
-msgstr ""
+msgstr "恐高"
 
 #: gamedata/game_sot.txt:14
 #, kde-format
@@ -4821,11 +6092,16 @@ msgid ""
 "and fall to the right of the outside ladder. As the enemies fall after you, "
 "run back up the ladder and fall on top of the enemies to get to the pole."
 msgstr ""
+"对于露台结构的每一侧，从底部沿着外面的梯子向上跑，并掉到最低的平台。沿着中间"
+"的梯子向上跑，在缺口处等待外面梯子上的敌人掉下来。跟着他们掉下去以拿到金"
+"块。\n"
+"收集金块后，向右跑，带着敌人穿过顶部，并掉到外面梯子的右侧。当敌人在你后面掉"
+"下来时，沿着梯子跑回去，并掉在敌人头顶上以拿到横杆。"
 
 #: gamedata/game_sot.txt:18
 #, kde-format
 msgid "The Spiral"
-msgstr ""
+msgstr "螺旋"
 
 #: gamedata/game_sot.txt:19
 #, kde-format
@@ -4837,11 +6113,14 @@ msgid ""
 "collecting the gold, dig to trap enemies at the bottom, then exit at the top "
 "left."
 msgstr ""
+"想办法走出螺旋，就在你从隧道中出来之前挖掘以困住敌人。\n"
+"向上走到左上角。当你向右跑时，在敌人之前掉进之字形区域，以便到达右侧的顶部。"
+"收集金块后，挖掘以困住底部的敌人，然后从左上角出去。"
 
 #: gamedata/game_sot.txt:23
 #, kde-format
 msgid "Crags of Fire"
-msgstr ""
+msgstr "火焰岩壁"
 
 #: gamedata/game_sot.txt:24
 #, kde-format
@@ -4852,11 +6131,14 @@ msgid ""
 "crag. Leave one piece of gold in the middle area for last. Then get out "
 "quick!"
 msgstr ""
+"通常，向下挖并穿过去以拿到金块，然后向右移动并向上到下一个岩壁。\n"
+"但是，顶部中间的岩壁需要在左边第二个岩壁之前完成。把中间区域的一块金块留到最"
+"后。然后快点出去！"
 
 #: gamedata/game_sot.txt:28
 #, kde-format
 msgid "The Heist"
-msgstr ""
+msgstr "大劫案"
 
 #: gamedata/game_sot.txt:29
 #, kde-format
@@ -4876,11 +6158,20 @@ msgid ""
 "persuade several enemies to follow and become trapped on the balcony.\n"
 "Use the ladders on the right to collect the remaining gold and exit."
 msgstr ""
+"进入大楼最安全的方法是沿着左上角的梯子下去，并在右边的短梯子顶部等待。当敌人"
+"靠近时，从他头上跑过去到横杆处。现在向右走并掉到阳台上，然后挖开并掉下去。\n"
+"跑进大厅并沿着梯子雕塑向上爬以拿到金块。向左掉到混凝土块上，等待敌人聚集。向"
+"左掉下并带着跟随的敌人跑回外面的混凝土突出物处。使用同样的梯子和横杆重新进"
+"去。\n"
+"沿着最右边的梯子跑到大楼的最顶部。站在屋顶的最左端。等待一个敌人掉到你下面，"
+"然后后退，挖掘并跟着他掉到阳台上，在那里你可以收集三块金块。如果你在屋顶上等"
+"待足够长的时间再掉下去，你可以引诱几个敌人跟随并被困在阳台上。\n"
+"使用右边的梯子收集剩余的金块并出去。"
 
 #: gamedata/game_sot.txt:35
 #, kde-format
 msgid "Endless Enemies (1)"
-msgstr ""
+msgstr "无尽的敌人（1）"
 
 #: gamedata/game_sot.txt:36
 #, kde-format
@@ -4888,11 +6179,13 @@ msgid ""
 "Collect the gold by working from top to bottom. Before the last gold, dig to "
 "the right of it and left of the enemy. Run up as fast as you can."
 msgstr ""
+"从上到下收集金块。在拿到最后一块金块之前，在它右边和敌人左边挖掘。尽可能快地"
+"向上跑。"
 
 #: gamedata/game_sot.txt:39
 #, kde-format
 msgid "Torture Chamber"
-msgstr ""
+msgstr "刑讯室"
 
 #: gamedata/game_sot.txt:40
 #, kde-format
@@ -4918,11 +6211,23 @@ msgid ""
 "digging right to trap the enemy. Finally, escape via the right hand side of "
 "the play area."
 msgstr ""
+"从壁架上掉下去，向左挖以沿着梯子向左上爬。从横杆处继续向左，然后在向左挖的同"
+"时掉下去，并收集一些金块。向右走，从梯子下面的假砖掉下去，继续向右并从砖块隧"
+"道掉到下面的横杆上。\n"
+"向右走，在向右挖的同时从另一个砖块隧道掉下去。挖掘并困住梯子旁边的敌人，向右"
+"上跑，然后挖掘并掉下去以收集金块。挖掘再次困住敌人。当第一个洞填满时，带着跟"
+"随的敌人跑到该区域的顶部。在左边挖掘以收集金块并掉回横杆上。\n"
+"现在向左走，从砖块隧道掉下去，向左挖以困住下一个敌人。走到该区域的左上方，然"
+"后掉下，向左挖并向左跳，到达左下角的平台。\n"
+"你现在可以穿过梯子和砖块隧道的螺旋，再捡起四块金块。\n"
+"之后，向右退出去，掉下并走过被困在底部的敌人，回到游戏区域的右半部分。沿着梯"
+"子向右上走，然后掉下，向右挖两次，收集最后一块金块。重复在右边的砖块隧道中掉"
+"下并向右挖以困住敌人。最后，通过游戏区域的右侧逃脱。"
 
 #: gamedata/game_sot.txt:47
 #, kde-format
 msgid "Endless Cascade"
-msgstr ""
+msgstr "无尽的瀑布"
 
 #: gamedata/game_sot.txt:48
 #, kde-format
@@ -4948,11 +6253,23 @@ msgid ""
 "enemies, proceeding through the remaining cascades and up the ladders on the "
 "far right to end the level."
 msgstr ""
+"迅速向右走并沿着楼梯下去，敌人跟在后面。在下到大约一半时挖一次。在拿到最后一"
+"块金块后，挖掘并爬上底下的梯子。在敌人被困处往下数的下一块砖下面等待。敌人会"
+"爬出来并下来，在他所在的地方关闭之前，跑过那个开口。然后你可以利用他移动到右"
+"边的下一个底下的梯子。\n"
+"跑到底下梯子的顶部，越过并沿着楼梯下去。站在敌人身上时向左挖，当你在敌人旁边"
+"时，在敌人下方向右挖。从他头上跑过去，收集他身上的任何金块，然后往下走几步。"
+"挖掘并爬上底下的梯子，等待他重生并沿着你的楼梯下来，这样你就可以利用他移动到"
+"下一个底下的梯子。对右边剩余的楼梯重复此操作，直到你能到达顶部的横杆。\n"
+"走到最左边并掉到左下角区域的顶部砖块上。收集所有的金块，把第二个楼梯最左边的"
+"金块留到最后，否则你会掉下去并被困住。\n"
+"通过爬上梯子并把敌人引诱到台阶上来躲避敌人。一路跑到最右边并爬上最后一个梯"
+"子。根据需要挖掘以智胜敌人，穿过剩余的瀑布并爬上最右边的梯子以结束本关。"
 
 #: gamedata/game_sot.txt:54
 #, kde-format
 msgid "Infiltration"
-msgstr ""
+msgstr "渗透"
 
 #: gamedata/game_sot.txt:55
 #, kde-format
@@ -4962,11 +6279,14 @@ msgid ""
 "and dig the next brick in towards the center. Fall onto the enemy and run "
 "right or left, then dig to trap him.  You will have to be quick!"
 msgstr ""
+"跑得快，挖得好……\n"
+"在最里面的房间，站在顶部最左边或最右边的砖块上，向中心挖掘下一块砖。掉到敌人"
+"身上并向右或向左跑，然后挖掘困住他。你必须动作迅速！"
 
 #: gamedata/game_sot.txt:59
 #, kde-format
 msgid "Endless Enemies (2)"
-msgstr ""
+msgstr "无尽的敌人（2）"
 
 #: gamedata/game_sot.txt:60
 #, kde-format
@@ -4986,11 +6306,21 @@ msgid ""
 "and ladders to the next short ladder. Go up and left again, then up and "
 "right over more long ladders and poles to the top of the screen."
 msgstr ""
+"向左走并掉在金块上，然后向右走收集接下来的两块金块。在游戏区域最右边的高处横"
+"杆上等待，让敌人聚集在右下角。\n"
+"现在向左下走并掉在最左边的底部金块上。暂时忽略最后一块金块，而是向右并沿着三"
+"根横杆和三把梯子向上走。在第三把梯子上向左迈出的同时向左挖，为左边盒子里的敌"
+"人准备一个陷阱。\n"
+"迅速返回下去，掉在最后一块金块上，并准备迅速向左上移动，因为你左下方会出现一"
+"个隐藏的短梯子。敌人蜂拥而至，但继续走，直到你回到设置陷阱的地方。敌人现在应"
+"该已经在里面了。\n"
+"继续向左上爬过一个短梯子，然后向右下经过长横杆和梯子到达下一个短梯子。再次向"
+"左上走，然后向右上经过更多的长梯子和横杆到达屏幕顶部。"
 
 #: gamedata/game_sot.txt:66
 #, kde-format
 msgid "Tunnels (1) - The Monster"
-msgstr ""
+msgstr "隧道（1）- 怪物"
 
 #: gamedata/game_sot.txt:67
 #, kde-format
@@ -5004,11 +6334,16 @@ msgid ""
 "approaches you, fall onto a lower pole and move left or right to avoid the "
 "enemy's fate. This is how he falls into danger while you fall to safety."
 msgstr ""
+"怪物几乎完全由假砖构成。分析他身体的混凝土部分，以确定在哪里掉下和在哪里不掉"
+"下。必须将全部四个敌人困在特定的混凝土块上方，才能让你拿到某些金块。\n"
+"利用 KGoldrunner 的规则来困住敌人。\n"
+"在顶部横杆上你希望敌人掉下的位置等待。当他靠近你时，掉到较低的横杆上并向左或"
+"向右移动以避免敌人的命运。这就是让他掉入危险而你掉入安全的方法。"
 
 #: gamedata/game_sot.txt:72
 #, kde-format
 msgid "Breaking and Entering"
-msgstr ""
+msgstr "强行闯入"
 
 #: gamedata/game_sot.txt:73
 #, kde-format
@@ -5024,11 +6359,17 @@ msgid ""
 "Dodge the enemies any way you can and climb up to the top left room. To get "
 "out of the building, dig rapidly while falling next to the left wall."
 msgstr ""
+"闯入左下角的房间，然后向右上角前进。向左走，抓住金块并通过向下挖到中间楼层逃"
+"脱。继续一路走到右下角。\n"
+"在收集第二块金块之前，挂在底层中间房间的顶部横杆上，并从右边的双砖墙上挖掉一"
+"块砖。从敌人头上向左跑，抓住金块并通过挖开的砖块逃回去。\n"
+"跑到右上角的房间，然后通过中间到达左下角区域。尽你所能躲避敌人并爬到左上角的"
+"房间。要走出大楼，在左墙旁边下落时迅速挖掘。"
 
 #: gamedata/game_sot.txt:78
 #, kde-format
 msgid "Tunnels (2) - The Honeycomb"
-msgstr ""
+msgstr "隧道（2）- 蜂窝"
 
 #: gamedata/game_sot.txt:79
 #, kde-format
@@ -5047,11 +6388,19 @@ msgid ""
 "enemies. Collect the gold by going to the top and dropping through fake "
 "brick tunnels to the right of each piece."
 msgstr ""
+"走到中央梯子的顶部并先处理左侧。\n"
+"掉到有金块的壁架上。智胜敌人以跑过梯子下面的假砖。在下落时，向左挖；爬上梯子"
+"到缺口处，等待敌人掉进去，逃脱，然后再掉进你挖开的砖块中；在横杆上向左上跑，"
+"在向左挖的同时掉到壁架上，向左掉，拿到金块，向右走并在敌人生成时掉进房间里；"
+"拿到金块。如果你愿意，可以在这里挖进底部的房间。\n"
+"其他房间都可以通过假砖隧道掉进去。躲避敌人或掉在他们身上以拿到金块。\n"
+"要到达右侧，从中央梯子旁边的假砖隧道掉下去，并迅速向右跑，在你身后挖掘以困住"
+"敌人。通过走到顶部并从每块金块右侧的假砖隧道掉下去来收集金块。"
 
 #: gamedata/game_sot.txt:85
 #, kde-format
 msgid "Four Chambers Suspended"
-msgstr ""
+msgstr "悬空四室"
 
 #: gamedata/game_sot.txt:86
 #, kde-format
@@ -5084,6 +6433,23 @@ msgid ""
 "through to the floor.\n"
 "Now pick up the rest of the gold and get out quick."
 msgstr ""
+"第一室。向下挖以收集左上角的金块。掉到敌人身上以拿到右边的金块。躲避他们以捡"
+"起剩下的金块。在你从房间底部挖出去的同时，把敌人困在右边的高处。\n"
+"当你出来时，必须直接掉到混凝土旁边的梯子上。沿着那个梯子爬下去，到右边的混凝"
+"土下面，然后向上爬到下一个房间的顶部。\n"
+"第二室。从左到右处理竖井，利用你的挖掘技巧拿到金块。在最右边的竖井上，在下落"
+"时向左挖，然后在向左挖和向右挖的同时向左掉。在现在剩下的三砖平台上，挖掉左边"
+"的砖，然后在向右下落时挖掉右边和中间的砖。捡起右边的金块，并在向左挖的同时掉"
+"在最后一块金块上。再次向左挖，像之前一样掉到混凝土旁边的梯子上，并继续向上到"
+"下一个房间。\n"
+"第三室。向右挖，掉在左边的金块上并立即向右挖以困住敌人，然后挖掘并向左出去。"
+"向右边的金块重复此操作，错开一块砖。现在回到顶部并掉到下半部分，在敌人上方。"
+"向左抓住短横杆，跨过正在掉落的敌人以抓住向左的长横杆。掉在金块上，挖掘困住敌"
+"人，再次挖掘并向左出去。对另一块悬挂的金块重复此操作。这次向下挖出去，掉到混"
+"凝土旁边的梯子上，从而到达最后一个房间。\n"
+"第四室。困住敌人，跑到顶部，挖穿到左边的混凝土，等待敌人并掉在他身上以拿到左"
+"边更多的金块。当这个房间里所有的金块都没了，跑到底部并掉到地板上。\n"
+"现在捡起剩下的金块并快点出去。"
 
 #: gamedata/game_sot.txt:94
 #, kde-format
@@ -5133,6 +6499,31 @@ msgid ""
 "last of all.\n"
 "Get out quick!"
 msgstr ""
+"掉在敌人身上，挖开右侧缺口下方的砖块，然后迅速向右走，从他头顶上跨过去。捡起"
+"金块，从假砖中掉下去，跑上右边的梯子，并沿着下方的横杆向右走。向右挖掘（这会"
+"困住第二个敌人），拿到金块，掉下去，向左挖，掉下去，收集两块金块并爬上两个梯"
+"子。\n"
+"通过一块假砖向左移动——第二个敌人应该仍然被困在下面。向左走到梯子处，向下，然"
+"后向左并通过一块假砖向下。收集一块金块，在右边挖掘，拿到三块金块，挖掘并爬上"
+"右边的所有梯子。\n"
+"再次在横杆上向左走，但这次向上爬。拿到一块金块并向右挖掘以困住另一个敌人。向"
+"上移动到顶部，向右走，掉下去并继续走到顶部中间的混凝土区域。\n"
+"智胜混凝土区域中的敌人，然后通过掉在他身上、向左移动到缺口并向下通过两块假砖"
+"来离开。抓住屏幕中央的横杆，向右走并重新回到顶部。在横杆上向左移动并等待另一"
+"个敌人进入混凝土区域。捡起顶部的金块，掉下去并再次向左离开，留下两个敌人被困"
+"在混凝土中。再次回到顶部，但这次继续向左朝屏幕的左上角走去。\n"
+"当你到达那里时，挖掘，掉在一些金块上，并在继续下落时向左挖掘两次。现在从最左"
+"边的竖井掉下去，并挖开挡住竖井的砖块。等待下面的敌人走进竖井，然后掉在他身上"
+"以收集包裹在混凝土中的金块。掉在剩下的金块上并掉到左下角。\n"
+"向右跑并向上，再向右，掉在三块金块上并继续走到中下部区域。智胜敌人，走到右边"
+"最高的梯子，挖掘两次并在向右挖掘时掉过一块金块和三块砖。向右离开去拿更多金"
+"块，然后爬上梯子，挖掘并掉下去以收集另外两块金块。再次爬上梯子，向左抓住横"
+"杆，向上然后向右走以获得四块金块。在最右端挖掘并掉过三块假砖。\n"
+"掉进房间里，向右走并向左挖掘。在左下方挖掘以出去，然后回到横杆并掉在这个房间"
+"的金块上。这次向右离开，收集一些金块并向上、向上、向上爬。\n"
+"智胜右上角区域的敌人。可以通过在梯子上跑在他们前面把他们引诱到下面的房间里。"
+"倒数第二个收集最右边的中层金块，最后收集右下角的金块。\n"
+"快点出去！"
 
 #: gamedata/game_tute.txt:3
 #, kde-format
@@ -5150,6 +6541,12 @@ msgid ""
 "When you move on to play more advanced levels, you will find that "
 "KGoldrunner combines action, strategy and puzzle solving --- all in one game."
 msgstr ""
+"本教程是一系列简单关卡的集合，旨在向您讲解 KGoldrunner 的规则，并帮助您培养入"
+"门所需的技巧。它采用传统规则集，类似于早期家用电脑上使用的规则。每个关卡都有"
+"简短的说明，然后您就可以开始游玩了……\n"
+"\n"
+"当您继续挑战更高级的关卡时，您会发现 KGoldrunner 将动作、策略和解谜融为一体——"
+"全都在一个游戏中。"
 
 #: gamedata/game_tute.txt:9
 #, kde-format
@@ -5167,6 +6564,11 @@ msgid ""
 "point the mouse where you want him to go.  At first gravity takes over and "
 "he falls ..."
 msgstr ""
+"你好！欢迎游玩 KGoldrunner！游戏的目的是捡起所有的金块，然后爬到游戏区域的顶"
+"部并进入下一关。当您收集到最后一块金块时，会出现一个隐藏的梯子。\n"
+"\n"
+"左上角的英雄是您的助手。要收集金块，只需将鼠标指向您想让他去的地方。起初，重"
+"力会接管一切，他会掉落……"
 
 #: gamedata/game_tute.txt:15
 #, kde-format
@@ -5185,11 +6587,16 @@ msgid ""
 "bottom right.  If you do get trapped there, the only way out is to kill the "
 "hero (press key Q for quit) and start the level again."
 msgstr ""
+"这是一项移动练习。沿着金块轨迹移动，直到右侧出现梯子。主角只能沿着简单的路径"
+"（如 _ | L 或 U）跟随鼠标，所以要小心不要跑得太快把他甩在后面。\n"
+"\n"
+"危险：尽量不要从梯子或横杆上掉进右下角的混凝土坑里。如果你真的被困在那里，唯"
+"一的出路就是杀死主角（按 Q 键退出）并重新开始这一关。"
 
 #: gamedata/game_tute.txt:21
 #, kde-format
 msgid "Digging"
-msgstr ""
+msgstr "挖掘"
 
 #: gamedata/game_tute.txt:22
 #, kde-format
@@ -5211,11 +6618,23 @@ msgid ""
 "\n"
 "By the way, you can dig through brick, but not concrete."
 msgstr ""
+"现在你必须挖掘才能获得金块！只需使用鼠标左键和右键即可在英雄位置的左侧或右侧"
+"进行挖掘。然后英雄可以跳进他挖的洞里并穿过它。他还可以连续挖几个洞，并横向跑"
+"过挖好的洞。不过要小心。过一段时间后洞会闭合，你可能会被困住并被杀死。\n"
+"\n"
+"当你挖掘时，你必须被某种坚固的东西支撑着，比如梯子、混凝土、砖块或横杆。在某"
+"些冠军锦标赛游戏中，你允许在下落时挖掘，但在这个游戏中不行。\n"
+"\n"
+"在下面的第三个方框中，你必须挖两个洞，跳进去并迅速再挖一个，以穿过两层。在右"
+"边，你必须挖三个，然后两个，然后一个才能穿过。沿途还有两个小谜题需要解开。祝"
+"你好运！\n"
+"\n"
+"顺便说一句，你可以挖穿砖块，但不能挖穿混凝土。"
 
 #: gamedata/game_tute.txt:31
 #, kde-format
 msgid "You Have ENEMIES!"
-msgstr ""
+msgstr "你有敌人了！"
 
 #: gamedata/game_tute.txt:32
 #, kde-format
@@ -5241,6 +6660,22 @@ msgid ""
 "If you are feeling stressed, you can hit the Pause key at any time (default "
 "P or Esc) and take a break.  Hit it again when you wish to continue."
 msgstr ""
+"好吧，到目前为止一直都很轻松愉快，但如果没有敌人，游戏就不会有趣。他们也追求"
+"金块：更糟的是，他们在追你！如果他们抓住你，你就会死，但也许你还剩下几条命，"
+"可以重新开始。\n"
+"\n"
+"你可以通过逃跑、挖洞或将他们引诱到游戏区域中他们会搁浅的部分来对付敌人。\n"
+"\n"
+"如果敌人掉进洞里，他会放弃他携带的任何金块，然后被困在洞里一段时间并爬出来。"
+"如果他在洞里时洞闭合了，他就会死并在屏幕上的其他地方重新出现。你可以通过连续"
+"挖几个洞来故意杀死敌人。\n"
+"\n"
+"更重要的是，你可以从敌人的头上跑过去。你应该在这个关卡的一开始就这么做。挖一"
+"个洞，困住敌人，等待他完全掉进去，然后从他身上跑过去，而另一个敌人在紧追不"
+"舍……\n"
+"\n"
+"如果你感到有压力，可以随时按暂停键（默认为 P 或 Esc）休息一下。当你想继续时再"
+"按一次。"
 
 #: gamedata/game_tute.txt:43
 #, kde-format
@@ -5254,11 +6689,13 @@ msgid ""
 "will let go and fall ...  Also, note that you can collect gold by falling "
 "onto it."
 msgstr ""
+"你可以沿横杆（或杆子）水平移动，但如果向下移动就会松手坠落……另外，注意你可以"
+"通过落到金块上来收集它。"
 
 #: gamedata/game_tute.txt:47
 #, kde-format
 msgid "False Bricks"
-msgstr ""
+msgstr "假砖"
 
 #: gamedata/game_tute.txt:48
 #, kde-format
@@ -5768,6 +7205,11 @@ msgid ""
 "Now tackle the three dig-and-run puzzles.  You may have to make several "
 "trips to empty an area.  Finally, collect the rightmost nugget."
 msgstr ""
+"首先消灭敌人。当他们掉进右边的空间时，向左下移动，让他们掉得更深，并阻止他们"
+"拿到金块。如果他们进入超过三分之一的距离，他们将被永久困住。\n"
+"\n"
+"现在解决三个挖掘和奔跑的谜题。你可能需要多次往返才能清空一个区域。最后，收集"
+"最右边的金块。"
 
 #: gamedata/game_wad.txt:121
 #, kde-format
@@ -5839,6 +7281,25 @@ msgid ""
 "him.  If he still has gold, stand to the left of the pit and dig repeatedly "
 "until he drops the gold somewhere on his rounds."
 msgstr ""
+"沿逆时针方向绕着回路走，带上一个敌人，把他困在左下角、右下侧和右上角的坑里。"
+"然后你就可以跑过混凝土并收集那里的金块了。\n"
+"\n"
+"接下来，清除左侧所有的金块，除了梯子上方的一块。要拿到这块，释放第二个敌人并"
+"带他绕回路一圈。跟着他爬上长梯子，一直待在梯子上直到他向左跑并掉下去。现在，"
+"当他绕着游戏区左侧循环时，走到混凝土的左端。当他从你脚边掉下去时，跑到小梯子"
+"那里并拿到金块。\n"
+"\n"
+"要越过左下方的坑，站在敌人身上并向左挖。当你掉下去时，向右挖并逃脱，但要保持"
+"低位直到砖块合上，然后你可以使用短梯子把敌人引上去、穿过、下来并出去。\n"
+"\n"
+"要操作右下方的坑，去拿回路中心的金块，然后挖那里短梯子的每一侧。当敌人被卡在"
+"右边时向左掉下去。当敌人出现时，他会向右走并掉进坑里。站在他的头上并向左挖来"
+"释放他。\n"
+"\n"
+"你可以通过站在离梯子底部一点距离的地方，把敌人沿着右边的梯子推上去并向左推。"
+"你需要小心的时机把握和挖掘才能把他弄进右上角的坑里。一旦到了那里，你就可以从"
+"他身上跑过去。如果他还有金块，站在坑的左边并反复挖掘，直到他在巡视的某处放下"
+"金块。"
 
 #: gamedata/game_wad.txt:144
 #, kde-format
@@ -5914,7 +7375,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action"
 msgid "&Show a Solution"
-msgstr ""
+msgstr "显示解答(&S)"
 
 #: src/kgoldrunner.cpp:247
 #, kde-format
@@ -6535,7 +7996,7 @@ msgstr "获得文件夹"
 #: src/kgoldrunner.cpp:879
 #, kde-format
 msgid "Cannot find system games sub-folder '/system/' in areas '%1'."
-msgstr ""
+msgstr "在区域“%1”中找不到系统游戏子文件夹“/system/”。"
 
 #: src/kgoldrunner.cpp:912
 #, kde-format
@@ -6787,7 +8248,7 @@ msgstr "编辑工具栏"
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Name or Hint"
-msgstr ""
+msgstr "编辑名称或提示"
 
 #: src/kgrdialog.cpp:56
 #, kde-format
@@ -6805,7 +8266,7 @@ msgstr "关卡提示："
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Game Info"
-msgstr ""
+msgstr "编辑游戏信息"
 
 #: src/kgrdialog.cpp:123
 #, kde-format
@@ -6910,12 +8371,14 @@ msgid ""
 "own games. You are not just taking a peek at the hidden ladders and fall-"
 "through bricks, are you? :-)"
 msgstr ""
+"编辑系统关卡是可以的，但你必须将该关卡保存到你自己的某个游戏中。你该不会只是"
+"想偷看隐藏的梯子和漏格砖吧？:-)"
 
 #: src/kgreditor.cpp:242 src/kgreditor.cpp:261 src/kgrgame.cpp:260
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Level"
-msgstr ""
+msgstr "保存关卡"
 
 #: src/kgreditor.cpp:243
 #, kde-format
@@ -7255,7 +8718,7 @@ msgstr "游戏已挂起。重新再玩时请按暂停键(默认为 P 或 Esc)。
 #, kde-format
 msgctxt "@title:window"
 msgid "Show a Solution"
-msgstr ""
+msgstr "显示一个解法"
 
 #: src/kgrgame.cpp:837
 #, kde-format
@@ -7325,7 +8788,7 @@ msgstr "确定(&O)"
 #, kde-format
 msgctxt "@action:button"
 msgid "&Show a Solution"
-msgstr ""
+msgstr "显示解答(&S)"
 
 #: src/kgrgame.cpp:1318
 #, kde-format
@@ -7445,7 +8908,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Save High Score"
-msgstr ""
+msgstr "保存高分"
 
 #: src/kgrgame.cpp:1812
 #, kde-format
@@ -7664,19 +9127,19 @@ msgstr "选择游戏/关卡"
 #: src/kgrselector.cpp:185
 #, kde-format
 msgid "Please select a level:"
-msgstr ""
+msgstr "请选择关卡："
 
 #: src/kgrselector.cpp:204
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Level number:"
-msgstr ""
+msgstr "关卡编号："
 
 #: src/kgrselector.cpp:210
 #, kde-format
 msgctxt "@action:button"
 msgid "Edit Level Name o&r Hint"
-msgstr ""
+msgstr "编辑关卡名称或提示(&R)"
 
 #: src/kgrselector.cpp:245
 #, kde-format
@@ -7688,19 +9151,19 @@ msgstr "开始游戏"
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Level"
-msgstr ""
+msgstr "游玩关卡"
 
 #: src/kgrselector.cpp:257
 #, kde-format
 msgctxt "@action:button"
 msgid "Replay Level"
-msgstr ""
+msgstr "重播关卡"
 
 #: src/kgrselector.cpp:260
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Solution"
-msgstr ""
+msgstr "显示解答"
 
 #: src/kgrselector.cpp:263
 #, kde-format
@@ -7718,7 +9181,7 @@ msgstr "编辑关卡"
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Change"
-msgstr ""
+msgstr "保存更改"
 
 #: src/kgrselector.cpp:275
 #, kde-format
@@ -7772,23 +9235,23 @@ msgstr "高手"
 #, kde-format
 msgid "1 level, uses KGoldrunner rules."
 msgid_plural "%1 levels, uses KGoldrunner rules."
-msgstr[0] ""
+msgstr[0] "%1 级别，使用 KGoldrunner 规则。"
 
 #: src/kgrselector.cpp:471
 #, kde-format
 msgid "1 level, uses Traditional rules."
 msgid_plural "%1 levels, uses Traditional rules."
-msgstr[0] ""
+msgstr[0] "%1 个关卡，使用传统规则。"
 
 #: src/kgrselector.cpp:476
 #, kde-format
 msgid "Sorry, there is no further information about this game."
-msgstr ""
+msgstr "抱歉，没有关于此游戏的更多信息。"
 
 #: src/kgrselector.cpp:502
 #, kde-format
 msgid "This level number is not valid. It can not be used."
-msgstr ""
+msgstr "此关卡编号无效。无法使用。"
 
 #: src/kgrselector.cpp:523
 #, kde-format
@@ -7796,6 +9259,7 @@ msgid ""
 "The main button at the bottom echoes the menu action you selected. Click it "
 "after choosing a game and level - or use \"Cancel\"."
 msgstr ""
+"底部的主按钮会反映您选择的菜单操作。在选择游戏和关卡后点击它 - 或使用“取消”。"
 
 #: src/kgrselector.cpp:528
 #, kde-format
@@ -7809,6 +9273,12 @@ msgid ""
 "level 001, click on the main button at the bottom. Play begins when you move "
 "the mouse or press a key."
 msgstr ""
+"\n"
+"\n"
+"如果这是您第一次玩 KGoldrunner，请选择教程游戏，它会在您游玩时提供提示。\n"
+"\n"
+"否则，只需点击表格中游戏的名称，然后，要从关卡 001 开始，点击底部的主按钮。当"
+"您移动鼠标或按下按键时，游戏就会开始。"
 
 #: src/kgrselector.cpp:537
 #, kde-format
@@ -7821,6 +9291,11 @@ msgid ""
 "button or the right mouse-button to erase.  You can drag the mouse with a "
 "button held down and paint or erase multiple squares."
 msgstr ""
+"\n"
+"\n"
+"您可以选择系统关卡进行编辑（或复制），但必须将结果保存到您创建的游戏里。使用"
+"鼠标左键作为画笔，编辑器工具栏按钮作为调色板。使用“擦除”按钮或鼠标右键进行擦"
+"除。您可以按住按钮拖动鼠标，绘制或擦除多个方块。"
 
 #: src/kgrselector.cpp:545
 #, kde-format
@@ -7832,6 +9307,11 @@ msgid ""
 "will go at the end of your game, but you can also select a level number and "
 "save into the middle of your game."
 msgstr ""
+"\n"
+"\n"
+"您可以在此处为新关卡添加名称和提示，但必须将创建的关卡保存到您自己的某个游戏"
+"中。默认情况下，您的新关卡会放在游戏的末尾，但您也可以选择关卡编号并保存在游"
+"戏的中间。"
 
 #: src/kgrselector.cpp:552
 #, kde-format
@@ -7843,6 +9323,11 @@ msgid ""
 "save into one of your own games. If you save a level into the middle of a "
 "series, the other levels are automatically re-numbered."
 msgstr ""
+"\n"
+"\n"
+"在保存之前，您可以在此处创建或编辑名称和提示。如果您更改了游戏或关卡，可以进"
+"行复制或“另存为”，但必须始终保存到您自己的某个游戏中。如果您将关卡保存在系列"
+"的中间，其他关卡会自动重新编号。"
 
 #: src/kgrselector.cpp:559
 #, kde-format
@@ -7852,6 +9337,10 @@ msgid ""
 "You can only delete levels from one of your own games. If you delete a level "
 "from the middle of a series, the other levels are automatically re-numbered."
 msgstr ""
+"\n"
+"\n"
+"您只能从您自己的某个游戏中删除关卡。如果您从系列的中间删除一个关卡，其他关卡"
+"会自动重新编号。"
 
 #: src/kgrselector.cpp:564
 #, kde-format
@@ -7863,6 +9352,11 @@ msgid ""
 "even a different game. Other levels are automatically re-numbered as "
 "required. You can only move levels within your own games."
 msgstr ""
+"\n"
+"\n"
+"要移动（重新编号）一个关卡，您必须首先使用“编辑任意关卡...”来选择它，然后您可"
+"以使用“移动关卡...”将其移动到新编号甚至不同的游戏。其他关卡会根据需要自动重新"
+"编号。您只能在自己游戏内移动关卡。"
 
 #: src/kgrselector.cpp:571
 #, kde-format
@@ -7872,6 +9366,10 @@ msgid ""
 "When editing game info you only need to choose a game, then you can go to a "
 "dialog where you edit the details of the game."
 msgstr ""
+"\n"
+"\n"
+"编辑游戏信息时，您只需要选择一个游戏，然后您可以进入一个对话框，在其中编辑游"
+"戏的详细信息。"
 
 #: src/kgrselector.cpp:578
 #, kde-format
@@ -7887,17 +9385,24 @@ msgid ""
 "As you vary the game or level, the thumbnail area shows a preview of your "
 "choice."
 msgstr ""
+"\n"
+"\n"
+"点击表格以选择游戏。在表格及其下方，您可以看到有关所选游戏的更多信息，包括有"
+"多少关卡、游戏的难度以及敌人遵循什么规则（请参阅 KGoldrunner 手册）。\n"
+"\n"
+"您可以通过输入或使用微调框或滚动条来选择关卡编号。当您更改游戏或关卡时，缩略"
+"图区域会显示您选择的预览。"
 
 #: src/kgrselector.cpp:589
 #, kde-format
 msgctxt "@title:window"
 msgid "Help: Select Game & Level"
-msgstr ""
+msgstr "帮助：选择游戏与关卡"
 
 #: src/main.cpp:49
 #, kde-format
 msgid "A game of action and puzzle solving"
-msgstr ""
+msgstr "一款动作解谜游戏"
 
 #: src/main.cpp:51
 #, kde-format
@@ -7917,7 +9422,7 @@ msgstr "当前作者"
 #: src/main.cpp:89
 #, kde-format
 msgid "Marco Krüger"
-msgstr ""
+msgstr "Marco Krüger"
 
 #: src/main.cpp:89
 #, kde-format
